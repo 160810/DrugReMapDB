@@ -1,0 +1,269 @@
+unit_id	category	primary_scope	exact_name_matched_drug_ids	reference_positive_overlap	resolution
+CMP_GEO_HS_GSE10433_D_D_+_overall_treated_vs_baseline	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE10896_D_D_+_type=naive_time=18h_curcumin_vs_untreated	drug_treated_vs_control	False	CHEMBL140		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE10896_D_D_+_type=naive_time=4h_curcumin_vs_untreated	drug_treated_vs_control	False	CHEMBL140		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE10896_D_D_+_type=ROS_time=18h_curcumin_vs_untreated	drug_treated_vs_control	False	CHEMBL140		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE10896_D_D_+_type=ROS_time=4h_curcumin_vs_untreated	drug_treated_vs_control	False	CHEMBL140		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE11237_D_D_+_overall_celecoxib_vs_nodrug	drug_treated_vs_control	False	CHEMBL118	CHEMBL118	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE11324_D_D_+_overall_3hr_vs_0hr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE11324_D_D_+_overall_6hr_vs_0hr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE11324_D_D_+_overall_12hr_vs_0hr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE11393_D_D_+_overall_FCH_vs_ctr	other_DEG_comparison	False	CHEMBL1487		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE11393_D_D_+_overall_ATV_vs_ctr	other_DEG_comparison	False	CHEMBL1487		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE12051_D_D_+_overall_responder_vs_nonresponder	other_DEG_comparison	False	CHEMBL1201581		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE12211_D_D_+_overall_therapy_vs_before_therapy	other_DEG_comparison	False	CHEMBL941		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE12972_D_D_+_overall_treated_vs_ctr	drug_treated_vs_control	False	CHEMBL53463		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1417_D_D_+_overall_Camptothecin_Treated_vs_Untreated	drug_treated_vs_control	False	CHEMBL65		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE15947_D_D_+_time=24h_1_25_OH_2D_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE15947_D_D_+_time=48h_1_25_OH_2D_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE15947_D_D_+_time=6h_1_25_OH_2D_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE17009_D_D_+_overall_treated_vs_no_treated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE17635_D_D_+_overall_Patient_vs_Healthy	other_DEG_comparison	False	CHEMBL1622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE17635_D_D_+_overall_after_folic_acid_vs_Healthy	other_DEG_comparison	False	CHEMBL1622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=A_A_Kin_vs_A_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=B_B_Kin_vs_B_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=C_C_Kin_vs_C_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=D_D_Kin_vs_D_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=E_E_Kin_vs_E_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=F_F_Kin_vs_F_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=G_G_Kin_vs_G_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1922_D_D_+_type=H_H_Kin_vs_H_Ctrl	other_DEG_comparison	False	CHEMBL941	CHEMBL941	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2225_D_D_+_overall_estrogen_vs_ctr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE22600_D_D_+_type=2008_Estrogen_vs_ctr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE22600_D_D_+_type=PEO4_Estrogen_vs_ctr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE23031_D_D_+_overall_Ribavirin_vs_PBS	other_DEG_comparison	False	CHEMBL1643		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE23616_D_D_+_time=day16_MT19C_treated_tumor_vs_Na_ve_tumor	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE23616_D_D_+_time=day8_MT19C_treated_tumor_vs_Na_ve_tumor	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE23702_D_D_+_type=TG2-knockout-NB4_48-hour-treated_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE23702_D_D_+_type=TG2-knockout-NB4_72-hour-treated_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE23702_D_D_+_type=wild-type-NB4_48-hour-treated_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE23702_D_D_+_type=wild-type-NB4_72-hour-treated_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE2504_D_D_+_overall_TNFalpha-treated_Jurkat_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE2535_D_D_+_type=Leipzig_Responder_vs_Non-Responder	other_DEG_comparison	False	CHEMBL941		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2535_D_D_+_type=Mannheim_Responder_vs_Non-Responder	other_DEG_comparison	False	CHEMBL941		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26309_D_D_+_overall_LPA_vs_NO_LPA	other_DEG_comparison	False	CHEMBL117021		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26459_D_D_+_type=B7_E_vs_C	other_DEG_comparison	False	CHEMBL83	CHEMBL83	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26459_D_D_+_type=B7_OH_vs_C	other_DEG_comparison	False	CHEMBL83	CHEMBL83	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26459_D_D_+_type=B7_E+OH_vs_C	other_DEG_comparison	False	CHEMBL83	CHEMBL83	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26459_D_D_+_type=G11OH-T_E_vs_C	other_DEG_comparison	False	CHEMBL83	CHEMBL83	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26459_D_D_+_type=G11OH-T_OH_vs_C	other_DEG_comparison	False	CHEMBL83	CHEMBL83	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26459_D_D_+_type=G11OH-T_E+OH_vs_C	other_DEG_comparison	False	CHEMBL83	CHEMBL83	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE26834_D_D_+_overall_E2-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE26834_D_D_+_overall_IGF-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE27858_D_D_+_overall_treated24h_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE27858_D_D_+_overall_treated4weeks_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE27858_D_D_+_overall_treated4h_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE2964_D_D_+_overall_25uM_Zn_vs_Mannitol	other_DEG_comparison	False	CHEMBL3544910;CHEMBL689		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2964_D_D_+_overall_50uM_Zn_vs_Mannitol	other_DEG_comparison	False	CHEMBL3544910;CHEMBL689		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2964_D_D_+_overall_MGd_vs_Mannitol	other_DEG_comparison	False	CHEMBL3544910;CHEMBL689		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2964_D_D_+_overall_MGd_25uM_Zn_vs_Mannitol	other_DEG_comparison	False	CHEMBL3544910;CHEMBL689		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3037_D_D_+_overall_LPS_vs_ctr	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE30931_D_D_+_overall_Estrogen_vs_Cont	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE31432_D_D_+_overall_Trastuzumab_vs_Untreated	drug_treated_vs_control	False	CHEMBL1201585		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE31432_D_D_+_overall_Pertuzumab_vs_Untreated	drug_treated_vs_control	False	CHEMBL2007641		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE31432_D_D_+_overall_Trastuzumab+Pertuzumab_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE32473_D_D_+_overall_betamethasone_vs_baseline	other_disease_or_phenotype_vs_control	False	CHEMBL632		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE32473_D_D_+_overall_pimecrolimus_vs_baseline	drug_treated_vs_control	False	CHEMBL1200686		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE32569_D_D_+_overall_Post_vs_Pre	other_DEG_comparison	False	CHEMBL491473		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3647_D_D_+_overall_PR_vs_NR	other_DEG_comparison	False	CHEMBL1201576		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3647_D_D_+_overall_CR_vs_NR	other_DEG_comparison	False	CHEMBL1201576		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE38376_D_D_+_type=SKBR3_0.1uM_Lapatinib_vs_ctr	other_DEG_comparison	False	CHEMBL554		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE38376_D_D_+_type=SKBR3_1uM_Lapatinib_vs_ctr	other_DEG_comparison	False	CHEMBL554		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE38376_D_D_+_type=SKBR3-R_0.1uM_Lapatinib_vs_ctr	other_DEG_comparison	False	CHEMBL554		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE38376_D_D_+_type=SKBR3-R_1uM_Lapatinib_vs_ctr	other_DEG_comparison	False	CHEMBL554		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE39223_D_D_+_overall_Bevacizumab_vs_ctr	other_DEG_comparison	False	CHEMBL1201583		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE39413_D_D_+_overall_Bevacizumab_vs_ctr	other_DEG_comparison	False	CHEMBL1201583		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE42872_D_D_+_overall_Vemurafenib_vs_ctr	other_DEG_comparison	False	CHEMBL1229517		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE45643_D_D_+_type=PRB_E2_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE45643_D_D_+_type=vector_E2_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE4917_D_D_+_time=24hr_Dex-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE4917_D_D_+_time=2hr_Dex-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE4917_D_D_+_time=30min_Dex-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE4917_D_D_+_time=4hr_Dex-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE5106_D_D_+_overall_Testosterone_vs_Placebo	other_DEG_comparison	False	CHEMBL386630		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE5681_D_D_+_overall_Aplidin_vs_untreated	other_DEG_comparison	False	CHEMBL2447908		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE5681_D_D_+_overall_AraC_vs_untreated	other_DEG_comparison	False	CHEMBL2447908		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE5681_D_D_+_overall_Aplidin+AraC_vs_untreated	other_DEG_comparison	False	CHEMBL2447908		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE6400_D_D_+_overall_ActinomycinD_vs_Mannitol	other_DEG_comparison	False	CHEMBL689		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE6400_D_D_+_overall_1.25uM_sapphyrin_vs_Mannitol	other_DEG_comparison	False	CHEMBL689		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE6400_D_D_+_overall_2.5uM_sapphyrin_vs_Mannitol	other_DEG_comparison	False	CHEMBL689		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE6410_D_D_+_overall_Cisplatin_vs_ctr	other_DEG_comparison	False	CHEMBL11359		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE69078_D_D_+_type=KMS-11_Cfz_vs_ctr	other_DEG_comparison	False	CHEMBL451887		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE69078_D_D_+_type=KMS-34_Cfz_vs_ctr	other_DEG_comparison	False	CHEMBL451887		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE7561_D_D_+_overall_IGF-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE7708_D_D_+_overall_Bicalutamide_vs_ctr	other_DEG_comparison	False	CHEMBL409		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE7848_D_D_+_overall_actein40microg_vs_dmso	other_DEG_comparison	False	CHEMBL3391990		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE7848_D_D_+_overall_actein20microg_vs_dmso	other_DEG_comparison	False	CHEMBL3391990		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE8157_D_D_+_overall_pioglitazone_vs_ctr	other_DEG_comparison	False	CHEMBL595		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE8157_D_D_+_overall_after_pioglitazone_vs_ctr	other_DEG_comparison	False	CHEMBL595		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE8157_D_D_+_overall_case_vs_ctr	other_DEG_comparison	False	CHEMBL595		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1418_N_D_+_overall_imanitib_vs_ctr	GEO_disease_vs_control	True	CHEMBL941		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE1724_N_D_+_type=ctr_TGFbeta-treated_vs_medium	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE1724_N_D_+_type=FASSc_TGFbeta-treated_vs_medium	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE1724_N_D_+_type=IPF_TGFbeta-treated_vs_medium	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE29159_N_D_+_type=empty_vector_T3_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29159_N_D_+_type=THRA_T3_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29159_N_D_+_type=THRA_6a_mutant_T3_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29159_N_D_+_type=THRA_aI_mutant_T3_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29159_N_D_+_type=THRB_T3_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29159_N_D_+_type=THRB_15b_mutant_T3_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29159_N_D_+_type=THRB_bN_mutant_T3_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE25338_N_D_overall_tacrolimus_vs_placebo	GEO_disease_vs_control	True	CHEMBL3989887		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE28160_N_D_overall_Untreated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE28160_N_D_overall_Treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE29828_N_D_time=DAY2_cell=MV4-11_EPZ004777_vs_Vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29828_N_D_time=DAY4_cell=MV4-11_EPZ004777_vs_Vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29828_N_D_time=DAY6_cell=MOLM-13_EPZ004777_vs_Vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29828_N_D_time=DAY6_cell=MV4-11_EPZ004777_vs_Vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE30903_N_D_overall_ATP-treated_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE47386_N_D_type=CHP-212_100nM_BET_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE47386_N_D_type=CHP-212_1nM_BET_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE47386_N_D_type=SK-N-SH_100nM_BET_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE47386_N_D_type=SK-N-SH_1nM_BET_vs_vehicle	GEO_disease_vs_control	True	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE10432_N_N_+_overall_13-cis_RA_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE10590_N_N_+_overall_PostPrandial_vs_Wash_Out	other_DEG_comparison	False	CHEMBL2107910		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE10590_N_N_+_overall_3_weeks_Intervention_vs_Wash_Out	other_DEG_comparison	False	CHEMBL2107910		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE13899_N_N_+_overall_2_wk_vs_baseline	other_disease_or_phenotype_vs_control	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE16683_N_N_+_overall_Estradiol_vs_ctr	drug_treated_vs_control	False	CHEMBL135		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE19315_N_N_+_overall_LPS_vs_Untreated	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE19519_N_N_+_8h=4h_thapsigargin_vs_DMSO	other_DEG_comparison	False	CHEMBL96926		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE19519_N_N_+_8h=8h_tunicamycin_vs_DMSO	other_DEG_comparison	False	CHEMBL505513		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE20722_N_N_+_overall_edelfosine_vs_ctr	other_DEG_comparison	False	CHEMBL28509		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2111_N_N_+_overall_VOSO4_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2111_N_N_+_overall_ZnSO4_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2853_N_N_+_overall_ciprofibrate3_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661;CHEMBL557555		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2853_N_N_+_overall_ciprofibrate30_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661;CHEMBL557555		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2853_N_N_+_overall_ciprofibrate150_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661;CHEMBL557555		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE2853_N_N_+_overall_ciprofibrate400_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661;CHEMBL557555		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE29316_N_N_+_overall_SHH_treated_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE3040_N_N_+_time=16hr_DEX-16_vs_Vehicle-16	other_DEG_comparison	False	CHEMBL384467	CHEMBL384467	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3040_N_N_+_time=4hr_DEX-4_vs_Vehicle-4	other_DEG_comparison	False	CHEMBL384467	CHEMBL384467	exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3140_N_N_+_cell=APBMNC_LPS+_vs_LPS-	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3140_N_N_+_cell=CBMNC_LPS+_vs_LPS-	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3306_N_N_+_overall_treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE33520_N_N_+_overall_arsenic_trioxide_vs_unexposed	other_DEG_comparison	False	CHEMBL5483015		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3356_N_N_+_overall_metoprolol_vs_ctr	other_DEG_comparison	False	CHEMBL13		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3356_N_N_+_overall_nebivolol_vs_ctr	other_DEG_comparison	False	CHEMBL434394		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE3589_N_N_+_time=1h_thrombin_vs_ctr	other_DEG_comparison	False	CHEMBL2108110		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE4984_N_N_+_overall_LPS_vs_untreated	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE4984_N_N_+_overall_Vehicle_vs_untreated	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE53163_N_N_+_overall_IL-17A-treated_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE68849_N_N_+_overall_Influenza_treated_vs_No_virus_control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE7896_N_N_+_overall_Sheff_4_hesc_S1P_treated_vs_Sheff_4_hesc	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_HS_GSE8686_N_N_+_overall_atorvastatin_vs_vehicle	drug_treated_vs_control	False	CHEMBL1487;CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE8686_N_N_+_overall_atorvastatin_mevalonate_vs_vehicle	drug_treated_vs_control	False	CHEMBL1487;CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE8686_N_N_+_overall_SLx2119_vs_vehicle	other_DEG_comparison	False	CHEMBL1487;CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE9490_N_N_+_overall_10_uM_vs_0_uM	other_DEG_comparison	False	CHEMBL310604		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_HS_GSE9490_N_N_+_overall_100_uM_vs_0_uM	other_DEG_comparison	False	CHEMBL310604		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE1303_N_N_+_time=3h_Estr_vs_ctr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE1303_N_N_+_time=6h_Estr_vs_ctr	other_DEG_comparison	False	CHEMBL592868		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE14888_D_D_+_overall_metformin_vs_LA	other_DEG_comparison	False	CHEMBL1431		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE1582_D_D_+_type=Lacrimal_Testosterone_vs_Placebo	other_DEG_comparison	False	CHEMBL386630		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE1582_D_D_+_type=Meibomian_Testosterone_vs_Placebo	other_DEG_comparison	False	CHEMBL386630		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE1582_D_D_+_type=Submandibular_Testosterone_vs_Placebo	other_DEG_comparison	False	CHEMBL386630		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE1871_N_N_+_type=Simva_LPS_vs_Veh	other_DEG_comparison	False	CHEMBL1064;CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE1871_N_N_+_type=Veh_LPS_vs_Veh	other_DEG_comparison	False	CHEMBL1064;CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE18740_N_N_+_overall_Luteolin_vs_ctr	other_DEG_comparison	False	CHEMBL151		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE18740_N_N_+_overall_LPS_vs_ctr	other_DEG_comparison	False	CHEMBL151;CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE18740_N_N_+_overall_LPS_Luteolin_vs_ctr	other_DEG_comparison	False	CHEMBL151		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE21083_D_D_+_overall_HD_vs_ctr	other_DEG_comparison	False	CHEMBL1232164		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE24256_N_N_+_type=Female_Dexamethasone_vs_PBS	drug_treated_vs_control	False	CHEMBL384467		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE24256_N_N_+_type=Male_Dexamethasone_vs_PBS	drug_treated_vs_control	False	CHEMBL384467		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE30192_N_N_+_overall_5AC_treated_day3_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE3075_N_D_overall_nmd_untreated_vs_wild-type	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE3075_N_D_overall_nmd_treated_vs_wild-type	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE3078_N_N_+_overall_1uM_H202_vs_0uM_H202	other_DEG_comparison	False	CHEMBL71595		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE3078_N_N_+_overall_10uM_H203_vs_0uM_H202	other_DEG_comparison	False	CHEMBL71595		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE3078_N_N_+_overall_100uM_H204_vs_0uM_H202	other_DEG_comparison	False	CHEMBL71595		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE3078_N_N_+_overall_1000uM_H205_vs_0uM_H202	other_DEG_comparison	False	CHEMBL71595		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Heart_6mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Heart_20mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Kidney_6mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Kidney_20mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Liver_6mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Liver_20mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Skeletal_Muscle_6mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE31561_N_N_+_type=Skeletal_Muscle_20mgkg-1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE34305_N_D_overall_ethanol-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE34901_N_D_overall_E.coli-infected_IgG-treated_lungs_vs_Uninfected	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE34901_N_D_overall_E.coli-infected_anti-LIF-treated_lungs_vs_Uninfected	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE3565_N_+_D_+_type=DUSP1-_-_LPS_vs_ctr	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE3565_N_+_D_+_type=DUSP1+_+_LPS_vs_ctr	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE36875_N_D_+_overall_Untreated_diabetic_vs_Nondiabetic	drug_treated_vs_control	False	CHEMBL121		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE36875_N_D_+_overall_Rosi-treated_diabetic_vs_Nondiabetic	drug_treated_vs_control	False	CHEMBL121		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE37894_N_N_+_overall_JQ1_vs_vehicle	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE39413_D_D_+_overall_dibenzazepine_treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE39413_D_D_+_overall_Bevacizumab_treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE39752_N_D_+_overall_STZ-treated_vs_ctr	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4165_N_N_+_overall_Dexamethasone_vs_ctr	drug_treated_vs_control	False	CHEMBL384467		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE42190_N_D_+_overall_LPS_vs_Unstim	GEO_disease_vs_control	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Colon_Wild_Type+Quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Colon_POR-null_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Colon_POR-null+quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Ileum_Wild_Type+Quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Ileum_POR-null_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Ileum_POR-null+quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Jejunum_Wild_Type+Quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Jejunum_POR-null_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Jejunum_POR-null+quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Liver_Wild_Type+Quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Liver_POR-null_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4262_N_+_D_+_type=Liver_POR-null+quercetin_vs_Wild_Type	other_DEG_comparison	False	CHEMBL50		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE434_N_N_+_overall_Aldosterone_vs_ctr	other_DEG_comparison	False	CHEMBL273453		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE46410_N_N_+_overall_colistin_vs_saline	other_DEG_comparison	False	CHEMBL6067481;CHEMBL6067482		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4695_N_N_+_overall_fibroblast_et1treated_vs_fibroblast_et1control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4696_N_N_+_overall_fibroblast_5azatreated_vs_fibroblast_5azacontrol	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4712_N_N_+_overall_ET-treated_3h_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4712_N_N_+_overall_ET-treated_6h_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4712_N_N_+_overall_LPS-treated_3h_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4712_N_N_+_overall_LPS-treated_6h_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4712_N_N_+_overall_PA-treated_3h_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4712_N_N_+_overall_PA-treated_6h_vs_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE47426_N_+_D_+_overall_IL6raKO_vs_Ctrl	other_DEG_comparison	False	CHEMBL2074847		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE4768_N_N_+_type=chondrocyte_5azatreated_vs_control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4768_N_N_+_type=fibroblast_5azatreated_vs_5azacontrol	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE4768_N_N_+_type=osteoblast_5azatreated_vs_control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE49804_N_N_+_type=Caveolin-1_knockout_dexamethasone_vs_vehicle	drug_treated_vs_control	False	CHEMBL2108661;CHEMBL384467		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE49804_N_N_+_type=wild_type_dexamethasone_vs_vehicle	drug_treated_vs_control	False	CHEMBL2108661;CHEMBL384467		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE5140_N_N_+_overall_Creatine-treated_vs_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE53812_N_N_+_type=WT_estradiol_2h_vs_saline_24h	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE53812_N_N_+_type=WT_estradiol_24h_vs_saline_24h	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE53986_N_N_+_overall_LPS_vs_untreated	other_DEG_comparison	False	CHEMBL4630622		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE54681_N_D_+_overall_tamoxifen-day2_vs_ctr	GEO_disease_vs_control	False	CHEMBL83		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE54681_N_D_+_overall_tamoxifen-day3_vs_ctr	GEO_disease_vs_control	False	CHEMBL83		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE54681_N_D_+_overall_tamoxifen-day10_vs_ctr	GEO_disease_vs_control	False	CHEMBL83		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE54681_N_D_+_overall_tamoxifen-day28_vs_ctr	GEO_disease_vs_control	False	CHEMBL83		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE5497_N_N_+_overall_myoblast_treated_vs_myoblast_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE56423_N_+_D_+_overall_WT_estradiol_vs_WT_Saline	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE56423_N_+_D_+_overall_EAAE_estradiol_vs_WT_Saline	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE57275_N_D_+_overall_day30_infected_vs_uninfected	GEO_disease_vs_control	False	CHEMBL1431		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE57275_N_D_+_overall_day30_infected+metformin_treated_vs_uninfected	drug_treated_vs_control	False	CHEMBL1431		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE6089_N_N_+_overall_liver_High_Calorie_Diet_vs_liver_Control_Standard_Diet	other_DEG_comparison	False	CHEMBL165		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE6089_N_N_+_overall_liver_High_Calorie_Plus_Resveratrol_Diet_vs_liver_Control_Standard_Diet	other_DEG_comparison	False	CHEMBL165		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE62999_N_+_D_+_overall_KO_Untreated_vs_WT_Untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE6467_N_N_+_overall_Clozapine_treated_vs_Untreated_Control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE6467_N_N_+_overall_Haloperidol_treated_vs_Untreated_Control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE6511_N_N_+_overall_Clozapine_treated_vs_Untreated_Control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE6511_N_N_+_overall_Haloperidol_treated_vs_Untreated_Control	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_GEO_MM_GSE6578_N_+_D_+_overall_NY1DD_Sickle_Cell_Mouse_brains_vs_C57BL_6J_wild-type_mouse_brains	other_DEG_comparison	False	CHEMBL80		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=129P3_J_ACU_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=129P3_J_CHR_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=C57BL_6J_ACU_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=C57BL_6J_CHR_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=DBA_2J_ACU_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=DBA_2J_CHR_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=SWR_J_ACU_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE7762_N_N_+_type=SWR_J_CHR_vs_SAL	other_DEG_comparison	False	CHEMBL70		exact preferred-name match; exposure not independently confirmed
+CMP_GEO_MM_GSE857_D_D_+_overall_R6_2_untreated_vs_Wildtype_untreated	drug_treated_vs_control	False			unresolved generic/complex treatment annotation
+CMP_AE_HS_E_MTAB_10512_treated_vs_untreated_vehicle_5_azacytidine	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_10512_treated_vs_untreated_vehicle_5_azacytidine_2_micromolar_and_vitamin_c_100_micromolar	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_2978_treated_vs_untreated_none_azacitidine	drug_treated_vs_control	False	CHEMBL1489		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_2978_treated_vs_untreated_none_trabectedin	drug_treated_vs_control	False	CHEMBL450449		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_2979_treated_vs_untreated_none_azacitidine	drug_treated_vs_control	False	CHEMBL1489		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_2979_treated_vs_untreated_none_trabectedin	drug_treated_vs_control	False	CHEMBL450449		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_3263_treated_vs_untreated_none_simvastatin	other_DEG_comparison	False	CHEMBL1064		exact preferred-name match; exposure not independently confirmed
+CMP_AE_MM_E_MTAB_5319_treated_vs_untreated_none_tamoxifen	other_DEG_comparison	False	CHEMBL83		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_7572_treated_vs_untreated_none_dexamethasone	drug_treated_vs_control	False	CHEMBL384467		exact preferred-name match; exposure not independently confirmed
+CMP_AE_MM_E_MTAB_9344_treated_vs_untreated_vehicle_bisphenol_af	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed
+CMP_AE_HS_E_MTAB_9484_treated_vs_untreated_dmso_docetaxel	other_DEG_comparison	False	CHEMBL3545252	CHEMBL3545252	exact preferred-name match; exposure not independently confirmed
+CMP_AE_MM_E_MTAB_9820_treated_vs_untreated_vehicle_ep4_d	other_DEG_comparison	False	CHEMBL2108661		exact preferred-name match; exposure not independently confirmed

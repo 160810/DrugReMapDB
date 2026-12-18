@@ -1,0 +1,4 @@
+setting	valid_logFC_min_high	DEG_min_high	up_down_balance_min_high	valid_logFC_min_medium	DEG_min_medium	median_gene_overlap_min_high	median_gene_overlap_min_medium	applicable_workflows_min_high	applicable_workflows_min_medium	DEG_score_scale_count	input_score_scale_overlap
+lenient	10000	100	0.20	1000	30	0.20	0.05	4	2	100	0.20
+default	10000	200	0.25	1000	50	0.30	0.10	4	2	200	0.30
+strict	10000	500	0.30	2000	100	0.40	0.15	4	3	500	0.40

@@ -1,0 +1,2 @@
+unit_id	dataset_id	sample_score	deg_signal_score	algorithm_input_score	benchmark_context_score
+CMP_GEO_HS_GSE25101_N_D_overall_Ankylosing_spondylitis_vs_Normal	GSE25101	1.0	1.0	1.0	1.0

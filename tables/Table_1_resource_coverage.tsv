@@ -1,0 +1,5 @@
+source	datasets	samples	comparison_units	deg_records	Human	Mouse
+ArrayExpress	51	3089	97	4298933	80	17
+GEO	629	14988	1376	49901579	884	492
+TCGA-Xena	26	11213	446	9180177	446	0
+Total	706	29290	1919	63380689	1410	509

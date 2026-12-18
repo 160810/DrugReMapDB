@@ -1,0 +1,8 @@
+rule_class	matching_definition	minimum_group_size_high	minimum_group_size_medium	benchmark_context_label	benchmark_context_base_score
+drug_treated_or_perturbation	data_category contains drug_treated	6	3	low	0.2
+mouse_or_mouse_ortholog_mapped	mouse unit identifier or data_category contains mouse	6	3	medium	0.6
+human_disease_control_GEO_ArrayExpress	data_category is GEO_disease_vs_control or ArrayExpress_disease_vs_control	10	5	high	1.0
+TCGA_disease_vs_normal	data_category is TCGA_disease_vs_normal	20	10	high	1.0
+TCGA_stratification	TCGA source and category contains TCGA_stage, TCGA_subtype, or TCGA_survival	15	8	medium	0.6
+other_disease_or_phenotype	data_category contains disease or phenotype	10	5	medium	0.6
+default	no preceding rule matches	10	5	low	0.2

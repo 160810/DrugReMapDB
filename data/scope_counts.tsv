@@ -1,0 +1,5 @@
+scope	n_units	n_diseases	n_cohorts	n_clusters	n_sources
+all_common	393	83	120	118	3
+primary_scope_common	78	52	58	58	3
+primary_analysis	69	46	52	52	3
+extended_analysis	374	74	108	106	3

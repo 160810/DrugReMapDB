@@ -1,0 +1,22 @@
+metric	n_compared	max_absolute_difference	n_difference_gt_1e-10	missing_recomputed	missing_existing
+n_scored_drugs	1354	0.0	0	0	0
+n_positive_drugs	1354	0.0	0	0	0
+hit@10	1354	0.0	0	0	0
+precision@10	1354	0.0	0	0	0
+recall@10	1349	8.847089727481716e-17	0	0	0
+ndcg@10	1354	9.71445146547012e-17	0	0	0
+hit@20	1354	0.0	0	0	0
+precision@20	1354	0.0	0	0	0
+recall@20	1349	8.847089727481716e-17	0	0	0
+ndcg@20	1354	9.71445146547012e-17	0	0	0
+hit@50	1354	0.0	0	0	0
+precision@50	1354	0.0	0	0	0
+recall@50	1349	9.020562075079397e-17	0	0	0
+ndcg@50	1354	9.71445146547012e-17	0	0	0
+hit@100	1354	0.0	0	0	0
+precision@100	1354	0.0	0	0	0
+recall@100	1349	9.71445146547012e-17	0	0	0
+ndcg@100	1354	9.71445146547012e-17	0	0	0
+AUROC	0		0	0	1349
+AUPRC	0		0	0	1349
+KEY_COVERAGE	1354		0	0	0

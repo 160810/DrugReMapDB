@@ -1,0 +1,7 @@
+scope	scheme	space	metric	comparison	n_pairs	mean_delta	ci_low	ci_high
+primary	chembl36_phase3plus	native	ndcg@50	network_minus_spearman	69	-0.0063628026598858	-0.0191507751543968	0.0075095050327251
+primary	chembl36_phase3plus	native	AP	network_minus_spearman	69	0.0020023308524401	-0.0043550358657305	0.0088695543495328
+primary	chembl36_phase3plus	native	MRR	network_minus_spearman	69	-0.0154888281901066	-0.0406551597708914	0.0099615349067644
+primary	chembl36_phase3plus	shared	ndcg@50	network_minus_spearman	69	0.0012371514230927	-0.0295687919100716	0.0374716865862863
+primary	chembl36_phase3plus	shared	AP	network_minus_spearman	69	0.0058156625681579	-0.0083024359076159	0.0224592792476768
+primary	chembl36_phase3plus	shared	MRR	network_minus_spearman	69	0.0107184427749879	-0.0382548969997919	0.0777277461000185

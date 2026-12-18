@@ -1,0 +1,4 @@
+candidate_space	n_drugs	definition
+A1-A3_native	1601	LINCS signature drugs
+A4_native	4383	ChEMBL target-associated drugs
+shared	577	intersection of LINCS and target-associated drug IDs

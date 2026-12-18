@@ -1,0 +1,2 @@
+input_rows	output_rows	non_mouse_rows_kept	mouse_rows	mouse_rows_mapped_kept	mouse_rows_unmapped_dropped	unique_unmapped_mouse_symbols	unique_mapped_human_symbols
+62976818	57238920	45836964	17139854	11401956	5737898	320413	16234

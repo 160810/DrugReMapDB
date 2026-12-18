@@ -1,0 +1,4 @@
+setting	deg_high_n	deg_medium_n	deg_high_balance	deg_medium_valid_logfc	overlap_high	overlap_medium	alg_high_n	alg_medium_n	score_deg_high_n	score_overlap_high
+lenient	100	30	0.20	1000	0.20	0.05	4	2	100	0.20
+default	200	50	0.25	1000	0.30	0.10	4	2	200	0.30
+strict	500	100	0.30	2000	0.40	0.15	4	3	500	0.40

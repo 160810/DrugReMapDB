@@ -1,0 +1,707 @@
+cohort_id	source_id	accession	cohort_name	cohort_type	disease_name	disease_category	tissue_type	organism	platform	data_type	sample_size_total	publication_id	pubmed_id	doi	included_in_analysis	cohort_note	n_sample_records
+COH_TCGA_BLCA	SRC001	TCGA-BLCA	TCGA BLCA processed cohort	tcga_project	Bladder urothelial carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	426				TRUE		426
+COH_TCGA_BRCA	SRC001	TCGA-BRCA	TCGA BRCA processed cohort	tcga_project	Breast invasive carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	1218				TRUE		1218
+COH_TCGA_CESC	SRC001	TCGA-CESC	TCGA CESC processed cohort	tcga_project	Cervical squamous cell carcinoma and endocervical adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	308				TRUE		308
+COH_TCGA_CHOL	SRC001	TCGA-CHOL	TCGA CHOL processed cohort	tcga_project	Cholangiocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	45				TRUE		45
+COH_TCGA_COAD	SRC001	TCGA-COAD	TCGA COAD processed cohort	tcga_project	Colon adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	329				TRUE		329
+COH_TCGA_COADREAD	SRC001	TCGA-COADREAD	TCGA COADREAD processed cohort	tcga_project	Colon and rectal adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	434				TRUE		434
+COH_TCGA_ESCA	SRC001	TCGA-ESCA	TCGA ESCA processed cohort	tcga_project	Esophageal carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	196				TRUE		196
+COH_TCGA_GBM	SRC001	TCGA-GBM	TCGA GBM processed cohort	tcga_project	Glioblastoma multiforme	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	172				TRUE		172
+COH_TCGA_GBMLGG	SRC001	TCGA-GBMLGG	TCGA GBMLGG processed cohort	tcga_project	Glioma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	702				TRUE		702
+COH_TCGA_HNSC	SRC001	TCGA-HNSC	TCGA HNSC processed cohort	tcga_project	Head and neck squamous cell carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	566				TRUE		566
+COH_TCGA_KICH	SRC001	TCGA-KICH	TCGA KICH processed cohort	tcga_project	Kidney chromophobe	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	91				TRUE		91
+COH_TCGA_KIRC	SRC001	TCGA-KIRC	TCGA KIRC processed cohort	tcga_project	Kidney renal clear cell carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	606				TRUE		606
+COH_TCGA_KIRP	SRC001	TCGA-KIRP	TCGA KIRP processed cohort	tcga_project	Kidney renal papillary cell carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	323				TRUE		323
+COH_TCGA_LIHC	SRC001	TCGA-LIHC	TCGA LIHC processed cohort	tcga_project	Liver hepatocellular carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	423				TRUE		423
+COH_TCGA_LUAD	SRC001	TCGA-LUAD	TCGA LUAD processed cohort	tcga_project	Lung adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	576				TRUE		576
+COH_TCGA_LUNG	SRC001	TCGA-LUNG	TCGA LUNG processed cohort	tcga_project	Lung cancer	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	1129				TRUE		1129
+COH_TCGA_LUSC	SRC001	TCGA-LUSC	TCGA LUSC processed cohort	tcga_project	Lung squamous cell carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	553				TRUE		553
+COH_TCGA_PAAD	SRC001	TCGA-PAAD	TCGA PAAD processed cohort	tcga_project	Pancreatic adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	183				TRUE		183
+COH_TCGA_PCPG	SRC001	TCGA-PCPG	TCGA PCPG processed cohort	tcga_project	Pheochromocytoma and paraganglioma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	187				TRUE		187
+COH_TCGA_PRAD	SRC001	TCGA-PRAD	TCGA PRAD processed cohort	tcga_project	Prostate adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	550				TRUE		550
+COH_TCGA_READ	SRC001	TCGA-READ	TCGA READ processed cohort	tcga_project	Rectum adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	105				TRUE		105
+COH_TCGA_STAD	SRC001	TCGA-STAD	TCGA STAD processed cohort	tcga_project	Stomach adenocarcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	417				TRUE		417
+COH_TCGA_THCA	SRC001	TCGA-THCA	TCGA THCA processed cohort	tcga_project	Thyroid carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	572				TRUE		572
+COH_TCGA_UCEC	SRC001	TCGA-UCEC	TCGA UCEC processed cohort	tcga_project	Uterine corpus endometrial carcinoma	TCGA		Homo sapiens	RNA-seq	Processed differential expression results	201				TRUE		201
+COH_GEO_HS_GSE10433	SRC002	GSE10433	GEO GSE10433 cohort	geo_gse	acne	GEO	/	Homo sapiens	GPL571	Expression profiling by array	12		18317594		TRUE		12
+COH_GEO_HS_GSE10896	SRC002	GSE10896	GEO GSE10896 cohort	geo_gse	chronic obstructive pulmonary disease (COPD)	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		18421014		TRUE		24
+COH_GEO_HS_GSE11237	SRC002	GSE11237	GEO GSE11237 cohort	geo_gse	colorectal adenocarcinoma	GEO	/	Homo sapiens	GPL8300	Expression profiling by array	23		18653328		TRUE		23
+COH_GEO_HS_GSE11324	SRC002	GSE11324	GEO GSE11324 cohort	geo_gse	breast cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	12		17013392		TRUE		12
+COH_GEO_HS_GSE11352	SRC002	GSE11352	GEO GSE11352 cohort	geo_gse	breast cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	18		17542648		TRUE		18
+COH_GEO_HS_GSE11393	SRC002	GSE11393	GEO GSE11393 cohort	geo_gse	familial combined hyperlipidemia (FCH)	GEO	/	Homo sapiens	GPL571	Expression profiling by array	9		18681780		TRUE		9
+COH_GEO_HS_GSE11440	SRC002	GSE11440	GEO GSE11440 cohort	geo_gse	colon cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	6		18694510;19732436;21864507		TRUE		6
+COH_GEO_HS_GSE11506	SRC002	GSE11506	GEO GSE11506 cohort	geo_gse	Breast Cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	9		17510434		TRUE		9
+COH_GEO_HS_GSE12051	SRC002	GSE12051	GEO GSE12051 cohort	geo_gse	rheumatoid arthritis (RA)	GEO	whole blood	Homo sapiens	GPL2507	Expression profiling by array	44		19847310		TRUE		44
+COH_GEO_HS_GSE12211	SRC002	GSE12211	GEO GSE12211 cohort	geo_gse	Chronic myelogenous leukemia response to imatinib	GEO	/	Homo sapiens	GPL571	Expression profiling by array	12		19052557		TRUE		12
+COH_GEO_HS_GSE12972	SRC002	GSE12972	GEO GSE12972 cohort	geo_gse	human liposarcoma	GEO	/	Homo sapiens	GPL96	Expression profiling by array	38		18959781		TRUE		38
+COH_GEO_HS_GSE13280	SRC002	GSE13280	GEO GSE13280 cohort	geo_gse	paediatric acute lymphoblastic leukaemia	GEO	/	Homo sapiens	GPL96	Expression profiling by array	44		18941120		TRUE		44
+COH_GEO_HS_GSE1417	SRC002	GSE1417	GEO GSE1417 cohort	geo_gse	Cancer (HeLa cervical cancer model)?	GEO		Homo sapiens	GPL96	Expression profiling by array	7		15026349		TRUE		7
+COH_GEO_HS_GSE15490	SRC002	GSE15490	GEO GSE15490 cohort	geo_gse	chronic lymphocytic leukemia (CLL)	GEO	/	Homo sapiens	GPL570	Expression profiling by array	50		20966934		TRUE		50
+COH_GEO_HS_GSE15781	SRC002	GSE15781	GEO GSE15781 cohort	geo_gse	rectal adenocarcinomas	GEO	tumour/normal tissue	Homo sapiens	GPL2986	Expression profiling by array	42		19969511		TRUE		42
+COH_GEO_HS_GSE15947	SRC002	GSE15947	GEO GSE15947 cohort	geo_gse	Prostate cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		20070897		TRUE		24
+COH_GEO_HS_GSE1682	SRC002	GSE1682	GEO GSE1682 cohort	geo_gse	Human Brain (Hs 683) glioma	GEO		Homo sapiens	GPL96	Expression profiling by array	12		16309724		TRUE		12
+COH_GEO_HS_GSE17009	SRC002	GSE17009	GEO GSE17009 cohort	geo_gse		GEO	/	Homo sapiens	GPL570	Expression profiling by array	6		20137089		TRUE		6
+COH_GEO_HS_GSE17635	SRC002	GSE17635	GEO GSE17635 cohort	geo_gse	type 1 diabetes	GEO	/	Homo sapiens	GPL2700	Expression profiling by array	32		19706161		TRUE		32
+COH_GEO_HS_GSE17708	SRC002	GSE17708	GEO GSE17708 cohort	geo_gse	Lung Adenocarcinoma	GEO	/	Homo sapiens	GPL570	Expression profiling by array	26		20007254		TRUE		26
+COH_GEO_HS_GSE1805	SRC002	GSE1805	GEO GSE1805 cohort	geo_gse	Leukemia	GEO		Homo sapiens	GPL8300	Expression profiling by array	8		15477587		TRUE		8
+COH_GEO_HS_GSE18198	SRC002	GSE18198	GEO GSE18198 cohort	geo_gse	T-cell acute lymphoblastic leukemia (T-ALL)	GEO	/	Homo sapiens	GPL570	Expression profiling by array	12		19907488		TRUE		12
+COH_GEO_HS_GSE1823	SRC002	GSE1823	GEO GSE1823 cohort	geo_gse	Ewing family tumor	GEO		Homo sapiens	GPL91	Expression profiling by array	9		15170886;15548687		TRUE		9
+COH_GEO_HS_GSE19136	SRC002	GSE19136	GEO GSE19136 cohort	geo_gse	left internal mammary artery (LIMA)	GEO	/	Homo sapiens	GPL570	Expression profiling by array	12				TRUE		12
+COH_GEO_HS_GSE1922	SRC002	GSE1922	GEO GSE1922 cohort	geo_gse	Leukemia	GEO		Homo sapiens	GPL96	Expression profiling by array	6				TRUE		48
+COH_GEO_HS_GSE20211	SRC002	GSE20211	GEO GSE20211 cohort	geo_gse	chronic lymphocytic leukemia	GEO	/	Homo sapiens	GPL570	Expression profiling by array	26		20613784		TRUE		26
+COH_GEO_HS_GSE20247	SRC002	GSE20247	GEO GSE20247 cohort	geo_gse	diabetic nephropathy	GEO	/	Homo sapiens	GPL6884	Expression profiling by array	18		20197308		TRUE		18
+COH_GEO_HS_GSE2067	SRC002	GSE2067	GEO GSE2067 cohort	geo_gse	Hepatitis C Virus Infection	GEO		Homo sapiens	GPL96	Expression profiling by array	6		16876223		TRUE		6
+COH_GEO_HS_GSE21231	SRC002	GSE21231	GEO GSE21231 cohort	geo_gse	Ulcerative Colitis, UC	GEO	peripheral blood	Homo sapiens	GPL6244	Expression profiling by array	40		20941359		TRUE		40
+COH_GEO_HS_GSE2189	SRC002	GSE2189	GEO GSE2189 cohort	geo_gse	Lung Cancer	GEO		Homo sapiens	GPL96	Expression profiling by array	18		15867382		TRUE		18
+COH_GEO_HS_GSE22152	SRC002	GSE22152	GEO GSE22152 cohort	geo_gse	glucocorticoid resistant and sensitive acute lymphoblastic leukemia cell lines	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		21092265		TRUE		24
+COH_GEO_HS_GSE2222	SRC002	GSE2222	GEO GSE2222 cohort	geo_gse	Breast Cancer	GEO		Homo sapiens	GPL96	Expression profiling by array	9		15958562		TRUE		9
+COH_GEO_HS_GSE2225	SRC002	GSE2225	GEO GSE2225 cohort	geo_gse	Antiestrogen and aromatase   breast cancer cells	GEO		Homo sapiens	GPL96	Expression profiling by array	18		15831674		TRUE		18
+COH_GEO_HS_GSE22600	SRC002	GSE22600	GEO GSE22600 cohort	geo_gse	Ovarian cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	15		20959477		TRUE		15
+COH_GEO_HS_GSE22606	SRC002	GSE22606	GEO GSE22606 cohort	geo_gse	prostate cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	12		21324924		TRUE		12
+COH_GEO_HS_GSE2292	SRC002	GSE2292	GEO GSE2292 cohort	geo_gse	breast cancer	GEO		Homo sapiens	GPL201	Expression profiling by array	45		15802376		TRUE		45
+COH_GEO_HS_GSE23031	SRC002	GSE23031	GEO GSE23031 cohort	geo_gse		GEO	liver	Homo sapiens	GPL570	Expression profiling by array	6		21254160		TRUE		6
+COH_GEO_HS_GSE2322	SRC002	GSE2322	GEO GSE2322 cohort	geo_gse	Pulmonary inflammation��	GEO		Homo sapiens	GPL96	Expression profiling by array	58		16861384		TRUE		58
+COH_GEO_HS_GSE23616	SRC002	GSE23616	GEO GSE23616 cohort	geo_gse	Xenograft ovarian tumors	GEO	xenograft tumor	Homo sapiens	GPL6244	Expression profiling by array	15		21781307		TRUE		15
+COH_GEO_HS_GSE23687	SRC002	GSE23687	GEO GSE23687 cohort	geo_gse	Juvenile Idiopathic Arthritis, JIA	GEO	/	Homo sapiens	GPL570	Expression profiling by array	22		20827233		TRUE		22
+COH_GEO_HS_GSE23702	SRC002	GSE23702	GEO GSE23702 cohort	geo_gse	acute promyelocytic leukemia (APL)	GEO	/	Homo sapiens	GPL6244	Expression profiling by array	18		20739659		TRUE		18
+COH_GEO_HS_GSE2504	SRC002	GSE2504	GEO GSE2504 cohort	geo_gse	Leukemia	GEO		Homo sapiens	GPL96	Expression profiling by array	9		15890899		TRUE		9
+COH_GEO_HS_GSE2535	SRC002	GSE2535	GEO GSE2535 cohort	geo_gse	Chronic Myelogenous Leukemia (CML)?	GEO	blood, bone marrow	Homo sapiens	GPL8300	Expression profiling by array	28		15820940		TRUE		28
+COH_GEO_HS_GSE26104	SRC002	GSE26104	GEO GSE26104 cohort	geo_gse	Multiple Sclerosis, MS	GEO	/	Homo sapiens	GPL570	Expression profiling by array	32		21886806		TRUE		32
+COH_GEO_HS_GSE26309	SRC002	GSE26309	GEO GSE26309 cohort	geo_gse	gastric cancer	GEO	/	Homo sapiens	GPL571	Expression profiling by array	12		21284875		TRUE		12
+COH_GEO_HS_GSE26459	SRC002	GSE26459	GEO GSE26459 cohort	geo_gse	breast cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		21233418		TRUE		24
+COH_GEO_HS_GSE26834	SRC002	GSE26834	GEO GSE26834 cohort	geo_gse	breast cancer	GEO	/	Homo sapiens	GPL571	Expression profiling by array	17		21541704		TRUE		17
+COH_GEO_HS_GSE26888	SRC002	GSE26888	GEO GSE26888 cohort	geo_gse	Large RS-like factor SON knockdown effect in HeLa cervical cancer cell line	GEO	cervical cancer cell line HeLa	Homo sapiens	GPL571	Expression profiling by array	6		21504830		TRUE		6
+COH_GEO_HS_GSE27858	SRC002	GSE27858	GEO GSE27858 cohort	geo_gse	Chronic lymphocytic leukemia response to antisense Bcl-2  SPC2996	GEO	whole peripheral blood	Homo sapiens	GPL570	Expression profiling by array	56		21358717		TRUE		56
+COH_GEO_HS_GSE27973	SRC002	GSE27973	GEO GSE27973 cohort	geo_gse	rhinovirus infection	GEO	bronchi	Homo sapiens	GPL570	Expression profiling by array	16		22808255		TRUE		16
+COH_GEO_HS_GSE28177	SRC002	GSE28177	GEO GSE28177 cohort	geo_gse	HIV Infection	GEO	jejunum	Homo sapiens	GPL570	Expression profiling by array	6		21345945		TRUE		6
+COH_GEO_HS_GSE28645	SRC002	GSE28645	GEO GSE28645 cohort	geo_gse	/	GEO		Homo sapiens	GPL570	Expression profiling by array	14		22072566;24648347		TRUE		14
+COH_GEO_HS_GSE29384	SRC002	GSE29384	GEO GSE29384 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	6		22282654		TRUE		6
+COH_GEO_HS_GSE2964	SRC002	GSE2964	GEO GSE2964 cohort	geo_gse	Motexafin gadolinium and zinc  Ramos B-cell lymphoma line	GEO		Homo sapiens	GPL570	Expression profiling by array	18		16357179		TRUE		18
+COH_GEO_HS_GSE30174	SRC002	GSE30174	GEO GSE30174 cohort	geo_gse	External beam radiation therapy  prostate cancer patients	GEO	peripheral blood	Homo sapiens	GPL570	Expression profiling by array	80		23022913		TRUE		80
+COH_GEO_HS_GSE3037	SRC002	GSE3037	GEO GSE3037 cohort	geo_gse	sepsis-induced acute lung injury (ALI)	GEO		Homo sapiens	GPL96	Expression profiling by array	24		17581740		TRUE		24
+COH_GEO_HS_GSE30531	SRC002	GSE30531	GEO GSE30531 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	30		21873567		TRUE		30
+COH_GEO_HS_GSE30931	SRC002	GSE30931	GEO GSE30931 cohort	geo_gse	Proteasome  Bortezomib  MCF7 breast cancer cells	GEO		Homo sapiens	GPL10558	Expression profiling by array	12		21862633		TRUE		12
+COH_GEO_HS_GSE31019	SRC002	GSE31019	GEO GSE31019 cohort	geo_gse	Ras/MEK inhibition  IFN-alpha treated cancer cell line	GEO		Homo sapiens	GPL6244	Expression profiling by array	30		22970192		TRUE		30
+COH_GEO_HS_GSE31432	SRC002	GSE31432	GEO GSE31432 cohort	geo_gse	Ovarian cancer xenograft tumor response to trastuzumab and pertuzumab	GEO		Homo sapiens	GPL6947	Expression profiling by array	23		22549178		TRUE		23
+COH_GEO_HS_GSE31652	SRC002	GSE31652	GEO GSE31652 cohort	geo_gse		GEO		Homo sapiens	GPL571	Expression profiling by array	30		22677045		TRUE		30
+COH_GEO_HS_GSE32323	SRC002	GSE32323	GEO GSE32323 cohort	geo_gse	5-aza-2��-deoxycytidine  colorectal cancer cell lines	GEO	normal, homogenized	Homo sapiens	GPL570	Expression profiling by array	10		22399497		TRUE		44
+COH_GEO_HS_GSE32473	SRC002	GSE32473	GEO GSE32473 cohort	geo_gse		GEO	?skin biopsy?	Homo sapiens	GPL570	Expression profiling by array	30		22142306		TRUE		30
+COH_GEO_HS_GSE32569	SRC002	GSE32569	GEO GSE32569 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	12		23630200		TRUE		12
+COH_GEO_HS_GSE33316	SRC002	GSE33316	GEO GSE33316 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	10		22108827		TRUE		10
+COH_GEO_HS_GSE33658	SRC002	GSE33658	GEO GSE33658 cohort	geo_gse	Anastrozole/Fulvestrant/Gefitinib neoadjuvant therapy of estrogen receptor positive breast cancer patients	GEO		Homo sapiens	GPL570	Expression profiling by array	22		21792626		TRUE		22
+COH_GEO_HS_GSE34111	SRC002	GSE34111	GEO GSE34111 cohort	geo_gse	Quadriceps muscle from cancer patients before and after surgery	GEO	skeletal muscle	Homo sapiens	GPL570	Expression profiling by array	30		22452944		TRUE		30
+COH_GEO_HS_GSE3647	SRC002	GSE3647	GEO GSE3647 cohort	geo_gse	Follicular lymphoma lymph node	GEO		Homo sapiens	GPL3113	Expression profiling by array	24		12571354		TRUE		24
+COH_GEO_HS_GSE37645	SRC002	GSE37645	GEO GSE37645 cohort	geo_gse		GEO	Pancreatic ductal adenocarcinoma tumor xenograft	Homo sapiens	GPL570	Expression profiling by array	18		22752426		TRUE		18
+COH_GEO_HS_GSE38376	SRC002	GSE38376	GEO GSE38376 cohort	geo_gse		GEO		Homo sapiens	GPL6947	Expression profiling by array	18		22864381		TRUE		18
+COH_GEO_HS_GSE39073	SRC002	GSE39073	GEO GSE39073 cohort	geo_gse	Acute myeloid leukemia cell line Kasumi-1 response to dasatinib treatment and withdrawal	GEO		Homo sapiens	GPL6244	Expression profiling by array	9		24211243		TRUE		9
+COH_GEO_HS_GSE39223	SRC002	GSE39223	GEO GSE39223 cohort	geo_gse		GEO	U87-EV human glioblastoma xenograft tumour	Homo sapiens	GPL570	Expression profiling by array	9		23871637		TRUE		9
+COH_GEO_HS_GSE39413	SRC002	GSE39413	GEO GSE39413 cohort	geo_gse		GEO	U87-EV human glioblastoma xenograft	Homo sapiens; Mus musculus	GPL1261	Expression profiling by array	14		23871637		TRUE		14
+COH_GEO_HS_GSE3983	SRC002	GSE3983	GEO GSE3983 cohort	geo_gse	chronic hepatitis C?	GEO		Homo sapiens	GPL3307	Expression profiling by array	8		16782544		TRUE		8
+COH_GEO_HS_GSE40266	SRC002	GSE40266	GEO GSE40266 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	9		23824740		TRUE		9
+COH_GEO_HS_GSE4084	SRC002	GSE4084	GEO GSE4084 cohort	geo_gse	prostate cancer	GEO		Homo sapiens; Mus musculus	GPL3349	Expression profiling by array	52		16707422		TRUE		52
+COH_GEO_HS_GSE4090	SRC002	GSE4090	GEO GSE4090 cohort	geo_gse	acute gout?	GEO		Homo sapiens	GPL3386	Expression profiling by array	16		16188942		TRUE		16
+COH_GEO_HS_GSE42872	SRC002	GSE42872	GEO GSE42872 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	6		24469106		TRUE		6
+COH_GEO_HS_GSE444	SRC002	GSE444	GEO GSE444 cohort	geo_gse	colon cancer	GEO		Homo sapiens	GPL8300	Expression profiling by array	10		14996990		TRUE		10
+COH_GEO_HS_GSE45643	SRC002	GSE45643	GEO GSE45643 cohort	geo_gse	Estradiol  MCF7 breast cancer cells expressing progesterone receptor-B	GEO		Homo sapiens	GPL10558	Expression profiling by array	12		24469035		TRUE		12
+COH_GEO_HS_GSE45867	SRC002	GSE45867	GEO GSE45867 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	16		24449571;25927832		TRUE		40
+COH_GEO_HS_GSE4717	SRC002	GSE4717	GEO GSE4717 cohort	geo_gse	?Glioblastoma	GEO		Homo sapiens	GPL96	Expression profiling by array	12		16909125		TRUE		12
+COH_GEO_HS_GSE47542	SRC002	GSE47542	GEO GSE47542 cohort	geo_gse		GEO		Homo sapiens	GPL6480	Expression profiling by array	12		24879793		TRUE		24
+COH_GEO_HS_GSE4917	SRC002	GSE4917	GEO GSE4917 cohort	geo_gse	Glucocorticoid receptor activation  breast cancer cells	GEO		Homo sapiens	GPL96	Expression profiling by array	24		16690749		TRUE		24
+COH_GEO_HS_GSE5106	SRC002	GSE5106	GEO GSE5106 cohort	geo_gse	HIV	GEO	muscle	Homo sapiens	GPL571	Expression profiling by array	19		17440010		TRUE		19
+COH_GEO_HS_GSE51402	SRC002	GSE51402	GEO GSE51402 cohort	geo_gse	Interleukin-3  acute myeloid leukemia patient mononuclear cells	GEO		Homo sapiens	GPL6244	Expression profiling by array	16		24598054		TRUE		16
+COH_GEO_HS_GSE5230	SRC002	GSE5230	GEO GSE5230 cohort	geo_gse	Hepatoma?	GEO		Homo sapiens	GPL570	Expression profiling by array	16		16854234		TRUE		16
+COH_GEO_HS_GSE52452	SRC002	GSE52452	GEO GSE52452 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	12		24466111		TRUE		12
+COH_GEO_HS_GSE54979	SRC002	GSE54979	GEO GSE54979 cohort	geo_gse	Methyltransferase EZH2 inhibition  ARID1A mutated ovarian clear cell cancer cell line	GEO		Homo sapiens	GPL10558	Expression profiling by array	9		25686104		TRUE		9
+COH_GEO_HS_GSE5542	SRC002	GSE5542	GEO GSE5542 cohort	geo_gse	disease-specific	GEO		Homo sapiens	GPL96	Expression profiling by array	32		16800785		TRUE		32
+COH_GEO_HS_GSE5681	SRC002	GSE5681	GEO GSE5681 cohort	geo_gse	Aplidin and cytarabine  diffuse large B cell lymphoma cell line	GEO		Homo sapiens	GPL571	Expression profiling by array	14		17713546		TRUE		14
+COH_GEO_HS_GSE57728	SRC002	GSE57728	GEO GSE57728 cohort	geo_gse	CREB-Binding Protein Inhibitor ICG-001  pancreatic cancer cell line	GEO		Homo sapiens	GPL570	Expression profiling by array	12		25082960		TRUE		16
+COH_GEO_HS_GSE62460	SRC002	GSE62460	GEO GSE62460 cohort	geo_gse	Oral histone deacetylase  ST7612AA1  diffuse large B-cell lymphoma in vitro models	GEO		Homo sapiens	GPL10558	Expression profiling by array	12		25671299		TRUE		12
+COH_GEO_HS_GSE62533	SRC002	GSE62533	GEO GSE62533 cohort	geo_gse	Chronic lymphocytic leukemia cells response to the neutralization of  of apoptosis proteins	GEO		Homo sapiens	GPL570	Expression profiling by array	12		26096065		TRUE		12
+COH_GEO_HS_GSE6400	SRC002	GSE6400	GEO GSE6400 cohort	geo_gse	Lung cancer	GEO		Homo sapiens	GPL570	Expression profiling by array	12		17233922		TRUE		12
+COH_GEO_HS_GSE6410	SRC002	GSE6410	GEO GSE6410 cohort	geo_gse	NSCLC	GEO		Homo sapiens	GPL201	Expression profiling by array	6		18074354		TRUE		6
+COH_GEO_HS_GSE6495	SRC002	GSE6495	GEO GSE6495 cohort	geo_gse	T-cell acute lymphoblastic leukemia cell line response to Notch receptor inhibition	GEO		Homo sapiens	GPL570	Expression profiling by array	6		17560996		TRUE		6
+COH_GEO_HS_GSE6519	SRC002	GSE6519	GEO GSE6519 cohort	geo_gse	Infantile neuroaxonal dystrophy? (	GEO		Papio anubis; Homo sapiens	GPL570	Expression profiling by array	12		17426818		TRUE		12
+COH_GEO_HS_GSE66837	SRC002	GSE66837	GEO GSE66837 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	12		25486480;26036413		TRUE		12
+COH_GEO_HS_GSE66854	SRC002	GSE66854	GEO GSE66854 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	12		25486480;26036413		TRUE		12
+COH_GEO_HS_GSE69078	SRC002	GSE69078	GEO GSE69078 cohort	geo_gse	Multiple myeloma cell lines with acquired resistance to chemotherapeutic  carfilzomib	GEO		Homo sapiens	GPL570	Expression profiling by array	12		26109433		TRUE		12
+COH_GEO_HS_GSE6914	SRC002	GSE6914	GEO GSE6914 cohort	geo_gse	Non-small cell lung cancer	GEO		Homo sapiens	GPL96	Expression profiling by array	20		17483357		TRUE		20
+COH_GEO_HS_GSE6930	SRC002	GSE6930	GEO GSE6930 cohort	geo_gse	Ewing sarcoma?	GEO		Homo sapiens	GPL4685	Expression profiling by array	68		17425403		TRUE		68
+COH_GEO_HS_GSE7114	SRC002	GSE7114	GEO GSE7114 cohort	geo_gse	?Chronic Myelogenous Leukemia	GEO		Homo sapiens	GPL8300	Expression profiling by array	10		17403535		TRUE		10
+COH_GEO_HS_GSE7561	SRC002	GSE7561	GEO GSE7561 cohort	geo_gse	breast cancer	GEO	/	Homo sapiens	GPL571	Expression profiling by array	11		18757322		TRUE		11
+COH_GEO_HS_GSE7708	SRC002	GSE7708	GEO GSE7708 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	14		17566103		TRUE		14
+COH_GEO_HS_GSE7848	SRC002	GSE7848	GEO GSE7848 cohort	geo_gse	Breast Cancer	GEO	/	Homo sapiens	GPL571	Expression profiling by array	16		17621630		TRUE		16
+COH_GEO_HS_GSE7868	SRC002	GSE7868	GEO GSE7868 cohort	geo_gse	Prostate cancer cell line response to dihydrotestosterone	GEO		Homo sapiens	GPL570	Expression profiling by array	9		17679089		TRUE		9
+COH_GEO_HS_GSE8157	SRC002	GSE8157	GEO GSE8157 cohort	geo_gse	PCOS	GEO	Vastus lateralis muscle	Homo sapiens	GPL570	Expression profiling by array	43		18560589		TRUE		43
+COH_GEO_HS_GSE8588	SRC002	GSE8588	GEO GSE8588 cohort	geo_gse	Adrenocortical Carcinoma	GEO	/	Homo sapiens	GPL570	Expression profiling by array	9		19095052		TRUE		9
+COH_GEO_HS_GSE8597	SRC002	GSE8597	GEO GSE8597 cohort	geo_gse	Estradiol  breast cancer cell line in the absence of protein synthesis	GEO		Homo sapiens	GPL570	Expression profiling by array	16		17986456		TRUE		16
+COH_GEO_HS_GSE8832	SRC002	GSE8832	GEO GSE8832 cohort	geo_gse	Polyamide-chlorambucil conjugate 1R-Chl  leukemia cell line	GEO		Homo sapiens	GPL570	Expression profiling by array	6		18413791		TRUE		6
+COH_GEO_HS_GSE8853	SRC002	GSE8853	GEO GSE8853 cohort	geo_gse	eosinophilic esophagitis	GEO		Homo sapiens	GPL570	Expression profiling by array	6		18073124;20208004		TRUE		6
+COH_GEO_HS_GSE1418	SRC002	GSE1418	GEO GSE1418 cohort	geo_gse	Chronic Myeloid Leukemia��CML	GEO	bone marrow tissue	Homo sapiens	GPL201	Expression profiling by array	14		15618956		TRUE		14
+COH_GEO_HS_GSE1724	SRC002	GSE1724	GEO GSE1724 cohort	geo_gse	Idiopathic Pulmonary Fibrosis (IPF) & Systemic Sclerosis (SSc)	GEO	lung tissue	Homo sapiens	GPL8300	Expression profiling by array	18		15571627		TRUE		18
+COH_GEO_HS_GSE29159	SRC002	GSE29159	GEO GSE29159 cohort	geo_gse	renal clear cell carcinoma (RCCC) and  hepatocellular carcinoma (HCC)	GEO	/	Homo sapiens	GPL6244	Expression profiling by array	42		21622534		TRUE		42
+COH_GEO_HS_GSE36083	SRC002	GSE36083	GEO GSE36083 cohort	geo_gse		GEO	placenta??	Homo sapiens	GPL570	Expression profiling by array	6		22542907		TRUE		6
+COH_GEO_HS_GSE36321	SRC002	GSE36321	GEO GSE36321 cohort	geo_gse		GEO		Homo sapiens	GPL571	Expression profiling by array	9		23075850		TRUE		9
+COH_GEO_HS_GSE923	SRC002	GSE923	GEO GSE923 cohort	geo_gse	Cystic Fibrosis-associated Infections	GEO		Homo sapiens	GPL96	Expression profiling by array	19		15494517		TRUE		19
+COH_GEO_HS_GSE10072	SRC002	GSE10072	GEO GSE10072 cohort	geo_gse	lung adenocarcinoma	GEO	/	Homo sapiens	GPL96	Expression profiling by array	107		18297132		TRUE		107
+COH_GEO_HS_GSE1009	SRC002	GSE1009	GEO GSE1009 cohort	geo_gse	Diabetic nephropathy	GEO	glomeruli from human kidneys	Homo sapiens	GPL8300	Expression profiling by array	6		15042541		TRUE		6
+COH_GEO_HS_GSE1010	SRC002	GSE1010	GEO GSE1010 cohort	geo_gse	Familiar Combined Hyperlipidemia��FCHL	GEO		Homo sapiens	GPL96	Expression profiling by array	24				TRUE		24
+COH_GEO_HS_GSE10325	SRC002	GSE10325	GEO GSE10325 cohort	geo_gse	systemic lupus erythematosus	GEO	Peripheral blood	Homo sapiens	GPL96	Expression profiling by array	67		18275831;23826184		TRUE		67
+COH_GEO_HS_GSE10500	SRC002	GSE10500	GEO GSE10500 cohort	geo_gse	Rheumatoid Arthritis, RA	GEO	/	Homo sapiens	GPL8300	Expression profiling by array	8		18345002		TRUE		8
+COH_GEO_HS_GSE10946	SRC002	GSE10946	GEO GSE10946 cohort	geo_gse	polycystic ovary syndrome	GEO	luteinized cumulus cells	Homo sapiens	GPL570	Expression profiling by array	23		19141487		TRUE		23
+COH_GEO_HS_GSE11199	SRC002	GSE11199	GEO GSE11199 cohort	geo_gse	Tuberculosis	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		19057661		TRUE		24
+COH_GEO_HS_GSE1122	SRC002	GSE1122	GEO GSE1122 cohort	geo_gse	Emphysema	GEO	lung tissue	Homo sapiens	GPL80	Expression profiling by array	15		15284076		TRUE		15
+COH_GEO_HS_GSE11223	SRC002	GSE11223	GEO GSE11223 cohort	geo_gse	Ulcerative colitis	GEO	colon	Homo sapiens	GPL1708	Expression profiling by array	202		18523026		TRUE		202
+COH_GEO_HS_GSE11501	SRC002	GSE11501	GEO GSE11501 cohort	geo_gse	Celiac disease	GEO	Peripheral blood	Homo sapiens	GPL6104	Expression profiling by array	132		19128478		TRUE		132
+COH_GEO_HS_GSE11524	SRC002	GSE11524	GEO GSE11524 cohort	geo_gse	Sickle cell disease	GEO	peripheral blood	Homo sapiens	GPL570	Expression profiling by array	30		17353439		TRUE		30
+COH_GEO_HS_GSE12108	SRC002	GSE12108	GEO GSE12108 cohort	geo_gse	tularemia	GEO	/	Homo sapiens	GPL570	Expression profiling by array	14		18698339		TRUE		14
+COH_GEO_HS_GSE1264	SRC002	GSE1264	GEO GSE1264 cohort	geo_gse	Sindbis Virus-Induced Cell Death	GEO		Homo sapiens	GPL96	Expression profiling by array	9				TRUE		9
+COH_GEO_HS_GSE12643	SRC002	GSE12643	GEO GSE12643 cohort	geo_gse	type 2 diabetes	GEO	/	Homo sapiens	GPL8300	Expression profiling by array	20		18719883		TRUE		20
+COH_GEO_HS_GSE12654	SRC002	GSE12654	GEO GSE12654 cohort	geo_gse	mental disorders	GEO	/	Homo sapiens	GPL8300	Expression profiling by array	50		14743183		TRUE		50
+COH_GEO_HS_GSE12767	SRC002	GSE12767	GEO GSE12767 cohort	geo_gse	preeclampsia	GEO	/	Homo sapiens	GPL570	Expression profiling by array	12		19027158		TRUE		12
+COH_GEO_HS_GSE1297	SRC002	GSE1297	GEO GSE1297 cohort	geo_gse	Alzheimer��s Disease ��AD	GEO	hippocampal tissue	Homo sapiens	GPL96	Expression profiling by array	31		14769913		TRUE		31
+COH_GEO_HS_GSE13122	SRC002	GSE13122	GEO GSE13122 cohort	geo_gse	t(11;22)(q23;q11) and Emanuel syndrome	GEO	/	Homo sapiens	GPL570	Expression profiling by array	26		20212020		TRUE		26
+COH_GEO_HS_GSE13162	SRC002	GSE13162	GEO GSE13162 cohort	geo_gse	FTLD-U	GEO	postmortem brain	Homo sapiens	GPL571	Expression profiling by array	56		18223198		TRUE		56
+COH_GEO_HS_GSE13205	SRC002	GSE13205	GEO GSE13205 cohort	geo_gse	epsis induced multiple organ failure	GEO	/	Homo sapiens	GPL570	Expression profiling by array	21		18997871		TRUE		21
+COH_GEO_HS_GSE13395	SRC002	GSE13395	GEO GSE13395 cohort	geo_gse	HIV-1	GEO	/	Homo sapiens	GPL8300	Expression profiling by array	16		19048100		TRUE		16
+COH_GEO_HS_GSE13597	SRC002	GSE13597	GEO GSE13597 cohort	geo_gse	Nasopharyngeal carcinoma, NPC	GEO	/	Homo sapiens	GPL96	Expression profiling by array	28		19142888		TRUE		28
+COH_GEO_HS_GSE13760	SRC002	GSE13760	GEO GSE13760 cohort	geo_gse		GEO		Homo sapiens	GPL571	Expression profiling by array	21		21926180;22340758		TRUE		21
+COH_GEO_HS_GSE13887	SRC002	GSE13887	GEO GSE13887 cohort	geo_gse	Systemic Lupus Erythematosus, SLE	GEO	/	Homo sapiens	GPL570	Expression profiling by array	12		19201859		TRUE		27
+COH_GEO_HS_GSE1420	SRC002	GSE1420	GEO GSE1420 cohort	geo_gse	Barrett��s esophagus and associated adenocarcinoma	GEO	esophageal epithelial tissue	Homo sapiens	GPL96	Expression profiling by array	24		15833844		TRUE		24
+COH_GEO_HS_GSE14245	SRC002	GSE14245	GEO GSE14245 cohort	geo_gse	Pancreatic Cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		19931263		TRUE		24
+COH_GEO_HS_GSE14335	SRC002	GSE14335	GEO GSE14335 cohort	geo_gse	Diamond-Blackfan Anemia (DBA)	GEO	/	Homo sapiens	GPL571	Expression profiling by array	10		19765279		TRUE		10
+COH_GEO_HS_GSE14407	SRC002	GSE14407	GEO GSE14407 cohort	geo_gse	serous papillary ovarian cancer	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		20040092		TRUE		24
+COH_GEO_HS_GSE1462	SRC002	GSE1462	GEO GSE1462 cohort	geo_gse	Mitochondrial Encephalomyopathy Disorders (MED)	GEO	Human skeletal muscle tissue	Homo sapiens	GPL96	Expression profiling by array	15		15728662		TRUE		15
+COH_GEO_HS_GSE15471	SRC002	GSE15471	GEO GSE15471 cohort	geo_gse	Pancreatic Ductal Adenocarcinoma, PDAC	GEO	/	Homo sapiens	GPL570	Expression profiling by array	78		19260470;28881803		TRUE		78
+COH_GEO_HS_GSE15568	SRC002	GSE15568	GEO GSE15568 cohort	geo_gse		GEO	rectal mucosal epithelia	Homo sapiens	GPL96	Expression profiling by array	29		21731057;24105369;34680949		TRUE		29
+COH_GEO_HS_GSE15573	SRC002	GSE15573	GEO GSE15573 cohort	geo_gse	Rheumatoid Arthritis (RA)	GEO	Blood	Homo sapiens	GPL6102	Expression profiling by array	33		19710928		TRUE		33
+COH_GEO_HS_GSE16020	SRC002	GSE16020	GEO GSE16020 cohort	geo_gse	autosomal dominant monocytopenia with increased susceptibility to mycobacterial infection	GEO	/	Homo sapiens	GPL570	Expression profiling by array	20		20040766		TRUE		20
+COH_GEO_HS_GSE16123	SRC002	GSE16123	GEO GSE16123 cohort	geo_gse	Rickettsia prowazekii	GEO	/	Homo sapiens	GPL4133	Expression profiling by array	16		20368341		TRUE		16
+COH_GEO_HS_GSE16415	SRC002	GSE16415	GEO GSE16415 cohort	geo_gse	type-2 diabetes Mellitus	GEO	/	Homo sapiens	GPL2986	Expression profiling by array	10				TRUE		10
+COH_GEO_HS_GSE16464	SRC002	GSE16464	GEO GSE16464 cohort	geo_gse	Osteoarthritis, OA	GEO	/	Homo sapiens	GPL570	Expression profiling by array	12		19723327;29922454		TRUE		12
+COH_GEO_HS_GSE16515	SRC002	GSE16515	GEO GSE16515 cohort	geo_gse	Pancreatic Tumor	GEO	Tumor/Normal Tissue in Pancreatic Cancer Sample	Homo sapiens	GPL570	Expression profiling by array	52		19732725;23936393;27749787		TRUE		52
+COH_GEO_HS_GSE16538	SRC002	GSE16538	GEO GSE16538 cohort	geo_gse	Pulmonary Sarcoidosis	GEO	lung	Homo sapiens	GPL570	Expression profiling by array	12		19218196		TRUE		12
+COH_GEO_HS_GSE16593	SRC002	GSE16593	GEO GSE16593 cohort	geo_gse	HCV/HIV co-infection	GEO	liver	Homo sapiens	GPL8715	Expression profiling by array	10		21266183		TRUE		10
+COH_GEO_HS_GSE16715	SRC002	GSE16715	GEO GSE16715 cohort	geo_gse	Williams-Beuren Syndrome	GEO	/	Homo sapiens	GPL570	Expression profiling by array	17		21304579		TRUE		17
+COH_GEO_HS_GSE1710	SRC002	GSE1710	GEO GSE1710 cohort	geo_gse	inflammatory bowel disease	GEO		Homo sapiens	GPL284	Expression profiling by array	31		16107186		TRUE		31
+COH_GEO_HS_GSE1719	SRC002	GSE1719	GEO GSE1719 cohort	geo_gse	Macular Degeneration	GEO		Homo sapiens	GPL8300	Expression profiling by array	36		16109308		TRUE		36
+COH_GEO_HS_GSE1739	SRC002	GSE1739	GEO GSE1739 cohort	geo_gse	Severe Acute Respiratory Syndrome (SARS)?	GEO		Homo sapiens	GPL201	Expression profiling by array	14		15655079		TRUE		14
+COH_GEO_HS_GSE1751	SRC002	GSE1751	GEO GSE1751 cohort	geo_gse	Huntington's disease	GEO		Homo sapiens	GPL96	Expression profiling by array	31		16043692		TRUE		31
+COH_GEO_HS_GSE17612	SRC002	GSE17612	GEO GSE17612 cohort	geo_gse	Schizophrenia	GEO	/	Homo sapiens	GPL570	Expression profiling by array	51		19255580		TRUE		51
+COH_GEO_HS_GSE1767	SRC002	GSE1767	GEO GSE1767 cohort	geo_gse	Huntington's disease	GEO		Homo sapiens	GPL1449	Expression profiling by array	31		16043692		TRUE		31
+COH_GEO_HS_GSE17732	SRC002	GSE17732	GEO GSE17732 cohort	geo_gse	Periodic Fever, Aphthous stomatitis, Pharyngitis, and Adenitis (PFAPA) syndrome	GEO		Homo sapiens	GPL571	Expression profiling by array	24		21478439		TRUE		24
+COH_GEO_HS_GSE18608	SRC002	GSE18608	GEO GSE18608 cohort	geo_gse	Coronary Artery Disease, CAD	GEO	peripheral blood	Homo sapiens	GPL570	Expression profiling by array	24		21235297		TRUE		24
+COH_GEO_HS_GSE18816	SRC002	GSE18816	GEO GSE18816 cohort	geo_gse	Influenza A virus infection	GEO	/	Homo sapiens	GPL6244	Expression profiling by array	27		20011590		TRUE		27
+COH_GEO_HS_GSE18965	SRC002	GSE18965	GEO GSE18965 cohort	geo_gse	asthma	GEO	/	Homo sapiens	GPL96	Expression profiling by array	16		20110557		TRUE		16
+COH_GEO_HS_GSE1919	SRC002	GSE1919	GEO GSE1919 cohort	geo_gse	Rheumatoid Arthritis (RA) & Osteoarthritis (OA)	GEO	synovial tissue	Homo sapiens	GPL91	Expression profiling by array	15		20858714		TRUE		15
+COH_GEO_HS_GSE19420	SRC002	GSE19420	GEO GSE19420 cohort	geo_gse	Type 2 Diabetes Mellitus	GEO	/	Homo sapiens	GPL570	Expression profiling by array	42		22802091		TRUE		42
+COH_GEO_HS_GSE19429	SRC002	GSE19429	GEO GSE19429 cohort	geo_gse	Myelodysplastic syndrome	GEO	bone marrow	Homo sapiens	GPL570	Expression profiling by array	200		20220779;34638998		TRUE		200
+COH_GEO_HS_GSE19587	SRC002	GSE19587	GEO GSE19587 cohort	geo_gse	Parkinson's disease	GEO	/	Homo sapiens	GPL571	Expression profiling by array	22		20837543		TRUE		22
+COH_GEO_HS_GSE19650	SRC002	GSE19650	GEO GSE19650 cohort	geo_gse	Intraductal papillary-mucinous neoplasm (IPMN)��intraductal papillary-mucinous adenoma (IPMA) and intraductal papillary-mucinous carcinoma (IPMC)	GEO	pancreas	Homo sapiens	GPL570	Expression profiling by array	22		20955708		TRUE		22
+COH_GEO_HS_GSE19804	SRC002	GSE19804	GEO GSE19804 cohort	geo_gse	lung cancer	GEO	lung cancer��paired normal adjacent	Homo sapiens	GPL570	Expression profiling by array	120		20802022;25889623		TRUE		120
+COH_GEO_HS_GSE20347	SRC002	GSE20347	GEO GSE20347 cohort	geo_gse	esophageal squamous cell carcinoma	GEO	normal adjacent esophageal tissue/esophageal squamous cell carcinoma	Homo sapiens	GPL571	Expression profiling by array	34		20955586		TRUE		34
+COH_GEO_HS_GSE20437	SRC002	GSE20437	GEO GSE20437 cohort	geo_gse	Breast cancer	GEO	breast epithelium	Homo sapiens	GPL96	Expression profiling by array	42		20197764		TRUE		42
+COH_GEO_HS_GSE2052	SRC002	GSE2052	GEO GSE2052 cohort	geo_gse	Idiopathic Pulmonary Fibrosis	GEO	normal histology lung tissue	Homo sapiens	GPL1739	Expression profiling by array	26		16128620;17178917;18245812		TRUE		26
+COH_GEO_HS_GSE2053	SRC002	GSE2053	GEO GSE2053 cohort	geo_gse	Rheumatoid arthritis	GEO	synovial tissue	Homo sapiens	GPL1740	Expression profiling by array	8		20858714		TRUE		8
+COH_GEO_HS_GSE20966	SRC002	GSE20966	GEO GSE20966 cohort	geo_gse	type 2 diabetes	GEO	pancreas	Homo sapiens	GPL1352	Expression profiling by array	20		20644627		TRUE		20
+COH_GEO_HS_GSE2117	SRC002	GSE2117	GEO GSE2117 cohort	geo_gse	T-cell acute lymphoblastic leukemia with CALM-AF10 fusion	GEO		Homo sapiens	GPL96	Expression profiling by array	23		16107895		TRUE		23
+COH_GEO_HS_GSE21422	SRC002	GSE21422	GEO GSE21422 cohort	geo_gse	invasive ductal breast carcinoma	GEO	tumor	Homo sapiens	GPL570	Expression profiling by array	19		21314937;21468687		TRUE		19
+COH_GEO_HS_GSE21510	SRC002	GSE21510	GEO GSE21510 cohort	geo_gse	Colorectal cancer	GEO	cancer, LCM normal, homogenized cancer, homogenized	Homo sapiens	GPL570	Expression profiling by array	148		21270110		TRUE		148
+COH_GEO_HS_GSE21521	SRC002	GSE21521	GEO GSE21521 cohort	geo_gse	systemic juvenile idiopathic arthritis (sJIA)	GEO	/	Homo sapiens	GPL570	Expression profiling by array	154		20576155		TRUE		154
+COH_GEO_HS_GSE21656	SRC002	GSE21656	GEO GSE21656 cohort	geo_gse	Cisplatin-resistant non-small cell lung cancer cell line	GEO	?lung??	Homo sapiens	GPL6244	Expression profiling by array	6		22197230		TRUE		6
+COH_GEO_HS_GSE2191	SRC002	GSE2191	GEO GSE2191 cohort	geo_gse	pediatric acute myeloid leukemia��pediatric AML	GEO		Homo sapiens	GPL8300	Expression profiling by array	58		12738660		TRUE		58
+COH_GEO_HS_GSE21935	SRC002	GSE21935	GEO GSE21935 cohort	geo_gse		GEO	superior temporal cortex	Homo sapiens	GPL570	Expression profiling by array	42		21538462		TRUE		42
+COH_GEO_HS_GSE21942	SRC002	GSE21942	GEO GSE21942 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	29		22021740		TRUE		29
+COH_GEO_HS_GSE22229	SRC002	GSE22229	GEO GSE22229 cohort	geo_gse	renal transplant	GEO	Blood	Homo sapiens	GPL570	Expression profiling by array	58		20501946		TRUE		58
+COH_GEO_HS_GSE22528	SRC002	GSE22528	GEO GSE22528 cohort	geo_gse	Allergic asthma	GEO	/	Homo sapiens	GPL96	Expression profiling by array	10		19913588		TRUE		10
+COH_GEO_HS_GSE22619	SRC002	GSE22619	GEO GSE22619 cohort	geo_gse		GEO	colon, mucosal tissue	Homo sapiens	GPL570	Expression profiling by array	20		21621540;22826509		TRUE		20
+COH_GEO_HS_GSE23117	SRC002	GSE23117	GEO GSE23117 cohort	geo_gse	Sj?gren's syndrome	GEO	minor salivary gland	Homo sapiens	GPL570	Expression profiling by array	15		21618203		TRUE		15
+COH_GEO_HS_GSE23293	SRC002	GSE23293	GEO GSE23293 cohort	geo_gse	FL/eMZL��CLL��MGUS	GEO	/	Homo sapiens	GPL570	Expression profiling by array	41		21270444		TRUE		41
+COH_GEO_HS_GSE23339	SRC002	GSE23339	GEO GSE23339 cohort	geo_gse	endometrioma	GEO	/	Homo sapiens	GPL6102	Expression profiling by array	19		21436257		TRUE		19
+COH_GEO_HS_GSE23343	SRC002	GSE23343	GEO GSE23343 cohort	geo_gse	type 2 diabetes	GEO	liver	Homo sapiens	GPL570	Expression profiling by array	17		21035759		TRUE		17
+COH_GEO_HS_GSE23832	SRC002	GSE23832	GEO GSE23832 cohort	geo_gse	multiple sclerosis (MS)	GEO	peripheral blood mononuclear cells	Homo sapiens	GPL6244	Expression profiling by array	12		21346816		TRUE		12
+COH_GEO_HS_GSE24206	SRC002	GSE24206	GEO GSE24206 cohort	geo_gse		GEO	lung??	Homo sapiens	GPL570	Expression profiling by array	23		21974901		TRUE		23
+COH_GEO_HS_GSE24250	SRC002	GSE24250	GEO GSE24250 cohort	geo_gse	Hungington's disease	GEO	whole blood	Homo sapiens	GPL96	Expression profiling by array	14		21969577		TRUE		14
+COH_GEO_HS_GSE24514	SRC002	GSE24514	GEO GSE24514 cohort	geo_gse	Microsatellite-unstable colorectal cancer	GEO	colorectal tumor	Homo sapiens	GPL96	Expression profiling by array	49		21544814		TRUE		49
+COH_GEO_HS_GSE24849	SRC002	GSE24849	GEO GSE24849 cohort	geo_gse	falciparum infection	GEO	/	Homo sapiens	GPL570	Expression profiling by array	28		21573240		TRUE		28
+COH_GEO_HS_GSE2503	SRC002	GSE2503	GEO GSE2503 cohort	geo_gse	Non-melanoma skin cancer	GEO	skin tissue	Homo sapiens	GPL96	Expression profiling by array	15		16893473;20231500		TRUE		15
+COH_GEO_HS_GSE25101	SRC002	GSE25101	GEO GSE25101 cohort	geo_gse	ankylosing spondylitis	GEO	Whole blood	Homo sapiens	GPL6947	Expression profiling by array	32		21470430		TRUE		32
+COH_GEO_HS_GSE25338	SRC002	GSE25338	GEO GSE25338 cohort	geo_gse		GEO		Homo sapiens	GPL11209	Expression profiling by array	17		21672049		TRUE		17
+COH_GEO_HS_GSE2549	SRC002	GSE2549	GEO GSE2549 cohort	geo_gse	Malignant pleural mesothelioma	GEO	Normal tissues	Homo sapiens	GPL96	Expression profiling by array	54		15920167;20485525		TRUE		54
+COH_GEO_HS_GSE25628	SRC002	GSE25628	GEO GSE25628 cohort	geo_gse		GEO	?endometrium	Homo sapiens	GPL571	Expression profiling by array	22		23460397		TRUE		22
+COH_GEO_HS_GSE25673	SRC002	GSE25673	GEO GSE25673 cohort	geo_gse	Schizophrenia	GEO	/	Homo sapiens	GPL6244	Expression profiling by array	24		21490598		TRUE		24
+COH_GEO_HS_GSE25724	SRC002	GSE25724	GEO GSE25724 cohort	geo_gse	type 2 diabetic	GEO	pancreatic islets	Homo sapiens	GPL96	Expression profiling by array	13		21127054		TRUE		13
+COH_GEO_HS_GSE26051	SRC002	GSE26051	GEO GSE26051 cohort	geo_gse	Human Tendinopathy	GEO	Tendon	Homo sapiens	GPL570	Expression profiling by array	46		21539748		TRUE		46
+COH_GEO_HS_GSE26378	SRC002	GSE26378	GEO GSE26378 cohort	geo_gse	septic shock	GEO	whole blood	Homo sapiens	GPL570	Expression profiling by array	103		21738952;24650276;26376786		TRUE		103
+COH_GEO_HS_GSE26440	SRC002	GSE26440	GEO GSE26440 cohort	geo_gse	septic shock	GEO	whole blood	Homo sapiens	GPL570	Expression profiling by array	130		19624809;21738952;24650276;26376786		TRUE		130
+COH_GEO_HS_GSE26484	SRC002	GSE26484	GEO GSE26484 cohort	geo_gse	Multiple sclerosis (MS)	GEO	/	Homo sapiens	GPL570	Expression profiling by array	10		22491253		TRUE		10
+COH_GEO_HS_GSE26725	SRC002	GSE26725	GEO GSE26725 cohort	geo_gse	B-cell Chronic Lymphocytic Leukemia	GEO	peripheral blood	Homo sapiens	GPL570	Expression profiling by array	17		21296997		TRUE		17
+COH_GEO_HS_GSE2685	SRC002	GSE2685	GEO GSE2685 cohort	geo_gse	Gastric cancer	GEO		Homo sapiens	GPL80	Expression profiling by array	30		11782383		TRUE		30
+COH_GEO_HS_GSE26887	SRC002	GSE26887	GEO GSE26887 cohort	geo_gse		GEO	left ventricle cardiac biopsy taken from the vital, non-infarcted zone	Homo sapiens	GPL6244	Expression profiling by array	24		22427379		TRUE		24
+COH_GEO_HS_GSE26910	SRC002	GSE26910	GEO GSE26910 cohort	geo_gse	breast and prostate cancer	GEO	prostate	Homo sapiens	GPL570	Expression profiling by array	24		21611158		TRUE		24
+COH_GEO_HS_GSE26952	SRC002	GSE26952	GEO GSE26952 cohort	geo_gse	atopic dermatitis, psoriasis	GEO	/	Homo sapiens	GPL2700	Expression profiling by array	16		21163515		TRUE		16
+COH_GEO_HS_GSE26966	SRC002	GSE26966	GEO GSE26966 cohort	geo_gse	Pituitary Gonadotrope Tumors	GEO	Normal pituitary�� Gonadotrope tumor	Homo sapiens	GPL570	Expression profiling by array	23		21810943		TRUE		23
+COH_GEO_HS_GSE26969	SRC002	GSE26969	GEO GSE26969 cohort	geo_gse	unruptured intracranial aneurysms	GEO	arterial	Homo sapiens	GPL570	Expression profiling by array	6		19752560;25300531		TRUE		6
+COH_GEO_HS_GSE27011	SRC002	GSE27011	GEO GSE27011 cohort	geo_gse	Asthma	GEO	white blood cells	Homo sapiens	GPL6244	Expression profiling by array	54		23222870;25256354		TRUE		54
+COH_GEO_HS_GSE2712	SRC002	GSE2712	GEO GSE2712 cohort	geo_gse	Clear cell sarcoma of the kidney (CCSK)	GEO		Homo sapiens	GPL96	Expression profiling by array	35		16299227		TRUE		35
+COH_GEO_HS_GSE27131	SRC002	GSE27131	GEO GSE27131 cohort	geo_gse	severe pdm(H1N1) influensa	GEO	blood	Homo sapiens	GPL6244	Expression profiling by array	21		21781987		TRUE		21
+COH_GEO_HS_GSE27157	SRC002	GSE27157	GEO GSE27157 cohort	geo_gse	p53 mutations in microsatellite-stable, stage III colorectal cancer	GEO	tumor tissue from cancer patients	Homo sapiens	GPL570	Expression profiling by array	10		22276141		TRUE		10
+COH_GEO_HS_GSE2724	SRC002	GSE2724	GEO GSE2724 cohort	geo_gse	Uterine fibroids	GEO		Homo sapiens	GPL96	Expression profiling by array	18		16319128		TRUE		18
+COH_GEO_HS_GSE27411	SRC002	GSE27411	GEO GSE27411 cohort	geo_gse		GEO	?stomach	Homo sapiens	GPL6255	Expression profiling by array	9		24119614		TRUE		18
+COH_GEO_HS_GSE27447	SRC002	GSE27447	GEO GSE27447 cohort	geo_gse	Triple negative breast cancer	GEO	/	Homo sapiens	GPL6244	Expression profiling by array	19		21532620		TRUE		19
+COH_GEO_HS_GSE27536	SRC002	GSE27536	GEO GSE27536 cohort	geo_gse	Exercise training  chronic obstructive pulmonary disease patients	GEO	?musculus vastus lateralis	Homo sapiens	GPL570	Expression profiling by array	54		21909251		TRUE		54
+COH_GEO_HS_GSE2779	SRC002	GSE2779	GEO GSE2779 cohort	geo_gse	Myelodysplastic syndrome	GEO		Homo sapiens	GPL96	Expression profiling by array	28		16076868		TRUE		28
+COH_GEO_HS_GSE27887	SRC002	GSE27887	GEO GSE27887 cohort	geo_gse		GEO	lesional skin	Homo sapiens	GPL570	Expression profiling by array	35		21762976		TRUE		35
+COH_GEO_HS_GSE28146	SRC002	GSE28146	GEO GSE28146 cohort	geo_gse	Various stages of Alzheimer's disease	GEO		Homo sapiens	GPL570	Expression profiling by array	30		21756998		TRUE		30
+COH_GEO_HS_GSE28160	SRC002	GSE28160	GEO GSE28160 cohort	geo_gse		GEO	?postmortem brain	Homo sapiens	GPL570	Expression profiling by array	35		21909266		TRUE		35
+COH_GEO_HS_GSE28315	SRC002	GSE28315	GEO GSE28315 cohort	geo_gse	Epidermolysis bullosa simplex, EBS	GEO	skin biopsies with no stimulation	Homo sapiens	GPL6244	Expression profiling by array	12		21877134		TRUE		12
+COH_GEO_HS_GSE28476	SRC002	GSE28476	GEO GSE28476 cohort	geo_gse	adrenocortical adenomas (AA) and carcinomas (ACC)	GEO	Normal adrenal glands,Adrenocortical adenoma	Homo sapiens	GPL570	Expression profiling by array	8		21565795		TRUE		8
+COH_GEO_HS_GSE28619	SRC002	GSE28619	GEO GSE28619 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	22		22637703		TRUE		22
+COH_GEO_HS_GSE28735	SRC002	GSE28735	GEO GSE28735 cohort	geo_gse		GEO	T	Homo sapiens	GPL6244	Expression profiling by array	90		22363658;23918603		TRUE		90
+COH_GEO_HS_GSE29828	SRC002	GSE29828	GEO GSE29828 cohort	geo_gse	Small-molecule DOT1L  EPZ004777  mixed lineage leukemia cells	GEO		Homo sapiens	GPL570	Expression profiling by array	24		21741596		TRUE		24
+COH_GEO_HS_GSE30153	SRC002	GSE30153	GEO GSE30153 cohort	geo_gse		GEO	?blood	Homo sapiens	GPL570	Expression profiling by array	26		21886837;23109291		TRUE		26
+COH_GEO_HS_GSE30439	SRC002	GSE30439	GEO GSE30439 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	16		22821996		TRUE		16
+COH_GEO_HS_GSE30719	SRC002	GSE30719	GEO GSE30719 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	10		22509103		TRUE		10
+COH_GEO_HS_GSE30903	SRC002	GSE30903	GEO GSE30903 cohort	geo_gse	ATP  acute myeloid leukemia lymphoblasts	GEO		Homo sapiens	GPL570	Expression profiling by array	24		22053107		TRUE		24
+COH_GEO_HS_GSE31095	SRC002	GSE31095	GEO GSE31095 cohort	geo_gse		GEO		Homo sapiens	GPL4133	Expression profiling by array	20		21832279		TRUE		20
+COH_GEO_HS_GSE31243	SRC002	GSE31243	GEO GSE31243 cohort	geo_gse		GEO		Homo sapiens	GPL571	Expression profiling by array	40		22956992		TRUE		40
+COH_GEO_HS_GSE31773	SRC002	GSE31773	GEO GSE31773 cohort	geo_gse	Severe asthma	GEO		Homo sapiens	GPL570	Expression profiling by array	40		21917308		TRUE		40
+COH_GEO_HS_GSE32178	SRC002	GSE32178	GEO GSE32178 cohort	geo_gse		GEO	myometrial biopsies	Homo sapiens	GPL570	Expression profiling by array	8		21999197		TRUE		8
+COH_GEO_HS_GSE32394	SRC002	GSE32394	GEO GSE32394 cohort	geo_gse	Estrogen receptor-positive and -negative breast cancer tumors	GEO		Homo sapiens	GPL11097	Expression profiling by array	19		22025563		TRUE		19
+COH_GEO_HS_GSE32924	SRC002	GSE32924	GEO GSE32924 cohort	geo_gse		GEO	skin?	Homo sapiens	GPL570	Expression profiling by array	33		21388663		TRUE		33
+COH_GEO_HS_GSE32962	SRC002	GSE32962	GEO GSE32962 cohort	geo_gse	MLL-rearranged infant acute lymphoblastic leukemia in vitro resistant to prednisolone	GEO		Homo sapiens	GPL570	Expression profiling by array	43		22282267		TRUE		43
+COH_GEO_HS_GSE33223	SRC002	GSE33223	GEO GSE33223 cohort	geo_gse	Biallelic CEBPA-mutated acute myeloid leukemia with multilineage dysplasia	GEO		Homo sapiens	GPL570	Expression profiling by array	30		22442349		TRUE		30
+COH_GEO_HS_GSE3325	SRC002	GSE3325	GEO GSE3325 cohort	geo_gse	Prostate cancer	GEO	Benign, prostate tissue,clinically localized prostate cancer tissue and hormone-refractory metastatic prostate cancer tissue	Homo sapiens	GPL570	Expression profiling by array	19		16286247		TRUE		19
+COH_GEO_HS_GSE33455	SRC002	GSE33455	GEO GSE33455 cohort	geo_gse	Docetaxel resistant prostate cancer cell line	GEO		Homo sapiens	GPL570	Expression profiling by array	12		22027694		TRUE		12
+COH_GEO_HS_GSE33463	SRC002	GSE33463	GEO GSE33463 cohort	geo_gse		GEO		Homo sapiens	GPL6947	Expression profiling by array	140		22545094		TRUE		140
+COH_GEO_HS_GSE3397	SRC002	GSE3397	GEO GSE3397 cohort	geo_gse	Diffuse large B cell lymphomas	GEO		Homo sapiens	GPL570	Expression profiling by array	12		19459069		TRUE		12
+COH_GEO_HS_GSE34044	SRC002	GSE34044	GEO GSE34044 cohort	geo_gse	Acute myeloid leukemia CD34+CD38- cell population	GEO		Homo sapiens	GPL571	Expression profiling by array	8		17039238		TRUE		8
+COH_GEO_HS_GSE3410	SRC002	GSE3410	GEO GSE3410 cohort	geo_gse	?Idiopathic Myelofibrosis?	GEO		Homo sapiens	GPL96	Expression profiling by array	6		16990584		TRUE		6
+COH_GEO_HS_GSE34308	SRC002	GSE34308	GEO GSE34308 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	10		23036268		TRUE		10
+COH_GEO_HS_GSE34309	SRC002	GSE34309	GEO GSE34309 cohort	geo_gse		GEO		Homo sapiens	GPL571	Expression profiling by array	18		23036268		TRUE		18
+COH_GEO_HS_GSE34526	SRC002	GSE34526	GEO GSE34526 cohort	geo_gse	Polycystic ovary syndrome	GEO		Homo sapiens	GPL570	Expression profiling by array	10		22904171		TRUE		10
+COH_GEO_HS_GSE34619	SRC002	GSE34619	GEO GSE34619 cohort	geo_gse		GEO	Barrett's	Homo sapiens	GPL6244	Expression profiling by array	28		22603795		TRUE		28
+COH_GEO_HS_GSE3467	SRC002	GSE3467	GEO GSE3467 cohort	geo_gse	Papillary thyroid carcinoma	GEO	Thyroid tissues	Homo sapiens	GPL570	Expression profiling by array	18		16365291		TRUE		18
+COH_GEO_HS_GSE3524	SRC002	GSE3524	GEO GSE3524 cohort	geo_gse	Oral squamous cell Carcinoma	GEO	Oral Squamous cell Epithelium Tissue-Tumor	Homo sapiens	GPL96	Expression profiling by array	20		15381369		TRUE		20
+COH_GEO_HS_GSE35473	SRC002	GSE35473	GEO GSE35473 cohort	geo_gse	Monocyte response to influenza A infection ex vivo	GEO	monocyte	Homo sapiens	GPL6884	Expression profiling by array	6		22310910		TRUE		6
+COH_GEO_HS_GSE35643	SRC002	GSE35643	GEO GSE35643 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	12		24393021		TRUE		12
+COH_GEO_HS_GSE3585	SRC002	GSE3585	GEO GSE3585 cohort	geo_gse	Dilated cardiomyopathy	GEO	Subendocardial left ventricular tissue	Homo sapiens	GPL96	Expression profiling by array	12		17045896		TRUE		12
+COH_GEO_HS_GSE3586	SRC002	GSE3586	GEO GSE3586 cohort	geo_gse	Dilated cardiomyopathy	GEO	Septal myocardial tissue	Homo sapiens	GPL3050	Expression profiling by array	28		17045896		TRUE		28
+COH_GEO_HS_GSE3624	SRC002	GSE3624	GEO GSE3624 cohort	geo_gse	olycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy	GEO		Homo sapiens	GPL96	Expression profiling by array	8		17530208		TRUE		8
+COH_GEO_HS_GSE36314	SRC002	GSE36314	GEO GSE36314 cohort	geo_gse		GEO	prolactinoma?	Homo sapiens	GPL8300	Expression profiling by array	7		22635680		TRUE		7
+COH_GEO_HS_GSE36474	SRC002	GSE36474	GEO GSE36474 cohort	geo_gse	Multiple myeloma bone marrow mesenchymal stromal cells	GEO		Homo sapiens	GPL570	Expression profiling by array	7		23555770		TRUE		7
+COH_GEO_HS_GSE3678	SRC002	GSE3678	GEO GSE3678 cohort	geo_gse	Papillary thyroid cancer	GEO	Thyroid tissue samples?	Homo sapiens	GPL570	Expression profiling by array	14		30614796		TRUE		14
+COH_GEO_HS_GSE36980	SRC002	GSE36980	GEO GSE36980 cohort	geo_gse	Postmortem Alzheimer's disease brains	GEO	Frontal cortex	Homo sapiens	GPL6244	Expression profiling by array	79		23595620		TRUE		80
+COH_GEO_HS_GSE38680	SRC002	GSE38680	GEO GSE38680 cohort	geo_gse	Infantile-onset Pompe disease	GEO	Biceps muscle?	Homo sapiens	GPL570	Expression profiling by array	19		22658377		TRUE		58
+COH_GEO_HS_GSE38713	SRC002	GSE38713	GEO GSE38713 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	43		23135761		TRUE		43
+COH_GEO_HS_GSE38792	SRC002	GSE38792	GEO GSE38792 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	18		23288968		TRUE		18
+COH_GEO_HS_GSE38941	SRC002	GSE38941	GEO GSE38941 cohort	geo_gse		GEO	liver explant	Homo sapiens	GPL570	Expression profiling by array	27		23185381		TRUE		27
+COH_GEO_HS_GSE40839	SRC002	GSE40839	GEO GSE40839 cohort	geo_gse	Scleroderma-associated interstitial lung disease patients	GEO	?Pulmonary fibroblasts	Homo sapiens	GPL96	Expression profiling by array	21		23915349		TRUE		21
+COH_GEO_HS_GSE4107	SRC002	GSE4107	GEO GSE4107 cohort	geo_gse	Early onset colorectal cancer	GEO		Homo sapiens	GPL570	Expression profiling by array	22		17317818		TRUE		22
+COH_GEO_HS_GSE41649	SRC002	GSE41649	GEO GSE41649 cohort	geo_gse	Allergic asthma	GEO	bronchial biopsies	Homo sapiens	GPL96	Expression profiling by array	8		19842841		TRUE		8
+COH_GEO_HS_GSE4172	SRC002	GSE4172	GEO GSE4172 cohort	geo_gse	Inflammatory Cardiomyopathy	GEO	Myocardial tissue from endomyocardial biopsies	Homo sapiens	GPL570	Expression profiling by array	12		17106732		TRUE		12
+COH_GEO_HS_GSE41804	SRC002	GSE41804	GEO GSE41804 cohort	geo_gse		GEO	resected liver tumo	Homo sapiens	GPL570	Expression profiling by array	40		23426277		TRUE		40
+COH_GEO_HS_GSE42088	SRC002	GSE42088	GEO GSE42088 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	15		24808365		TRUE		15
+COH_GEO_HS_GSE4226	SRC002	GSE4226	GEO GSE4226 cohort	geo_gse	?Alzheimer's Disease (	GEO		Homo sapiens	GPL1211	Expression profiling by array	28		16979800;19366883		TRUE		28
+COH_GEO_HS_GSE42589	SRC002	GSE42589	GEO GSE42589 cohort	geo_gse		GEO	decidous teeth dental pulp	Homo sapiens	GPL6244	Expression profiling by array	13		23776525		TRUE		13
+COH_GEO_HS_GSE42806	SRC002	GSE42806	GEO GSE42806 cohort	geo_gse		GEO	extensor digitorum longus,	Homo sapiens	GPL570	Expression profiling by array	12		24618559		TRUE		12
+COH_GEO_HS_GSE42955	SRC002	GSE42955	GEO GSE42955 cohort	geo_gse		GEO	heart,Transmural sample taken from near the apex of the left	Homo sapiens	GPL6244	Expression profiling by array	17		24339868		TRUE		29
+COH_GEO_HS_GSE43696	SRC002	GSE43696	GEO GSE43696 cohort	geo_gse	Severe asthma	GEO		Homo sapiens	GPL6480	Expression profiling by array	108		24518246;27050946;34591794		TRUE		108
+COH_GEO_HS_GSE43760	SRC002	GSE43760	GEO GSE43760 cohort	geo_gse	Exercise training  metabolic syndrome patients	GEO	?vastus lateralis muscle	Homo sapiens	GPL6244	Expression profiling by array	24		23771909		TRUE		24
+COH_GEO_HS_GSE44426	SRC002	GSE44426	GEO GSE44426 cohort	geo_gse		GEO		Homo sapiens	GPL4133	Expression profiling by array	12		25840601		TRUE		12
+COH_GEO_HS_GSE44723	SRC002	GSE44723	GEO GSE44723 cohort	geo_gse		GEO	cultured human fibroblasts	Homo sapiens	GPL570	Expression profiling by array	14		23565148		TRUE		14
+COH_GEO_HS_GSE45331	SRC002	GSE45331	GEO GSE45331 cohort	geo_gse		GEO		Homo sapiens	GPL6102	Expression profiling by array	10		24907641		TRUE		10
+COH_GEO_HS_GSE45512	SRC002	GSE45512	GEO GSE45512 cohort	geo_gse		GEO	skin from scalp	Homo sapiens	GPL570	Expression profiling by array	10		25129481		TRUE		10
+COH_GEO_HS_GSE45639	SRC002	GSE45639	GEO GSE45639 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	13		24052414		TRUE		13
+COH_GEO_HS_GSE46449	SRC002	GSE46449	GEO GSE46449 cohort	geo_gse		GEO	leukocytes from whole blood	Homo sapiens	GPL570	Expression profiling by array	88		23826396		TRUE		88
+COH_GEO_HS_GSE4707	SRC002	GSE4707	GEO GSE4707 cohort	geo_gse	pre-eclampsia?	GEO		Homo sapiens	GPL1708	Expression profiling by array	14		16860862		TRUE		14
+COH_GEO_HS_GSE47130	SRC002	GSE47130	GEO GSE47130 cohort	geo_gse		GEO	embryonic midbrain tissue	Homo sapiens	GPL570	Expression profiling by array	30		23922808		TRUE		30
+COH_GEO_HS_GSE47386	SRC002	GSE47386	GEO GSE47386 cohort	geo_gse		GEO		Homo sapiens	GPL10558	Expression profiling by array	9		24009722		TRUE		18
+COH_GEO_HS_GSE475	SRC002	GSE475	GEO GSE475 cohort	geo_gse	Chronic Obstructive Pulmonary Disease (COPD)	GEO	diaphragm muscle tissue	Homo sapiens	GPL96	Expression profiling by array	7				TRUE		7
+COH_GEO_HS_GSE47552	SRC002	GSE47552	GEO GSE47552 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	99		24816239		TRUE		99
+COH_GEO_HS_GSE4757	SRC002	GSE4757	GEO GSE4757 cohort	geo_gse	Alzheimer's disease	GEO		Homo sapiens	GPL570	Expression profiling by array	20		16242812		TRUE		20
+COH_GEO_HS_GSE47598	SRC002	GSE47598	GEO GSE47598 cohort	geo_gse		GEO		Homo sapiens	GPL10558	Expression profiling by array	24		24267790		TRUE		24
+COH_GEO_HS_GSE48060	SRC002	GSE48060	GEO GSE48060 cohort	geo_gse		GEO	Peripheral blood	Homo sapiens	GPL570	Expression profiling by array	52		24801707		TRUE		52
+COH_GEO_HS_GSE48280	SRC002	GSE48280	GEO GSE48280 cohort	geo_gse		GEO	skeletal muscle	Homo sapiens	GPL6244	Expression profiling by array	19		24604766		TRUE		19
+COH_GEO_HS_GSE48452	SRC002	GSE48452	GEO GSE48452 cohort	geo_gse	Postbariatric, morbidly obese patients with nonalcoholic fatty liver disease	GEO	liver biopsy	Homo sapiens	GPL11532	Expression profiling by array	73		23931760		TRUE		73
+COH_GEO_HS_GSE48466	SRC002	GSE48466	GEO GSE48466 cohort	geo_gse	Pandemic and seasonal H1N1 influenza virus infections of bronchial epithelial cells in vitro	GEO		Homo sapiens	GPL570	Expression profiling by array	12		24244384		TRUE		12
+COH_GEO_HS_GSE48556	SRC002	GSE48556	GEO GSE48556 cohort	geo_gse		GEO	blood?��PBMC	Homo sapiens	GPL6947	Expression profiling by array	139		23864235		TRUE		139
+COH_GEO_HS_GSE48574	SRC002	GSE48574	GEO GSE48574 cohort	geo_gse		GEO	vastus lateralis	Homo sapiens	GPL570	Expression profiling by array	8		23943793		TRUE		8
+COH_GEO_HS_GSE4913	SRC002	GSE4913	GEO GSE4913 cohort	geo_gse	Primary breast carcinoma	GEO	? Breast tissue?	Homo sapiens	GPL3558	Expression profiling by array	59		17020974		TRUE		59
+COH_GEO_HS_GSE49515	SRC002	GSE49515	GEO GSE49515 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	26		24332572		TRUE		26
+COH_GEO_HS_GSE4988	SRC002	GSE4988	GEO GSE4988 cohort	geo_gse	colorectal cancer?	GEO	colorectal ?	Homo sapiens	GPL3014	Expression profiling by array	20		17717129		TRUE		20
+COH_GEO_HS_GSE49954	SRC002	GSE49954	GEO GSE49954 cohort	geo_gse		GEO	blood?	Homo sapiens	GPL570	Expression profiling by array	30		24130824		TRUE		30
+COH_GEO_HS_GSE50628	SRC002	GSE50628	GEO GSE50628 cohort	geo_gse		GEO	whole blood	Homo sapiens	GPL570	Expression profiling by array	32		24464411		TRUE		32
+COH_GEO_HS_GSE50790	SRC002	GSE50790	GEO GSE50790 cohort	geo_gse		GEO	uninvolved skin biopsy	Homo sapiens	GPL570	Expression profiling by array	8		22479649		TRUE		8
+COH_GEO_HS_GSE5090	SRC002	GSE5090	GEO GSE5090 cohort	geo_gse	Polycystic ovary syndrome?	GEO		Homo sapiens	GPL96	Expression profiling by array	15		17062763		TRUE		17
+COH_GEO_HS_GSE5108	SRC002	GSE5108	GEO GSE5108 cohort	geo_gse	?Endometriosis?	GEO	Endometrium	Homo sapiens	GPL2895	Expression profiling by array	22		17462640		TRUE		22
+COH_GEO_HS_GSE51808	SRC002	GSE51808	GEO GSE51808 cohort	geo_gse		GEO	whole blood	Homo sapiens	GPL13158	Expression profiling by array	56		24981333;31211814		TRUE		56
+COH_GEO_HS_GSE51843	SRC002	GSE51843	GEO GSE51843 cohort	geo_gse	Bladder cancer extracellular vesicles	GEO		Homo sapiens	GPL10558	Expression profiling by array	11		24458310		TRUE		11
+COH_GEO_HS_GSE5220	SRC002	GSE5220	GEO GSE5220 cohort	geo_gse	HIV?	GEO		Homo sapiens	GPL96	Expression profiling by array	16		17005663		TRUE		16
+COH_GEO_HS_GSE52471	SRC002	GSE52471	GEO GSE52471 cohort	geo_gse		GEO	?LS skin biopsy	Homo sapiens	GPL571	Expression profiling by array	38		23771123		TRUE		38
+COH_GEO_HS_GSE527	SRC002	GSE527	GEO GSE527 cohort	geo_gse	Cervical Cancer	GEO	cervical tissue	Homo sapiens	GPL355	Expression profiling by array	32		14654527		TRUE		33
+COH_GEO_HS_GSE53072	SRC002	GSE53072	GEO GSE53072 cohort	geo_gse		GEO	anaplastic thyroid carcinomas (ATC)	Homo sapiens	GPL6244	Expression profiling by array	9		24423316		TRUE		9
+COH_GEO_HS_GSE5370	SRC002	GSE5370	GEO GSE5370 cohort	geo_gse	Idiopathic inflammatory myopathies	GEO	Muscle biopsies?	Homo sapiens	GPL96	Expression profiling by array	9				TRUE		9
+COH_GEO_HS_GSE5388	SRC002	GSE5388	GEO GSE5388 cohort	geo_gse	Bipolar affective disorder	GEO		Homo sapiens	GPL96	Expression profiling by array	61		16894394		TRUE		61
+COH_GEO_HS_GSE5389	SRC002	GSE5389	GEO GSE5389 cohort	geo_gse	Bipolar affective disorder	GEO	Adult postmortem brain tissue?	Homo sapiens	GPL96	Expression profiling by array	21		16894394		TRUE		21
+COH_GEO_HS_GSE5390	SRC002	GSE5390	GEO GSE5390 cohort	geo_gse	Down syndrome (DS)	GEO	human post-mortem brain tissue	Homo sapiens	GPL96	Expression profiling by array	15		17950572		TRUE		15
+COH_GEO_HS_GSE54083	SRC002	GSE54083	GEO GSE54083 cohort	geo_gse		GEO	Intracranial aneurysm Superficial temporal artery	Homo sapiens	GPL4133	Expression profiling by array	23		24938844		TRUE		23
+COH_GEO_HS_GSE54514	SRC002	GSE54514	GEO GSE54514 cohort	geo_gse		GEO	whole blood	Homo sapiens	GPL6947	Expression profiling by array	163		23807251		TRUE		163
+COH_GEO_HS_GSE54536	SRC002	GSE54536	GEO GSE54536 cohort	geo_gse	Early Parkinson's disease	GEO	peripheral blood	Homo sapiens	GPL10558	Expression profiling by array	10		24804238		TRUE		10
+COH_GEO_HS_GSE55235	SRC002	GSE55235	GEO GSE55235 cohort	geo_gse	Rheumatoid arthritis and osteoarthritis	GEO	synovial tissue isolated from joint	Homo sapiens	GPL96	Expression profiling by array	30		24690414		TRUE		30
+COH_GEO_HS_GSE55457	SRC002	GSE55457	GEO GSE55457 cohort	geo_gse	Rheumatoid arthritis and osteoarthritis	GEO		Homo sapiens	GPL96	Expression profiling by array	33		24690414		TRUE		33
+COH_GEO_HS_GSE5550	SRC002	GSE5550	GEO GSE5550 cohort	geo_gse	Chronic phase chronic myelogenous leukemia	GEO		Homo sapiens	GPL201	Expression profiling by array	17		17252012;27281222		TRUE		17
+COH_GEO_HS_GSE5563	SRC002	GSE5563	GEO GSE5563 cohort	geo_gse	Vulvar Intraepithelial Neoplasia	GEO	vulvar tissues	Homo sapiens	GPL570	Expression profiling by array	18		17471573;21815142		TRUE		19
+COH_GEO_HS_GSE55945	SRC002	GSE55945	GEO GSE55945 cohort	geo_gse	Prostate cancer	GEO		Homo sapiens	GPL570	Expression profiling by array	21		19737960		TRUE		21
+COH_GEO_HS_GSE5764	SRC002	GSE5764	GEO GSE5764 cohort	geo_gse	IDC tumor?	GEO		Homo sapiens	GPL570	Expression profiling by array	30		17389037		TRUE		30
+COH_GEO_HS_GSE5788	SRC002	GSE5788	GEO GSE5788 cohort	geo_gse	T-cell prolymphocytic leukemia (TPLL)	GEO		Homo sapiens	GPL96	Expression profiling by array	14		17713554;19750229		TRUE		14
+COH_GEO_HS_GSE5808	SRC002	GSE5808	GEO GSE5808 cohort	geo_gse	Acute Measles	GEO	Peripheral blood	Homo sapiens	GPL96	Expression profiling by array	18		17538120		TRUE		18
+COH_GEO_HS_GSE593	SRC002	GSE593	GEO GSE593 cohort	geo_gse	Uterine Fibroids	GEO	uterine fibroid tissue, normal myometrial tissue	Homo sapiens	GPL96	Expression profiling by array	10		15374708		TRUE		10
+COH_GEO_HS_GSE6011	SRC002	GSE6011	GEO GSE6011 cohort	geo_gse	Duchenne muscular dystrophy?	GEO	muscle	Homo sapiens	GPL96	Expression profiling by array	37		17264171		TRUE		37
+COH_GEO_HS_GSE6054	SRC002	GSE6054	GEO GSE6054 cohort	geo_gse	Familial Hypercholesterolemia, FH	GEO	/	Homo sapiens	GPL570	Expression profiling by array	23		19040724		TRUE		23
+COH_GEO_HS_GSE6088	SRC002	GSE6088	GEO GSE6088 cohort	geo_gse	Familial Hypercholesterolemia, FH	GEO	/	Homo sapiens	GPL570	Expression profiling by array	23				TRUE		23
+COH_GEO_HS_GSE61853	SRC002	GSE61853	GEO GSE61853 cohort	geo_gse	Myelodysplastic syndrome disorder	GEO		Homo sapiens	GPL10558	Expression profiling by array	14		25803272		TRUE		14
+COH_GEO_HS_GSE6364	SRC002	GSE6364	GEO GSE6364 cohort	geo_gse	Progesterone Resistance	GEO	endometrium	Homo sapiens	GPL570	Expression profiling by array	37		17510236		TRUE		37
+COH_GEO_HS_GSE6475	SRC002	GSE6475	GEO GSE6475 cohort	geo_gse	Inflammatory acne?	GEO	?skin?	Homo sapiens	GPL571	Expression profiling by array	18		16528362		TRUE		18
+COH_GEO_HS_GSE6489	SRC002	GSE6489	GEO GSE6489 cohort	geo_gse	Human Herpesvirus-8 infection of pulmonary microvascular entdothelial cells	GEO	/	Homo sapiens	GPL570	Expression profiling by array	6		18587055		TRUE		6
+COH_GEO_HS_GSE6535	SRC002	GSE6535	GEO GSE6535 cohort	geo_gse	Critically ill patients with either gram-positive sepsis or gram-negative sepsis	GEO		Homo sapiens	GPL4274	Expression profiling by array	72		18379237;23036193		TRUE		72
+COH_GEO_HS_GSE6573	SRC002	GSE6573	GEO GSE6573 cohort	geo_gse	Preeclampsia	GEO	lacenta	Homo sapiens	GPL570	Expression profiling by array	6		17261642		TRUE		6
+COH_GEO_HS_GSE6613	SRC002	GSE6613	GEO GSE6613 cohort	geo_gse	Early-stage Parkinson's disease	GEO	blood	Homo sapiens	GPL96	Expression profiling by array	105		17215369;18669654		TRUE		105
+COH_GEO_HS_GSE6631	SRC002	GSE6631	GEO GSE6631 cohort	geo_gse	Head and neck squamous cell carcinoma	GEO	HNSCC tumor tissues	Homo sapiens	GPL8300	Expression profiling by array	44		15170515		TRUE		44
+COH_GEO_HS_GSE66597	SRC002	GSE66597	GEO GSE66597 cohort	geo_gse	Influenza virus H5N1 infection of U251 astrocyte cell line	GEO		Homo sapiens	GPL6480	Expression profiling by array	18		26008703		TRUE		18
+COH_GEO_HS_GSE6710	SRC002	GSE6710	GEO GSE6710 cohort	geo_gse	Plaque-type psoriasis (	GEO	?Lesional psoriatic skin?	Homo sapiens	GPL96	Expression profiling by array	26		16858420		TRUE		26
+COH_GEO_HS_GSE67198	SRC002	GSE67198	GEO GSE67198 cohort	geo_gse		GEO		Homo sapiens	GPL10558	Expression profiling by array	11		26355085		TRUE		11
+COH_GEO_HS_GSE6740	SRC002	GSE6740	GEO GSE6740 cohort	geo_gse	?HIV?	GEO		Homo sapiens	GPL96	Expression profiling by array	40		17251300		TRUE		40
+COH_GEO_HS_GSE6798	SRC002	GSE6798	GEO GSE6798 cohort	geo_gse	Insulin-resistant polycystic ovary syndrome	GEO	skeletal muscle	Homo sapiens	GPL570	Expression profiling by array	29		17563058		TRUE		29
+COH_GEO_HS_GSE6802	SRC002	GSE6802	GEO GSE6802 cohort	geo_gse	Airway infections?	GEO		Homo sapiens	GPL571	Expression profiling by array	11		17312161		TRUE		11
+COH_GEO_HS_GSE6872	SRC002	GSE6872	GEO GSE6872 cohort	geo_gse	Teratozoospermic	GEO		Homo sapiens	GPL570	Expression profiling by array	21		17327269		TRUE		21
+COH_GEO_HS_GSE6887	SRC002	GSE6887	GEO GSE6887 cohort	geo_gse	Melanoma patient	GEO		Homo sapiens	GPL887	Expression profiling by array	46		17488182		TRUE		46
+COH_GEO_HS_GSE6967	SRC002	GSE6967	GEO GSE6967 cohort	geo_gse	Teratozoospermic	GEO		Homo sapiens	GPL2507	Expression profiling by array	13		17327269		TRUE		13
+COH_GEO_HS_GSE6968	SRC002	GSE6968	GEO GSE6968 cohort	geo_gse	Teratozoospermic	GEO		Homo sapiens	GPL2700	Expression profiling by array	10		17327269		TRUE		10
+COH_GEO_HS_GSE7036	SRC002	GSE7036	GEO GSE7036 cohort	geo_gse	Bipolar disorder/BD1	GEO		Homo sapiens	GPL570	Expression profiling by array	6		17440432		TRUE		6
+COH_GEO_HS_GSE7268	SRC002	GSE7268	GEO GSE7268 cohort	geo_gse	C. parvum/C. hominis infected	GEO	Ileal tissue	Homo sapiens	GPL570	Expression profiling by array	11		18288900		TRUE		11
+COH_GEO_HS_GSE7305	SRC002	GSE7305	GEO GSE7305 cohort	geo_gse	Human endometriosis?	GEO	endometrium	Homo sapiens	GPL570	Expression profiling by array	20		17640886		TRUE		20
+COH_GEO_HS_GSE7329	SRC002	GSE7329	GEO GSE7329 cohort	geo_gse	Autism, fragile X syndrome, and 15q11-q13 duplication	GEO		Homo sapiens	GPL1708	Expression profiling by array	30		17519220		TRUE		30
+COH_GEO_HS_GSE7429	SRC002	GSE7429	GEO GSE7429 cohort	geo_gse	Osteoporosis	GEO	/	Homo sapiens	GPL96	Expression profiling by array	20		18433299		TRUE		20
+COH_GEO_HS_GSE7621	SRC002	GSE7621	GEO GSE7621 cohort	geo_gse	Parkinson's disease	GEO	Substantia Nigra?	Homo sapiens	GPL570	Expression profiling by array	25		17571925		TRUE		25
+COH_GEO_HS_GSE7846	SRC002	GSE7846	GEO GSE7846 cohort	geo_gse	eutopic endometrium	GEO		Homo sapiens	GPL570	Expression profiling by array	10		17956924		TRUE		10
+COH_GEO_HS_GSE8021	SRC002	GSE8021	GEO GSE8021 cohort	geo_gse	primary graft dysfunction (PGD)	GEO	lung biopsies from the anterior right middle lobe or lingula immediately prior to cold-flushing	Homo sapiens	GPL5356	Expression profiling by array	50		17845573		TRUE		50
+COH_GEO_HS_GSE833	SRC002	GSE833	GEO GSE833 cohort	geo_gse	Amyotrophic Lateral Sclerosis, ALS	GEO	spinal cord gray matter tissue	Homo sapiens	GPL80	Expression profiling by array	11		14645737		TRUE		11
+COH_GEO_HS_GSE8514	SRC002	GSE8514	GEO GSE8514 cohort	geo_gse	?Aldosterone-Producing Adenomas	GEO	Adrenal Gland	Homo sapiens	GPL570	Expression profiling by array	15		17911395		TRUE		15
+COH_GEO_HS_GSE8562	SRC002	GSE8562	GEO GSE8562 cohort	geo_gse	X-Box binding protein overexpression  breast cancer cell line	GEO		Homo sapiens	GPL96	Expression profiling by array	6		17660348		TRUE		6
+COH_GEO_HS_GSE8586	SRC002	GSE8586	GEO GSE8586 cohort	geo_gse	BPD	GEO	umbilical cord tissue	Homo sapiens	GPL570	Expression profiling by array	54		17916252		TRUE		54
+COH_GEO_HS_GSE8607	SRC002	GSE8607	GEO GSE8607 cohort	geo_gse	Testicular Seminoma?	GEO	testicular?	Homo sapiens	GPL8300	Expression profiling by array	43		16158187		TRUE		43
+COH_GEO_HS_GSE8646	SRC002	GSE8646	GEO GSE8646 cohort	geo_gse	TET-on Human lung carcinoma H1299	GEO		Homo sapiens	GPL570	Expression profiling by array	11		16319531		TRUE		11
+COH_GEO_HS_GSE8671	SRC002	GSE8671	GEO GSE8671 cohort	geo_gse	Colorectal cancers	GEO	sigmoid colon	Homo sapiens	GPL570	Expression profiling by array	64		18171984		TRUE		64
+COH_GEO_HS_GSE8759	SRC002	GSE8759	GEO GSE8759 cohort	geo_gse	Marfan syndrome (MFS)	GEO		Homo sapiens	GPL538	Expression profiling by array	101		17850668		TRUE		101
+COH_GEO_HS_GSE8762	SRC002	GSE8762	GEO GSE8762 cohort	geo_gse	Moderate stage Huntington's disease lymphocytes	GEO		Homo sapiens	GPL570	Expression profiling by array	22		17724341		TRUE		22
+COH_GEO_HS_GSE9151	SRC002	GSE9151	GEO GSE9151 cohort	geo_gse	pulmonary carcinoma	GEO		Homo sapiens	GPL570	Expression profiling by array	6		17919147		TRUE		6
+COH_GEO_HS_GSE9452	SRC002	GSE9452	GEO GSE9452 cohort	geo_gse	ulcerative colitis preinflammatory state	GEO	olonic mucosa	Homo sapiens	GPL570	Expression profiling by array	26		19177426		TRUE		26
+COH_GEO_HS_GSE9624	SRC002	GSE9624	GEO GSE9624 cohort	geo_gse	obesity	GEO	omental adipose	Homo sapiens	GPL570	Expression profiling by array	11		25856673		TRUE		11
+COH_GEO_HS_GSE980	SRC002	GSE980	GEO GSE980 cohort	geo_gse	measles virus, Chicago-1 strain	GEO		Homo sapiens	GPL8300	Expression profiling by array	14		16492729		TRUE		14
+COH_GEO_HS_GSE10240	SRC002	GSE10240	GEO GSE10240 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL571	Expression profiling by array	12		18264110;25141009		TRUE		12
+COH_GEO_HS_GSE10432	SRC002	GSE10432	GEO GSE10432 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL8300	Expression profiling by array	6		18317594		TRUE		6
+COH_GEO_HS_GSE10590	SRC002	GSE10590	GEO GSE10590 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL6511	Expression profiling by array	9		19290808;19545487		TRUE		9
+COH_GEO_HS_GSE10685	SRC002	GSE10685	GEO GSE10685 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	9		18511485		TRUE		9
+COH_GEO_HS_GSE11061	SRC002	GSE11061	GEO GSE11061 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL2507	Expression profiling by array	6		19004987		TRUE		6
+COH_GEO_HS_GSE11919	SRC002	GSE11919	GEO GSE11919 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	9		18973801		TRUE		9
+COH_GEO_HS_GSE12792	SRC002	GSE12792	GEO GSE12792 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL96	Expression profiling by array	6		18984585		TRUE		6
+COH_GEO_HS_GSE13670	SRC002	GSE13670	GEO GSE13670 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	30		19381294		TRUE		30
+COH_GEO_HS_GSE13899	SRC002	GSE13899	GEO GSE13899 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	6		20416132		TRUE		6
+COH_GEO_HS_GSE14428	SRC002	GSE14428	GEO GSE14428 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL6102	Expression profiling by array	6		19036724		TRUE		12
+COH_GEO_HS_GSE14964	SRC002	GSE14964	GEO GSE14964 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	13		20215434		TRUE		13
+COH_GEO_HS_GSE15389	SRC002	GSE15389	GEO GSE15389 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	37		19755512		TRUE		37
+COH_GEO_HS_GSE16683	SRC002	GSE16683	GEO GSE16683 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	6		20011585;29415433		TRUE		6
+COH_GEO_HS_GSE1676	SRC002	GSE1676	GEO GSE1676 cohort	geo_gse		GEO		Homo sapiens	GPL201	Expression profiling by array	30		15892871		TRUE		30
+COH_GEO_HS_GSE1725	SRC002	GSE1725	GEO GSE1725 cohort	geo_gse		GEO		Homo sapiens	GPL8300	Expression profiling by array	171		15096622		TRUE		171
+COH_GEO_HS_GSE1746	SRC002	GSE1746	GEO GSE1746 cohort	geo_gse		GEO		Homo sapiens	GPL80	Expression profiling by array	10				TRUE		10
+COH_GEO_HS_GSE17624	SRC002	GSE17624	GEO GSE17624 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	60		20170705		TRUE		60
+COH_GEO_HS_GSE1802	SRC002	GSE1802	GEO GSE1802 cohort	geo_gse		GEO		Homo sapiens	GPL96	Expression profiling by array	11		15477587		TRUE		11
+COH_GEO_HS_GSE1815	SRC002	GSE1815	GEO GSE1815 cohort	geo_gse		GEO		Homo sapiens	GPL8300	Expression profiling by array	36		15985639		TRUE		36
+COH_GEO_HS_GSE19315	SRC002	GSE19315	GEO GSE19315 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	9		20351145		TRUE		9
+COH_GEO_HS_GSE1937	SRC002	GSE1937	GEO GSE1937 cohort	geo_gse		GEO		Homo sapiens	GPL96	Expression profiling by array	12		16620959		TRUE		12
+COH_GEO_HS_GSE19510	SRC002	GSE19510	GEO GSE19510 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	14		20382639		TRUE		14
+COH_GEO_HS_GSE19519	SRC002	GSE19519	GEO GSE19519 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	224		20398888		TRUE		224
+COH_GEO_HS_GSE20722	SRC002	GSE20722	GEO GSE20722 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL6480	Expression profiling by array	12		21681147		TRUE		12
+COH_GEO_HS_GSE2111	SRC002	GSE2111	GEO GSE2111 cohort	geo_gse		GEO		Homo sapiens	GPL96	Expression profiling by array	12		16330358		TRUE		12
+COH_GEO_HS_GSE21421	SRC002	GSE21421	GEO GSE21421 cohort	geo_gse	/	GEO	Vastus lateralis muscle	Homo sapiens	GPL6884	Expression profiling by array	22		20883525		TRUE		22
+COH_GEO_HS_GSE22288	SRC002	GSE22288	GEO GSE22288 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL6244	Expression profiling by array	12		21324925		TRUE		12
+COH_GEO_HS_GSE22779	SRC002	GSE22779	GEO GSE22779 cohort	geo_gse	/	GEO	peripheral blood	Homo sapiens	GPL570	Expression profiling by array	16		21092265		TRUE		16
+COH_GEO_HS_GSE2302	SRC002	GSE2302	GEO GSE2302 cohort	geo_gse		GEO		Homo sapiens	GPL1872	Expression profiling by array	18				TRUE		18
+COH_GEO_HS_GSE24193	SRC002	GSE24193	GEO GSE24193 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL96	Expression profiling by array	8		21296121		TRUE		8
+COH_GEO_HS_GSE2429	SRC002	GSE2429	GEO GSE2429 cohort	geo_gse	Atypical Ductal Hyperplasia (ADH)	GEO		Homo sapiens	GPL96	Expression profiling by array	8		15864312		TRUE		8
+COH_GEO_HS_GSE26315	SRC002	GSE26315	GEO GSE26315 cohort	geo_gse	Premature birth	GEO	amnion	Homo sapiens	GPL571	Expression profiling by array	9		21655103		TRUE		9
+COH_GEO_HS_GSE2638	SRC002	GSE2638	GEO GSE2638 cohort	geo_gse	inflammation	GEO		Homo sapiens	GPL96	Expression profiling by array	6		16617158		TRUE		6
+COH_GEO_HS_GSE2639	SRC002	GSE2639	GEO GSE2639 cohort	geo_gse	inflammation	GEO		Homo sapiens	GPL96	Expression profiling by array	8		16617158		TRUE		8
+COH_GEO_HS_GSE2706	SRC002	GSE2706	GEO GSE2706 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	21		15995707		TRUE		21
+COH_GEO_HS_GSE2776	SRC002	GSE2776	GEO GSE2776 cohort	geo_gse		GEO	fetal brain tissue, adult liver tissue	Homo sapiens	GPL2136	Expression profiling by array	11		16091422		TRUE		11
+COH_GEO_HS_GSE2853	SRC002	GSE2853	GEO GSE2853 cohort	geo_gse		GEO	Cynomolgus monkey liver tissue	Macaca fascicularis; Homo sapiens	GPL8300	Expression profiling by array	23		16081524		TRUE		23
+COH_GEO_HS_GSE29316	SRC002	GSE29316	GEO GSE29316 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	6		21597001		TRUE		6
+COH_GEO_HS_GSE3040	SRC002	GSE3040	GEO GSE3040 cohort	geo_gse	cataract	GEO		Homo sapiens	GPL96	Expression profiling by array	12		16319822		TRUE		12
+COH_GEO_HS_GSE3140	SRC002	GSE3140	GEO GSE3140 cohort	geo_gse	Sepsis	GEO		Homo sapiens	GPL201	Expression profiling by array	12		17700033		TRUE		12
+COH_GEO_HS_GSE32620	SRC002	GSE32620	GEO GSE32620 cohort	geo_gse		GEO		Homo sapiens	GPL6480	Expression profiling by array	16		21993848		TRUE		16
+COH_GEO_HS_GSE3306	SRC002	GSE3306	GEO GSE3306 cohort	geo_gse	Neonatal Respiratory Distress Syndrome, NRDS	GEO		Homo sapiens	GPL96	Expression profiling by array	10		16474099;16997883		TRUE		10
+COH_GEO_HS_GSE33520	SRC002	GSE33520	GEO GSE33520 cohort	geo_gse		GEO		Homo sapiens	GPL6480	Expression profiling by array	7		22521957		TRUE		7
+COH_GEO_HS_GSE3356	SRC002	GSE3356	GEO GSE3356 cohort	geo_gse		GEO		Homo sapiens	GPL96	Expression profiling by array	9		17467819		TRUE		9
+COH_GEO_HS_GSE3589	SRC002	GSE3589	GEO GSE3589 cohort	geo_gse		GEO		Homo sapiens	GPL96	Expression profiling by array	21		16606835		TRUE		21
+COH_GEO_HS_GSE35972	SRC002	GSE35972	GEO GSE35972 cohort	geo_gse	Ovarian cancer cell line response to the anticancer  NSC319726	GEO		Homo sapiens	GPL570	Expression profiling by array	6		22624712		TRUE		6
+COH_GEO_HS_GSE36287	SRC002	GSE36287	GEO GSE36287 cohort	geo_gse		GEO	primary keratinocytes	Homo sapiens	GPL570	Expression profiling by array	24		22479649		TRUE		24
+COH_GEO_HS_GSE4567	SRC002	GSE4567	GEO GSE4567 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	8		17450221		TRUE		8
+COH_GEO_HS_GSE4668	SRC002	GSE4668	GEO GSE4668 cohort	geo_gse	Estrogen-starved breast cancer cell line	GEO		Homo sapiens	GPL96	Expression profiling by array	34		14610279		TRUE		34
+COH_GEO_HS_GSE47621	SRC002	GSE47621	GEO GSE47621 cohort	geo_gse		GEO		Homo sapiens	GPL6244	Expression profiling by array	8		24678989		TRUE		8
+COH_GEO_HS_GSE4984	SRC002	GSE4984	GEO GSE4984 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	12		16785517		TRUE		12
+COH_GEO_HS_GSE5080	SRC002	GSE5080	GEO GSE5080 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	6				TRUE		6
+COH_GEO_HS_GSE5145	SRC002	GSE5145	GEO GSE5145 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	6		17213369		TRUE		6
+COH_GEO_HS_GSE53163	SRC002	GSE53163	GEO GSE53163 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	9		25833686		TRUE		9
+COH_GEO_HS_GSE5474	SRC002	GSE5474	GEO GSE5474 cohort	geo_gse		GEO		Homo sapiens	GPL8300	Expression profiling by array	8		17095618		TRUE		8
+COH_GEO_HS_GSE5679	SRC002	GSE5679	GEO GSE5679 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	11		16982809		TRUE		11
+COH_GEO_HS_GSE5856	SRC002	GSE5856	GEO GSE5856 cohort	geo_gse		GEO		Homo sapiens	GPL201	Expression profiling by array	6				TRUE		6
+COH_GEO_HS_GSE62947	SRC002	GSE62947	GEO GSE62947 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	6		25993998		TRUE		6
+COH_GEO_HS_GSE6348	SRC002	GSE6348	GEO GSE6348 cohort	geo_gse		GEO	skeletal muscle	Homo sapiens	GPL2700	Expression profiling by array	30		17985945		TRUE		30
+COH_GEO_HS_GSE68849	SRC002	GSE68849	GEO GSE68849 cohort	geo_gse	Influenza A	GEO		Homo sapiens	GPL10558	Expression profiling by array	10		26826244		TRUE		10
+COH_GEO_HS_GSE7216	SRC002	GSE7216	GEO GSE7216 cohort	geo_gse	Psoriasis	GEO		Homo sapiens	GPL570	Expression profiling by array	25		17277128		TRUE		25
+COH_GEO_HS_GSE7400	SRC002	GSE7400	GEO GSE7400 cohort	geo_gse	Post-G-CSF	GEO		Homo sapiens	GPL570	Expression profiling by array	10		17761290		TRUE		10
+COH_GEO_HS_GSE7896	SRC002	GSE7896	GEO GSE7896 cohort	geo_gse		GEO		Homo sapiens	GPL570	Expression profiling by array	8		18393631		TRUE		8
+COH_GEO_HS_GSE8515	SRC002	GSE8515	GEO GSE8515 cohort	geo_gse	inflammatory	GEO		Homo sapiens	GPL96	Expression profiling by array	15		18498781		TRUE		15
+COH_GEO_HS_GSE8686	SRC002	GSE8686	GEO GSE8686 cohort	geo_gse	oncology, neurology	GEO		Homo sapiens	GPL2507	Expression profiling by array	36		18832915		TRUE		36
+COH_GEO_HS_GSE8823	SRC002	GSE8823	GEO GSE8823 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	24		18587056		TRUE		24
+COH_GEO_HS_GSE9490	SRC002	GSE9490	GEO GSE9490 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL2895	Expression profiling by array	12		18602108		TRUE		12
+COH_GEO_HS_GSE9677	SRC002	GSE9677	GEO GSE9677 cohort	geo_gse	/	GEO	/	Homo sapiens	GPL570	Expression profiling by array	8		18425120		TRUE		8
+COH_GEO_MM_GSE10010	SRC002	GSE10010	GEO GSE10010 cohort	geo_gse	Bacterial pathogens	GEO	intestinal epithelium	Mus musculus	GPL2872	Expression profiling by array	6		18264109		TRUE		6
+COH_GEO_MM_GSE1008	SRC002	GSE1008	GEO GSE1008 cohort	geo_gse	mdx (dystrophin-deficient)?	GEO	extraocular muscle	Mus musculus	GPL81	Expression profiling by array	24		12670877;12874102		TRUE		24
+COH_GEO_MM_GSE10211	SRC002	GSE10211	GEO GSE10211 cohort	geo_gse	Sendai virus	GEO	Tracheal epithelial cells	Mus musculus	GPL81	Expression profiling by array	10		18292557		TRUE		10
+COH_GEO_MM_GSE1025	SRC002	GSE1025	GEO GSE1025 cohort	geo_gse	mdx (dystrophin-deficient)	GEO	hindlimb muscle (gastrocnemius/soleus)	Mus musculus	GPL81	Expression profiling by array	36		12874102		TRUE		36
+COH_GEO_MM_GSE1026	SRC002	GSE1026	GEO GSE1026 cohort	geo_gse	mdx (dystrophin-deficient)	GEO	Diaphragm muscle	Mus musculus	GPL81	Expression profiling by array	36		14681298		TRUE		36
+COH_GEO_MM_GSE10262	SRC002	GSE10262	GEO GSE10262 cohort	geo_gse	stomach neoplasm	GEO	gastric epithelial progenitor and non-progenitor cells.	Mus musculus	GPL1261	Expression profiling by array	18		18332421		TRUE		18
+COH_GEO_MM_GSE10392	SRC002	GSE10392	GEO GSE10392 cohort	geo_gse		GEO	cervical tissue	Mus musculus	GPL1261	Expression profiling by array	12		18313454		TRUE		12
+COH_GEO_MM_GSE10953	SRC002	GSE10953	GEO GSE10953 cohort	geo_gse	Amyotrophic Lateral Sclerosis (ALS)	GEO	Spinal cord motor neurons	Mus musculus	GPL339	Expression profiling by array	18		17715356		TRUE		18
+COH_GEO_MM_GSE10954	SRC002	GSE10954	GEO GSE10954 cohort	geo_gse	adenocarcinoma of lung	GEO	lung	Mus musculus	GPL1261	Expression profiling by array	8		18498649		TRUE		8
+COH_GEO_MM_GSE11343	SRC002	GSE11343	GEO GSE11343 cohort	geo_gse	Diabetic Neuropathy (DN)	GEO	Peripheral Nerve (sciatic)	Mus musculus	GPL1261	Expression profiling by array	19		18583417		TRUE		19
+COH_GEO_MM_GSE12518	SRC002	GSE12518	GEO GSE12518 cohort	geo_gse	non-bacterial gastroenteritis	GEO	gastroenteritis	Mus musculus	GPL1261	Expression profiling by array	6		19211757		TRUE		6
+COH_GEO_MM_GSE1303	SRC002	GSE1303	GEO GSE1303 cohort	geo_gse		GEO	Murine Lung	Mus musculus	GPL339	Expression profiling by array	28				TRUE		28
+COH_GEO_MM_GSE13044	SRC002	GSE13044	GEO GSE13044 cohort	geo_gse		GEO	Fetal liver	Mus musculus	GPL1261	Expression profiling by array	29		17681415		TRUE		59
+COH_GEO_MM_GSE13707	SRC002	GSE13707	GEO GSE13707 cohort	geo_gse		GEO	skeletal muscle	Mus musculus	GPL1261	Expression profiling by array	20		19141683		TRUE		20
+COH_GEO_MM_GSE13740	SRC002	GSE13740	GEO GSE13740 cohort	geo_gse	Lung response to aerosolized non-typeable Haemophilus influenza lysate	GEO	lung	Mus musculus	GPL6105	Expression profiling by array	18		19137067		TRUE		18
+COH_GEO_MM_GSE1437	SRC002	GSE1437	GEO GSE1437 cohort	geo_gse	F9 embryonal Carcinoma	GEO		Mus musculus	GPL81	Expression profiling by array	9		15467438;18959802		TRUE		9
+COH_GEO_MM_GSE1463	SRC002	GSE1463	GEO GSE1463 cohort	geo_gse	utrophin/dystrophin-deficient	GEO	extraocular, hindlimb, and cardiac muscle	Mus musculus	GPL81	Expression profiling by array	18		16525850		TRUE		18
+COH_GEO_MM_GSE1471	SRC002	GSE1471	GEO GSE1471 cohort	geo_gse	Duchenne muscular dystrophy	GEO	cardiac muscle	Mus musculus	GPL339	Expression profiling by array	12				TRUE		12
+COH_GEO_MM_GSE1472	SRC002	GSE1472	GEO GSE1472 cohort	geo_gse		GEO	extraocular and hindlimb	Mus musculus	GPL32	Expression profiling by array	20		11823445		TRUE		20
+COH_GEO_MM_GSE1482	SRC002	GSE1482	GEO GSE1482 cohort	geo_gse	Neurofibromatosis 1 (NF1)	GEO	Murine Hippocampus	Mus musculus	GPL81	Expression profiling by array	30				TRUE		30
+COH_GEO_MM_GSE14888	SRC002	GSE14888	GEO GSE14888 cohort	geo_gse	adiposity	GEO	adipocyte tissue	Mus musculus	GPL1261	Expression profiling by array	12		19828681		TRUE		12
+COH_GEO_MM_GSE15401	SRC002	GSE15401	GEO GSE15401 cohort	geo_gse	diabetes	GEO	Whole aorta?	Mus musculus	GPL1261	Expression profiling by array	18		20844862		TRUE		18
+COH_GEO_MM_GSE1582	SRC002	GSE1582	GEO GSE1582 cohort	geo_gse		GEO		Mus musculus	GPL1310	Expression profiling by array	18		16186348;16304452;16384958;16488965		TRUE		18
+COH_GEO_MM_GSE1588	SRC002	GSE1588	GEO GSE1588 cohort	geo_gse		GEO	cranial neural crest	Mus musculus	GPL81	Expression profiling by array	27		15466718		TRUE		27
+COH_GEO_MM_GSE17184	SRC002	GSE17184	GEO GSE17184 cohort	geo_gse	hepatitis	GEO	liver	Mus musculus	GPL1261	Expression profiling by array	12		20398290		TRUE		12
+COH_GEO_MM_GSE1791	SRC002	GSE1791	GEO GSE1791 cohort	geo_gse		GEO		Mus musculus	GPL81	Expression profiling by array	31		15585845		TRUE		31
+COH_GEO_MM_GSE18064	SRC002	GSE18064	GEO GSE18064 cohort	geo_gse	Rift Valley Fever (RVF)	GEO	embryo	Mus musculus	GPL1261	Expression profiling by array	12		20937849		TRUE		12
+COH_GEO_MM_GSE1839	SRC002	GSE1839	GEO GSE1839 cohort	geo_gse		GEO	uterus	Mus musculus	GPL81	Expression profiling by array	12		15289156		TRUE		12
+COH_GEO_MM_GSE18703	SRC002	GSE18703	GEO GSE18703 cohort	geo_gse	heart infarcted	GEO	heart infarcted	Mus musculus	GPL5371	Expression profiling by array	8		20209379		TRUE		8
+COH_GEO_MM_GSE1871	SRC002	GSE1871	GEO GSE1871 cohort	geo_gse		GEO	murine lungs	Mus musculus	GPL1261	Expression profiling by array	12		15665042		TRUE		12
+COH_GEO_MM_GSE18740	SRC002	GSE18740	GEO GSE18740 cohort	geo_gse	inflammatory	GEO	microglia	Mus musculus	GPL1261	Expression profiling by array	12		20074346		TRUE		12
+COH_GEO_MM_GSE18801	SRC002	GSE18801	GEO GSE18801 cohort	geo_gse	cardiomyopathy	GEO	heart left ventricle	Mus musculus	GPL1261	Expression profiling by array	9		20003209		TRUE		9
+COH_GEO_MM_GSE19185	SRC002	GSE19185	GEO GSE19185 cohort	geo_gse	diabetes	GEO	liver	Mus musculus	GPL6885	Expression profiling by array	8		20074524		TRUE		8
+COH_GEO_MM_GSE19817	SRC002	GSE19817	GEO GSE19817 cohort	geo_gse	Hypertension model	GEO	Aorta	Mus musculus	GPL9734	Expression profiling by array	14		20587620		TRUE		67
+COH_GEO_MM_GSE20844	SRC002	GSE20844	GEO GSE20844 cohort	geo_gse	Diabetes mellitus	GEO	glomerulus	Mus musculus	GPL1261	Expression profiling by array	7		20627935		TRUE		7
+COH_GEO_MM_GSE21060	SRC002	GSE21060	GEO GSE21060 cohort	geo_gse	nutritional and inflammatory	GEO	liver	Mus musculus	GPL6246	Expression profiling by array	6		20304921		TRUE		6
+COH_GEO_MM_GSE21083	SRC002	GSE21083	GEO GSE21083 cohort	geo_gse	2 diabetes	GEO	Liver	Mus musculus	GPL6885	Expression profiling by array	30		20977585		TRUE		30
+COH_GEO_MM_GSE21117	SRC002	GSE21117	GEO GSE21117 cohort	geo_gse		GEO	Macrophage	Mus musculus	GPL1261	Expression profiling by array	42		21464087		TRUE		42
+COH_GEO_MM_GSE2120	SRC002	GSE2120	GEO GSE2120 cohort	geo_gse		GEO		Mus musculus	GPL81	Expression profiling by array	18		16326703		TRUE		18
+COH_GEO_MM_GSE21266	SRC002	GSE21266	GEO GSE21266 cohort	geo_gse		GEO	colon epithelium	Mus musculus	GPL8321	Expression profiling by array	6		21805474		TRUE		6
+COH_GEO_MM_GSE22087	SRC002	GSE22087	GEO GSE22087 cohort	geo_gse	nitric oxide-mediated neuronal death	GEO	Primary cortical neurons	Mus musculus	GPL1261	Expression profiling by array	14		21352476		TRUE		14
+COH_GEO_MM_GSE22307	SRC002	GSE22307	GEO GSE22307 cohort	geo_gse	Ulcerative Colitis (UC)	GEO	colon	Mus musculus	GPL1261	Expression profiling by array	23		20923862		TRUE		23
+COH_GEO_MM_GSE22313	SRC002	GSE22313	GEO GSE22313 cohort	geo_gse	lupus	GEO	CD4+ T cells	Mus musculus	GPL1261	Expression profiling by array	8		22180614		TRUE		8
+COH_GEO_MM_GSE22434	SRC002	GSE22434	GEO GSE22434 cohort	geo_gse	Acute myeloid leukemia	GEO	marrow	Mus musculus	GPL1261	Expression profiling by array	8		21289308		TRUE		8
+COH_GEO_MM_GSE2254	SRC002	GSE2254	GEO GSE2254 cohort	geo_gse	type 1 diabetes	GEO		Mus musculus	GPL81	Expression profiling by array	18		15331540		TRUE		18
+COH_GEO_MM_GSE22997	SRC002	GSE22997	GEO GSE22997 cohort	geo_gse		GEO		Mus musculus	GPL6103	Expression profiling by array	13		23186747		TRUE		13
+COH_GEO_MM_GSE23014	SRC002	GSE23014	GEO GSE23014 cohort	geo_gse	tuberculosis	GEO	lung	Mus musculus	GPL1261	Expression profiling by array	16		21249199		TRUE		16
+COH_GEO_MM_GSE23121	SRC002	GSE23121	GEO GSE23121 cohort	geo_gse		GEO	?triceps brachii	Mus musculus	GPL6887	Expression profiling by array	12		22495969		TRUE		12
+COH_GEO_MM_GSE2372	SRC002	GSE2372	GEO GSE2372 cohort	geo_gse	atherogenesis	GEO	total Aorta	Mus musculus	GPL1261	Expression profiling by array	6				TRUE		6
+COH_GEO_MM_GSE23938	SRC002	GSE23938	GEO GSE23938 cohort	geo_gse	Genetically engineered murine models of human breast cancer	GEO	mammary tumor	Mus musculus	GPL8321	Expression profiling by array	46		21846369;27081402		TRUE		46
+COH_GEO_MM_GSE2413	SRC002	GSE2413	GEO GSE2413 cohort	geo_gse	��	GEO		Mus musculus	GPL339	Expression profiling by array	26		15939874		TRUE		26
+COH_GEO_MM_GSE24256	SRC002	GSE24256	GEO GSE24256 cohort	geo_gse	Inflammatory diseases	GEO	liver	Mus musculus	GPL4134	Expression profiling by array	12		20940427		TRUE		12
+COH_GEO_MM_GSE2459	SRC002	GSE2459	GEO GSE2459 cohort	geo_gse	Pressure overload cardiac hypertrophy	GEO	heart left ventricle	Mus musculus	GPL81	Expression profiling by array	15		16835353		TRUE		15
+COH_GEO_MM_GSE2507	SRC002	GSE2507	GEO GSE2507 cohort	geo_gse		GEO	Cardiac and skeletal muscle	Mus musculus	GPL81	Expression profiling by array	20		16237120		TRUE		20
+COH_GEO_MM_GSE25076	SRC002	GSE25076	GEO GSE25076 cohort	geo_gse	BPH/J2 model of neurogenic hypertension	GEO	hypothalamus	Mus musculus	GPL6246	Expression profiling by array	24		21487032		TRUE		24
+COH_GEO_MM_GSE2528	SRC002	GSE2528	GEO GSE2528 cohort	geo_gse	mammary tumor	GEO		Mus musculus	GPL81	Expression profiling by array	14		15897883		TRUE		14
+COH_GEO_MM_GSE25423	SRC002	GSE25423	GEO GSE25423 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	10		23595969		TRUE		10
+COH_GEO_MM_GSE2570	SRC002	GSE2570	GEO GSE2570 cohort	geo_gse		GEO		Mus musculus	GPL1964	Expression profiling by array	38				TRUE		38
+COH_GEO_MM_GSE25829	SRC002	GSE25829	GEO GSE25829 cohort	geo_gse	Astrocytes	GEO	forebrain	Mus musculus	GPL6885	Expression profiling by array	32		21604263		TRUE		32
+COH_GEO_MM_GSE25911	SRC002	GSE25911	GEO GSE25911 cohort	geo_gse	Histone methyltransferase H3K79 Dot1l deletion  MLL-AF9 leukemia cells	GEO		Mus musculus	GPL1261	Expression profiling by array	26		21741597		TRUE		26
+COH_GEO_MM_GSE2812	SRC002	GSE2812	GEO GSE2812 cohort	geo_gse		GEO		Mus musculus	GPL81	Expression profiling by array	20		16120747		TRUE		20
+COH_GEO_MM_GSE2866	SRC002	GSE2866	GEO GSE2866 cohort	geo_gse	Succinate semialdehyde dehydrogenase (SSADH) deficiency	GEO		Mus musculus	GPL81	Expression profiling by array	18		16601881		TRUE		18
+COH_GEO_MM_GSE29074	SRC002	GSE29074	GEO GSE29074 cohort	geo_gse	primary melanoma	GEO		Mus musculus	GPL8321	Expression profiling by array	16		21741599		TRUE		16
+COH_GEO_MM_GSE29681	SRC002	GSE29681	GEO GSE29681 cohort	geo_gse	Huntington's disease	GEO	mouse brain tissue	Mus musculus	GPL1261	Expression profiling by array	32		21785217		TRUE		32
+COH_GEO_MM_GSE29775	SRC002	GSE29775	GEO GSE29775 cohort	geo_gse	Rhabdomyosarcomas (RSCs)	GEO	muscle	Mus musculus	GPL6481	Expression profiling by array	12		21853140		TRUE		12
+COH_GEO_MM_GSE30116	SRC002	GSE30116	GEO GSE30116 cohort	geo_gse	Obesity and its associated complications	GEO	white adipose tissue	Mus musculus	GPL6887	Expression profiling by array	6		21723509		TRUE		6
+COH_GEO_MM_GSE30192	SRC002	GSE30192	GEO GSE30192 cohort	geo_gse		GEO	muscle	Mus musculus	GPL1261	Expression profiling by array	6		21795504		TRUE		6
+COH_GEO_MM_GSE3075	SRC002	GSE3075	GEO GSE3075 cohort	geo_gse	SMARD1	GEO		Mus musculus	GPL339	Expression profiling by array	9		16339214		TRUE		9
+COH_GEO_MM_GSE3078	SRC002	GSE3078	GEO GSE3078 cohort	geo_gse		GEO	C2C12 myotubes	Mus musculus	GPL339	Expression profiling by array	20				TRUE		20
+COH_GEO_MM_GSE31102	SRC002	GSE31102	GEO GSE31102 cohort	geo_gse		GEO	Islets of Langerhans	Mus musculus	GPL8321	Expression profiling by array	12		22242153		TRUE		12
+COH_GEO_MM_GSE31106	SRC002	GSE31106	GEO GSE31106 cohort	geo_gse	Azoxymethane/dextran sulfate sodium-induced ulcerative colitis-associated colorectal cancer model	GEO	colorectal mucosa	Mus musculus	GPL1261	Expression profiling by array	18		22610167		TRUE		18
+COH_GEO_MM_GSE31406	SRC002	GSE31406	GEO GSE31406 cohort	geo_gse	Endometrial Dysfunction	GEO	mouse uterine tissue	Mus musculus	GPL1261	Expression profiling by array	12		24571987		TRUE		12
+COH_GEO_MM_GSE31561	SRC002	GSE31561	GEO GSE31561 cohort	geo_gse	organ-specific toxicity	GEO	Heart	Mus musculus	GPL1261	Expression profiling by array	36		23272042		TRUE		36
+COH_GEO_MM_GSE32078	SRC002	GSE32078	GEO GSE32078 cohort	geo_gse	Congenital heart defects (CHD)	GEO	Heart tissue	Mus musculus	GPL1261	Expression profiling by array	12		23287646		TRUE		12
+COH_GEO_MM_GSE3252	SRC002	GSE3252	GEO GSE3252 cohort	geo_gse	Laminin-deficient muscular dystrophy	GEO	mouse diaphragm	Mus musculus	GPL339	Expression profiling by array	8		16368874		TRUE		8
+COH_GEO_MM_GSE3253	SRC002	GSE3253	GEO GSE3253 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	12		15919760		TRUE		12
+COH_GEO_MM_GSE32536	SRC002	GSE32536	GEO GSE32536 cohort	geo_gse	Long-term pioglitazone  triple transgenic model of Alzheimer's disease (3xTg-AD)	GEO	hippocampus	Mus musculus	GPL1261	Expression profiling by array	16		22495349		TRUE		16
+COH_GEO_MM_GSE3293	SRC002	GSE3293	GEO GSE3293 cohort	geo_gse		GEO	gallbladder	Mus musculus	GPL1261	Expression profiling by array	8		17463181		TRUE		8
+COH_GEO_MM_GSE33161	SRC002	GSE33161	GEO GSE33161 cohort	geo_gse	chronic liver disease	GEO	mouse liver tissue	Mus musculus	GPL6246	Expression profiling by array	11		23933814		TRUE		11
+COH_GEO_MM_GSE33619	SRC002	GSE33619	GEO GSE33619 cohort	geo_gse	Neurodegenerative	GEO	substantia nigra	Mus musculus	GPL11180	Expression profiling by array	9		22470460		TRUE		9
+COH_GEO_MM_GSE33663	SRC002	GSE33663	GEO GSE33663 cohort	geo_gse		GEO	Mus spretus liver tissue	Mus musculus; Mus spretus	GPL4134	Expression profiling by array	19		24460498		TRUE		19
+COH_GEO_MM_GSE34126	SRC002	GSE34126	GEO GSE34126 cohort	geo_gse	Medulloblastoma (MB)	GEO	stem	Mus musculus	GPL1261	Expression profiling by array	19		22340590		TRUE		19
+COH_GEO_MM_GSE3414	SRC002	GSE3414	GEO GSE3414 cohort	geo_gse	Hookworms infected	GEO	whole lung	Mus musculus	GPL1261	Expression profiling by array	36		16926388		TRUE		36
+COH_GEO_MM_GSE34305	SRC002	GSE34305	GEO GSE34305 cohort	geo_gse	termed fetal alcohol spectrum disorders (FASD)	GEO	brain	Mus musculus	GPL6246	Expression profiling by array	10		22560501		TRUE		10
+COH_GEO_MM_GSE34764	SRC002	GSE34764	GEO GSE34764 cohort	geo_gse	asthma	GEO	bronchial epithelium	Mus musculus	GPL6246	Expression profiling by array	6		22327070		TRUE		6
+COH_GEO_MM_GSE34874	SRC002	GSE34874	GEO GSE34874 cohort	geo_gse		GEO	colon tissue	Mus musculus	GPL6246	Expression profiling by array	12		22428068		TRUE		12
+COH_GEO_MM_GSE34901	SRC002	GSE34901	GEO GSE34901 cohort	geo_gse	Leukemia y factor neutralization  E. coli pneumonia lung	GEO	Lung	Mus musculus	GPL11078	Expression profiling by array	9		22581855		TRUE		9
+COH_GEO_MM_GSE35182	SRC002	GSE35182	GEO GSE35182 cohort	geo_gse	heart failure caused by inflammatory heart diseases	GEO	heart	Mus musculus	GPL6246	Expression profiling by array	24		22328081		TRUE		24
+COH_GEO_MM_GSE3565	SRC002	GSE3565	GEO GSE3565 cohort	geo_gse	dual specificity phosphatase 1 (DUSP1)-deficient mutants	GEO	spleen	Mus musculus	GPL339	Expression profiling by array	12		16380512		TRUE		12
+COH_GEO_MM_GSE35961	SRC002	GSE35961	GEO GSE35961 cohort	geo_gse	Optimal treatment for nonalcoholic steatohepatitis (NASH)	GEO	liver	Mus musculus	GPL1261	Expression profiling by array	12		23028442		TRUE		12
+COH_GEO_MM_GSE3634	SRC002	GSE3634	GEO GSE3634 cohort	geo_gse	Polyglutamine disorders	GEO		Mus musculus	GPL339	Expression profiling by array	30		16434483		TRUE		30
+COH_GEO_MM_GSE36875	SRC002	GSE36875	GEO GSE36875 cohort	geo_gse	diabetes	GEO	heart tissue	Mus musculus	GPL4134	Expression profiling by array	15		18648539		TRUE		15
+COH_GEO_MM_GSE37294	SRC002	GSE37294	GEO GSE37294 cohort	geo_gse	Non-obese diabetic (NOD) and disease-resistant NOD.NOR-Chr4 models	GEO	splenic B cells	Mus musculus	GPL1261	Expression profiling by array	11		22732593		TRUE		11
+COH_GEO_MM_GSE37676	SRC002	GSE37676	GEO GSE37676 cohort	geo_gse		GEO	osteoblastic cells	Mus musculus	GPL1261	Expression profiling by array	6		23050002;23740245		TRUE		6
+COH_GEO_MM_GSE37894	SRC002	GSE37894	GEO GSE37894 cohort	geo_gse		GEO	Testis	Mus musculus	GPL6887	Expression profiling by array	6		22901802		TRUE		6
+COH_GEO_MM_GSE38199	SRC002	GSE38199	GEO GSE38199 cohort	geo_gse	hepatocellular carcinoma ��HCC	GEO	mouse liver tissue	Mus musculus	GPL6246	Expression profiling by array	16		23929039;26632601		TRUE		16
+COH_GEO_MM_GSE3843	SRC002	GSE3843	GEO GSE3843 cohort	geo_gse	Glycerol kinase deficiency (GKD)	GEO	liver	Mus musculus	GPL1261	Expression profiling by array	8		16368706		TRUE		8
+COH_GEO_MM_GSE39413	SRC002	GSE39413	GEO GSE39413 cohort	geo_gse		GEO		Homo sapiens; Mus musculus	GPL1261	Expression profiling by array	14		23871637		TRUE		14
+COH_GEO_MM_GSE39752	SRC002	GSE39752	GEO GSE39752 cohort	geo_gse	Diabetes	GEO	mouse liver tissue	Mus musculus	GPL6246	Expression profiling by array	13		24291365;27284107		TRUE		13
+COH_GEO_MM_GSE41044	SRC002	GSE41044	GEO GSE41044 cohort	geo_gse	Methylmalonic acidemia-associated renal disease model	GEO		Mus musculus	GPL6246	Expression profiling by array	12		23898205		TRUE		12
+COH_GEO_MM_GSE41089	SRC002	GSE41089	GEO GSE41089 cohort	geo_gse	Infected with Trypanosoma cruzi	GEO	Cardiac tissue	Mus musculus	GPL8321	Expression profiling by array	6		23966627		TRUE		6
+COH_GEO_MM_GSE41095	SRC002	GSE41095	GEO GSE41095 cohort	geo_gse	Diabetes	GEO	embryo	Mus musculus	GPL1261	Expression profiling by array	6		19538749		TRUE		6
+COH_GEO_MM_GSE41127	SRC002	GSE41127	GEO GSE41127 cohort	geo_gse	cell-mediated cytotoxic activity of splenocytes	GEO	Spleen	Mus musculus	GPL1261	Expression profiling by array	47		23544404		TRUE		47
+COH_GEO_MM_GSE4165	SRC002	GSE4165	GEO GSE4165 cohort	geo_gse		GEO	placenta	Mus musculus	GPL339	Expression profiling by array	6		17559929		TRUE		6
+COH_GEO_MM_GSE41789	SRC002	GSE41789	GEO GSE41789 cohort	geo_gse	Radiation lung injury	GEO	lung	Mus musculus	GPL1261	Expression profiling by array	45		24052614		TRUE		45
+COH_GEO_MM_GSE41821	SRC002	GSE41821	GEO GSE41821 cohort	geo_gse		GEO	retina	Mus musculus	GPL339	Expression profiling by array	32		23241222		TRUE		32
+COH_GEO_MM_GSE42190	SRC002	GSE42190	GEO GSE42190 cohort	geo_gse	Atherosclerosis and metabolic disorders	GEO		Mus musculus	GPL6887	Expression profiling by array	15		24337578		TRUE		15
+COH_GEO_MM_GSE4262	SRC002	GSE4262	GEO GSE4262 cohort	geo_gse		GEO		Mus musculus	GPL339	Expression profiling by array	48		16455785		TRUE		48
+COH_GEO_MM_GSE42742	SRC002	GSE42742	GEO GSE42742 cohort	geo_gse	sporadic cancers	GEO	transplanted p53null mammary tumor	Mus musculus	GPL1261	Expression profiling by array	56		23339125		TRUE		56
+COH_GEO_MM_GSE4324	SRC002	GSE4324	GEO GSE4324 cohort	geo_gse	Plasmodium chabaudi Infection	GEO		Mus musculus	GPL339	Expression profiling by array	48		16714546		TRUE		48
+COH_GEO_MM_GSE434	SRC002	GSE434	GEO GSE434 cohort	geo_gse		GEO		Mus musculus	GPL81	Expression profiling by array	5		12770840		TRUE		6
+COH_GEO_MM_GSE44322	SRC002	GSE44322	GEO GSE44322 cohort	geo_gse	lymphocytic choriomeningitis virus (LCMV)	GEO	spleen	Mus musculus	GPL6246	Expression profiling by array	26		23580528		TRUE		26
+COH_GEO_MM_GSE44355	SRC002	GSE44355	GEO GSE44355 cohort	geo_gse	Adriamycin in vitro  E��-myc transgenic lymphoma cells deficient in Suv39h1	GEO		Mus musculus	GPL1261	Expression profiling by array	10		23945590;29258294		TRUE		10
+COH_GEO_MM_GSE44563	SRC002	GSE44563	GEO GSE44563 cohort	geo_gse	Prion disease	GEO		Mus musculus	GPL1261	Expression profiling by array	6		24244171		TRUE		6
+COH_GEO_MM_GSE44592	SRC002	GSE44592	GEO GSE44592 cohort	geo_gse	Restless Legs Syndrome	GEO	mouse forebrain tissue��mouse whole brain tissue	Mus musculus	GPL6885	Expression profiling by array	16		24642863		TRUE		23
+COH_GEO_MM_GSE4479	SRC002	GSE4479	GEO GSE4479 cohort	geo_gse	sepsis	GEO		Mus musculus	GPL1261	Expression profiling by array	10		16931309		TRUE		10
+COH_GEO_MM_GSE4518	SRC002	GSE4518	GEO GSE4518 cohort	geo_gse	chronic inflammation	GEO	endothelial cells	Mus musculus	GPL1261	Expression profiling by array	12		17566077		TRUE		12
+COH_GEO_MM_GSE45513	SRC002	GSE45513	GEO GSE45513 cohort	geo_gse	alopecia areata	GEO	mouse skin tissue	Mus musculus	GPL1261	Expression profiling by array	6		25129481		TRUE		6
+COH_GEO_MM_GSE4616	SRC002	GSE4616	GEO GSE4616 cohort	geo_gse		GEO	Cardiac muscle	Mus musculus	GPL81	Expression profiling by array	12		17003243		TRUE		12
+COH_GEO_MM_GSE46410	SRC002	GSE46410	GEO GSE46410 cohort	geo_gse	nephrotoxicity	GEO	kidney	Mus musculus	GPL6887	Expression profiling by array	12		23922129		TRUE		12
+COH_GEO_MM_GSE466	SRC002	GSE466	GEO GSE466 cohort	geo_gse	mdx	GEO	Murine skeletal muscle	Mus musculus	GPL81	Expression profiling by array	10		12133862		TRUE		10
+COH_GEO_MM_GSE46600	SRC002	GSE46600	GEO GSE46600 cohort	geo_gse	type 1 diabetes ��T1D	GEO		Mus musculus	GPL1261	Expression profiling by array	15		24918037		TRUE		44
+COH_GEO_MM_GSE46646	SRC002	GSE46646	GEO GSE46646 cohort	geo_gse	Hepatocellular carcinoma	GEO	mouse liver tissue	Mus musculus	GPL1261	Expression profiling by array	12		23951254		TRUE		12
+COH_GEO_MM_GSE4695	SRC002	GSE4695	GEO GSE4695 cohort	geo_gse		GEO	dermis	Mus musculus	GPL1261	Expression profiling by array	6		16870175		TRUE		6
+COH_GEO_MM_GSE4696	SRC002	GSE4696	GEO GSE4696 cohort	geo_gse		GEO	dermis	Mus musculus	GPL1261	Expression profiling by array	6		16870175		TRUE		6
+COH_GEO_MM_GSE47099	SRC002	GSE47099	GEO GSE47099 cohort	geo_gse		GEO	mouse intestinal tissue	Mus musculus	GPL6246	Expression profiling by array	12		24179676		TRUE		12
+COH_GEO_MM_GSE4712	SRC002	GSE4712	GEO GSE4712 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	21		16846716		TRUE		21
+COH_GEO_MM_GSE47426	SRC002	GSE47426	GEO GSE47426 cohort	geo_gse		GEO		Mus musculus	GPL6246	Expression profiling by array	8		24681566		TRUE		8
+COH_GEO_MM_GSE47516	SRC002	GSE47516	GEO GSE47516 cohort	geo_gse	Unverricht - Lundborg disease (EPM1)	GEO	mouse cerebellum tissue	Mus musculus	GPL1261	Expression profiling by array	7		24586687		TRUE		21
+COH_GEO_MM_GSE4768	SRC002	GSE4768	GEO GSE4768 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	18				TRUE		18
+COH_GEO_MM_GSE47811	SRC002	GSE47811	GEO GSE47811 cohort	geo_gse	Pancreatic cancer model	GEO	saliva supernatant	Mus musculus	GPL1261	Expression profiling by array	12		23880764		TRUE		12
+COH_GEO_MM_GSE4788-GPL2892	SRC002	GSE4788-GPL2892	GEO GSE4788-GPL2892 cohort	geo_gse	Parkinson's disease (PD)	GEO	Substantia Nigra(SN)	Mus musculus	GPL32	Expression profiling by array	12		15329391		TRUE		11
+COH_GEO_MM_GSE4788-GPL32	SRC002	GSE4788-GPL32	GEO GSE4788-GPL32 cohort	geo_gse	Parkinson's disease (PD)	GEO	Substantia Nigra(SN)	Mus musculus	GPL32	Expression profiling by array	12		15329391		TRUE		12
+COH_GEO_MM_GSE48027	SRC002	GSE48027	GEO GSE48027 cohort	geo_gse	tuberculosis (TB)	GEO	Lung	Mus musculus	GPL6246	Expression profiling by array	16		24015316		TRUE		16
+COH_GEO_MM_GSE4866	SRC002	GSE4866	GEO GSE4866 cohort	geo_gse	Cochlear degeneration	GEO	mouse cochlea tissue	Mus musculus	GPL1261	Expression profiling by array	10		17363114		TRUE		10
+COH_GEO_MM_GSE49804	SRC002	GSE49804	GEO GSE49804 cohort	geo_gse		GEO	mouse cerebral cortex tissue	Mus musculus	GPL8321	Expression profiling by array	20		24777604		TRUE		20
+COH_GEO_MM_GSE510	SRC002	GSE510	GEO GSE510 cohort	geo_gse	Sepsis	GEO	Spleen	Mus musculus	GPL207	Expression profiling by array	6		12483063		TRUE		6
+COH_GEO_MM_GSE51365	SRC002	GSE51365	GEO GSE51365 cohort	geo_gse	infection and exacerbation of chronic inflammatory diseases.	GEO	LIVER	Mus musculus	GPL1261	Expression profiling by array	28		24155394		TRUE		28
+COH_GEO_MM_GSE5140	SRC002	GSE5140	GEO GSE5140 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	13		17416441		TRUE		13
+COH_GEO_MM_GSE51612	SRC002	GSE51612	GEO GSE51612 cohort	geo_gse	Autism spectrum disorder (ASD)	GEO	mouse hippocampal tissue, mouse cerebellar tissue	Mus musculus	GPL7202	Expression profiling by array	6		24355397		TRUE		12
+COH_GEO_MM_GSE51931	SRC002	GSE51931	GEO GSE51931 cohort	geo_gse	Pancreatic Cancer-Induced Cachexia	GEO	mouse adipose tissue, mouse muscle tissue, mouse liver tissue	Mus musculus	GPL6246	Expression profiling by array	18		24648112		TRUE		18
+COH_GEO_MM_GSE52711	SRC002	GSE52711	GEO GSE52711 cohort	geo_gse		GEO		Mus musculus	GPL6246	Expression profiling by array	12		24451543		TRUE		12
+COH_GEO_MM_GSE52812	SRC002	GSE52812	GEO GSE52812 cohort	geo_gse	Pancreatic Ductal Adenocarcinoma (PDAC)	GEO	PDAC tumor tissue	Mus musculus	GPL6887	Expression profiling by array	9		24856586		TRUE		15
+COH_GEO_MM_GSE52928	SRC002	GSE52928	GEO GSE52928 cohort	geo_gse	Acute myeloid leukemia	GEO		Mus musculus	GPL6887	Expression profiling by array	9		24616378		TRUE		9
+COH_GEO_MM_GSE53145	SRC002	GSE53145	GEO GSE53145 cohort	geo_gse	Listeria monocytogenes Infection	GEO		Mus musculus	GPL1261	Expression profiling by array	12		24477914		TRUE		12
+COH_GEO_MM_GSE53812	SRC002	GSE53812	GEO GSE53812 cohort	geo_gse		GEO	uterus tissue	Mus musculus	GPL4134	Expression profiling by array	18		25210133		TRUE		18
+COH_GEO_MM_GSE53986	SRC002	GSE53986	GEO GSE53986 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	16		24739962		TRUE		16
+COH_GEO_MM_GSE54022	SRC002	GSE54022	GEO GSE54022 cohort	geo_gse		GEO		Mus musculus	GPL6246	Expression profiling by array	27		24586958		TRUE		27
+COH_GEO_MM_GSE54681	SRC002	GSE54681	GEO GSE54681 cohort	geo_gse	heart failure	GEO	mouse ventricular myocardial tissue	Mus musculus	GPL6885	Expression profiling by array	19		25159852		TRUE		19
+COH_GEO_MM_GSE54838	SRC002	GSE54838	GEO GSE54838 cohort	geo_gse	Cardiomyopathy and neurodegeneration	GEO	mouse heart tissue	Mus musculus	GPL6246	Expression profiling by array	12		24589777		TRUE		12
+COH_GEO_MM_GSE5497	SRC002	GSE5497	GEO GSE5497 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	6		17182725		TRUE		6
+COH_GEO_MM_GSE54976	SRC002	GSE54976	GEO GSE54976 cohort	geo_gse	Thymic lymphoma	GEO	mouse thymus tissue	Mus musculus	GPL1261	Expression profiling by array	17		23185135		TRUE		17
+COH_GEO_MM_GSE55002	SRC002	GSE55002	GEO GSE55002 cohort	geo_gse		GEO	mouse liver tissue	Mus musculus	GPL1261	Expression profiling by array	6		16423883		TRUE		6
+COH_GEO_MM_GSE55247	SRC002	GSE55247	GEO GSE55247 cohort	geo_gse	Asthma	GEO	mouse lung tissue	Mus musculus	GPL6246	Expression profiling by array	16		24733846		TRUE		16
+COH_GEO_MM_GSE55389	SRC002	GSE55389	GEO GSE55389 cohort	geo_gse	Diabetic retinopathy	GEO	mouse retina tissue	Mus musculus	GPL6246	Expression profiling by array	8		24837086		TRUE		8
+COH_GEO_MM_GSE5562	SRC002	GSE5562	GEO GSE5562 cohort	geo_gse		GEO	jejunum detached Payer's patch	Mus musculus	GPL1261	Expression profiling by array	9		17827675		TRUE		9
+COH_GEO_MM_GSE55933	SRC002	GSE55933	GEO GSE55933 cohort	geo_gse	Anaplastic thyroid carcinoma	GEO	mouse thyroid carcinoma tissue	Mus musculus	GPL6246	Expression profiling by array	10		24711431		TRUE		10
+COH_GEO_MM_GSE56143	SRC002	GSE56143	GEO GSE56143 cohort	geo_gse	Atherosclerosis	GEO	mouse carotid artery endothelium tissue	Mus musculus	GPL6887	Expression profiling by array	12		24865430		TRUE		12
+COH_GEO_MM_GSE56323	SRC002	GSE56323	GEO GSE56323 cohort	geo_gse	Wilms tumor	GEO	mouse kidney tissue	Mus musculus	GPL6885	Expression profiling by array	8		24732380		TRUE		8
+COH_GEO_MM_GSE56345	SRC002	GSE56345	GEO GSE56345 cohort	geo_gse	B - acute lymphoblastic leukemia	GEO		Mus musculus	GPL1261	Expression profiling by array	9		24828076		TRUE		9
+COH_GEO_MM_GSE56423	SRC002	GSE56423	GEO GSE56423 cohort	geo_gse		GEO	mouse uterus tissue	Mus musculus	GPL4134	Expression profiling by array	12		24713037		TRUE		12
+COH_GEO_MM_GSE57275	SRC002	GSE57275	GEO GSE57275 cohort	geo_gse	tuberculosis	GEO		Mus musculus	GPL6887	Expression profiling by array	14		25411472		TRUE		14
+COH_GEO_MM_GSE6089	SRC002	GSE6089	GEO GSE6089 cohort	geo_gse		GEO	Liver	Mus musculus	GPL2872	Expression profiling by array	14		17086191		TRUE		14
+COH_GEO_MM_GSE61140	SRC002	GSE61140	GEO GSE61140 cohort	geo_gse	rheumatoid arthritis	GEO	mouse tarsal joint tissue	Mus musculus	GPL6246	Expression profiling by array	15		25889670		TRUE		15
+COH_GEO_MM_GSE62013	SRC002	GSE62013	GEO GSE62013 cohort	geo_gse	diabetes	GEO	mouse hypothalamus tissue	Mus musculus	GPL8321	Expression profiling by array	17		21109190		TRUE		17
+COH_GEO_MM_GSE62817	SRC002	GSE62817	GEO GSE62817 cohort	geo_gse	breast cancer lung metastasis	GEO	mouse lung tissue	Mus musculus	GPL1261	Expression profiling by array	14		21081700		TRUE		14
+COH_GEO_MM_GSE62999	SRC002	GSE62999	GEO GSE62999 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	20		25398911		TRUE		20
+COH_GEO_MM_GSE6461	SRC002	GSE6461	GEO GSE6461 cohort	geo_gse	synovial sarcoma	GEO	muscle	Mus musculus	GPL1261	Expression profiling by array	9		17418413		TRUE		9
+COH_GEO_MM_GSE6467	SRC002	GSE6467	GEO GSE6467 cohort	geo_gse		GEO	Forebrain (left hemisphere)	Mus musculus	GPL339	Expression profiling by array	30		22767372		TRUE		30
+COH_GEO_MM_GSE6485	SRC002	GSE6485	GEO GSE6485 cohort	geo_gse	neurodegeneration	GEO	olfactory epithelium	Mus musculus	GPL1261	Expression profiling by array	6		17868149		TRUE		6
+COH_GEO_MM_GSE6511	SRC002	GSE6511	GEO GSE6511 cohort	geo_gse	schizophrenia	GEO	Forebrain (left hemisphere)	Mus musculus	GPL81	Expression profiling by array	9		22767372		TRUE		9
+COH_GEO_MM_GSE6578	SRC002	GSE6578	GEO GSE6578 cohort	geo_gse	Sickle cell disease	GEO	brains	Mus musculus	GPL4464	Expression profiling by array	6		17389363		TRUE		6
+COH_GEO_MM_GSE6765	SRC002	GSE6765	GEO GSE6765 cohort	geo_gse	gastrointestinal disease	GEO		Mus musculus	GPL1261	Expression profiling by array	9		20130691		TRUE		9
+COH_GEO_MM_GSE6980	SRC002	GSE6980	GEO GSE6980 cohort	geo_gse	Multiple myeloma model	GEO	B cells derived from the spleen	Mus musculus	GPL1261	Expression profiling by array	16		17418411		TRUE		16
+COH_GEO_MM_GSE70302	SRC002	GSE70302	GEO GSE70302 cohort	geo_gse	spinal cord injury, SCI	GEO	spinal cord tissue	Mus musculus	GPL6246	Expression profiling by array	12		26224856		TRUE		12
+COH_GEO_MM_GSE7683	SRC002	GSE7683	GEO GSE7683 cohort	geo_gse	Vascularization and final ossification of cartilage template	GEO	Tibiae, humerus, femur	Mus musculus	GPL1261	Expression profiling by array	12		17603917		TRUE		12
+COH_GEO_MM_GSE7762	SRC002	GSE7762	GEO GSE7762 cohort	geo_gse		GEO		Mus musculus	GPL1261	Expression profiling by array	36		17598886		TRUE		36
+COH_GEO_MM_GSE7768	SRC002	GSE7768	GEO GSE7768 cohort	geo_gse		GEO	spleen	Mus musculus	GPL339	Expression profiling by array	9		17569868		TRUE		9
+COH_GEO_MM_GSE7793	SRC002	GSE7793	GEO GSE7793 cohort	geo_gse	Vancomycin-induced kidney injury	GEO	kidney	Mus musculus	GPL1261	Expression profiling by array	48		18930951		TRUE		48
+COH_GEO_MM_GSE7814	SRC002	GSE7814	GEO GSE7814 cohort	geo_gse	Cerebral malaria (CM)	GEO	brains	Mus musculus	GPL8321	Expression profiling by array	64		17991715		TRUE		64
+COH_GEO_MM_GSE8000	SRC002	GSE8000	GEO GSE8000 cohort	geo_gse	cardiomyopathy	GEO	heart tissue	Mus musculus	GPL1261	Expression profiling by array	21		17446932		TRUE		21
+COH_GEO_MM_GSE8146	SRC002	GSE8146	GEO GSE8146 cohort	geo_gse	heart aging	GEO	heart	Mus musculus	GPL81	Expression profiling by array	20		17316780		TRUE		20
+COH_GEO_MM_GSE8150	SRC002	GSE8150	GEO GSE8150 cohort	geo_gse	heart aging	GEO	heart	Mus musculus	GPL1261	Expression profiling by array	20		17316780		TRUE		20
+COH_GEO_MM_GSE857	SRC002	GSE857	GEO GSE857 cohort	geo_gse	Huntingtons disease	GEO		Mus musculus	GPL81	Expression profiling by array	13		15787692		TRUE		13
+COH_GEO_MM_GSE8733	SRC002	GSE8733	GEO GSE8733 cohort	geo_gse	cancer-related cell movement genes, and growth and proliferation	GEO	skin	Mus musculus	GPL1261	Expression profiling by array	24		17928125		TRUE		24
+COH_GEO_MM_GSE9247	SRC002	GSE9247	GEO GSE9247 cohort	geo_gse		GEO	Osteoblast	Mus musculus	GPL1261	Expression profiling by array	15		17925016		TRUE		15
+COH_AE_HS_E_MTAB_10288	SRC004	E-MTAB-10288	ArrayExpress E-MTAB-10288 cohort	arrayexpress_mtab	severe congenital neutropenia	ArrayExpress	bone marrow fibroblast derived iPSC	homo sapiens	RNA-seq	Processed differential expression results	18	PUBMED_36168923	36168923	10.1111/bjh.18477	TRUE		18
+COH_AE_HS_E_MTAB_10318	SRC004	E-MTAB-10318	ArrayExpress E-MTAB-10318 cohort	arrayexpress_mtab	granuloma annulare|leprosy	ArrayExpress	skin of body	homo sapiens	RNA-seq	Processed differential expression results	42	PUBMED_34695167	34695167	10.1371/journal.ppat.1009972	TRUE		42
+COH_AE_MM_E_MTAB_10338	SRC004	E-MTAB-10338	ArrayExpress E-MTAB-10338 cohort	arrayexpress_mtab	endometrial cancer	ArrayExpress	uterus	mus musculus	RNA-seq	Processed differential expression results	6	PUB_AE_E_MTAB_10338			TRUE		6
+COH_AE_HS_E_MTAB_10512	SRC004	E-MTAB-10512	ArrayExpress E-MTAB-10512 cohort	arrayexpress_mtab	t-cell leukemia	ArrayExpress	bone marrow	homo sapiens	RNA-seq	Processed differential expression results	32	PUBMED_34413196	34413196	10.1073/pnas.2110758118	TRUE		32
+COH_AE_HS_E_MTAB_10600	SRC004	E-MTAB-10600	ArrayExpress E-MTAB-10600 cohort	arrayexpress_mtab	dementia	ArrayExpress	peripheral blood mononuclear cell	homo sapiens	A-GEOD-21145	Processed differential expression results	68	PUB_AE_E_MTAB_10600			TRUE		68
+COH_AE_HS_E_MTAB_10687	SRC004	E-MTAB-10687	ArrayExpress E-MTAB-10687 cohort	arrayexpress_mtab	Severe acute respiratory syndrome coronavirus 2	ArrayExpress	lung	homo sapiens	RNA-seq	Processed differential expression results	52	PUB_AE_E_MTAB_10687			TRUE		52
+COH_AE_HS_E_MTAB_10996	SRC004	E-MTAB-10996	ArrayExpress E-MTAB-10996 cohort	arrayexpress_mtab	cartilage-hair hypoplasia	ArrayExpress	skin of body	homo sapiens	RNA-seq	Processed differential expression results	24	PUB_AE_E_MTAB_10996			TRUE		24
+COH_AE_HS_E_MTAB_11240	SRC004	E-MTAB-11240	ArrayExpress E-MTAB-11240 cohort	arrayexpress_mtab	SARS Coronavirus 2|hypertension; diabetes mellitus|hypertension; diabetes mellitus; obesity|obesity	ArrayExpress	blood	homo sapiens	A-GEOD-23159	Processed differential expression results	66	PUB_AE_E_MTAB_11240			TRUE		66
+COH_AE_MM_E_MTAB_11769	SRC004	E-MTAB-11769	ArrayExpress E-MTAB-11769 cohort	arrayexpress_mtab	normal	ArrayExpress	small intestine	mus musculus	RNA-seq	Processed differential expression results	18	PUB_AE_E_MTAB_11769			TRUE		18
+COH_AE_MM_E_MTAB_11784	SRC004	E-MTAB-11784	ArrayExpress E-MTAB-11784 cohort	arrayexpress_mtab	normal	ArrayExpress	small intestine	mus musculus	RNA-seq	Processed differential expression results	18	PUB_AE_E_MTAB_11784			TRUE		18
+COH_AE_HS_E_MTAB_1454	SRC004	E-MTAB-1454	ArrayExpress E-MTAB-1454 cohort	arrayexpress_mtab	chronic lymphocytic leukemia	ArrayExpress	/	homo sapiens	A-MEXP-1663	Processed differential expression results	254	PUB_AE_E_MTAB_1454			TRUE		254
+COH_AE_HS_E_MTAB_1516	SRC004	E-MTAB-1516	ArrayExpress E-MTAB-1516 cohort	arrayexpress_mtab	head and neck squamous cell carcinoma	ArrayExpress	plasma	homo sapiens	A-MEXP-1173	Processed differential expression results	36	PUBMED_24864240	24864240	10.1155/2014/408683	TRUE		36
+COH_AE_MM_E_MTAB_2445	SRC004	E-MTAB-2445	ArrayExpress E-MTAB-2445 cohort	arrayexpress_mtab	normal	ArrayExpress	liver	mus musculus	A-AFFY-45	Processed differential expression results	46	PUB_AE_E_MTAB_2445			TRUE		46
+COH_AE_HS_E_MTAB_2978	SRC004	E-MTAB-2978	ArrayExpress E-MTAB-2978 cohort	arrayexpress_mtab	normal	ArrayExpress	MV4II|myeloid leukocyte	homo sapiens	A-MEXP-2039	Processed differential expression results	18	PUBMED_27958379	27958379	10.1038/tpj.2016.76	TRUE		18
+COH_AE_HS_E_MTAB_2979	SRC004	E-MTAB-2979	ArrayExpress E-MTAB-2979 cohort	arrayexpress_mtab	normal	ArrayExpress	MV4II|myeloid leukocyte	homo sapiens	A-MEXP-2258	Processed differential expression results	29	PUB_AE_E_MTAB_2979			TRUE		29
+COH_AE_MM_E_MTAB_3015	SRC004	E-MTAB-3015	ArrayExpress E-MTAB-3015 cohort	arrayexpress_mtab	normal	ArrayExpress	bone marrow macrophage	mus musculus	A-MEXP-1174	Processed differential expression results	28	PUB_AE_E_MTAB_3015			TRUE		28
+COH_AE_HS_E_MTAB_3263	SRC004	E-MTAB-3263	ArrayExpress E-MTAB-3263 cohort	arrayexpress_mtab	normal	ArrayExpress	MIA PaCa-2	homo sapiens	A-MEXP-1173	Processed differential expression results	20	PUB_AE_E_MTAB_3263			TRUE		20
+COH_AE_HS_E_MTAB_4164	SRC004	E-MTAB-4164	ArrayExpress E-MTAB-4164 cohort	arrayexpress_mtab	parkinson's disease	ArrayExpress	olfactory neurosphere-derived cell	homo sapiens	A-MEXP-1172	Processed differential expression results	32	PUBMED_27123847	27123847	10.1371/journal.pone.0154544	TRUE		32
+COH_AE_HS_E_MTAB_4656	SRC004	E-MTAB-4656	ArrayExpress E-MTAB-4656 cohort	arrayexpress_mtab	normal	ArrayExpress	HCC70	homo sapiens	RNA-seq	Processed differential expression results	6	PUB_AE_E_MTAB_4656			TRUE		6
+COH_AE_HS_E_MTAB_4964	SRC004	E-MTAB-4964	ArrayExpress E-MTAB-4964 cohort	arrayexpress_mtab	acrolentiginous melanoma	ArrayExpress	dermis	homo sapiens	A-MEXP-2072	Processed differential expression results	8	PUB_AE_E_MTAB_4964			TRUE		8
+COH_AE_HS_E_MTAB_5029	SRC004	E-MTAB-5029	ArrayExpress E-MTAB-5029 cohort	arrayexpress_mtab	chronic lung allograft dysfunction	ArrayExpress	bronchoalveolar lavage (BAL) fluid cell	homo sapiens	A-AFFY-44	Processed differential expression results	17	PUB_AE_E_MTAB_5029			TRUE		17
+COH_AE_HS_E_MTAB_5060	SRC004	E-MTAB-5060	ArrayExpress E-MTAB-5060 cohort	arrayexpress_mtab	type II diabetes mellitus	ArrayExpress	islet of Langerhans	homo sapiens	RNA-seq	Processed differential expression results	7	PUB_AE_E_MTAB_5060			TRUE		7
+COH_AE_MM_E_MTAB_5319	SRC004	E-MTAB-5319	ArrayExpress E-MTAB-5319 cohort	arrayexpress_mtab	autosomal dominant polycystic kidney disease|renal injury	ArrayExpress	kidney	mus musculus	RNA-seq	Processed differential expression results	21	PUB_AE_E_MTAB_5319			TRUE		21
+COH_AE_HS_E_MTAB_5385	SRC004	E-MTAB-5385	ArrayExpress E-MTAB-5385 cohort	arrayexpress_mtab	breast carcinoma|melanoma	ArrayExpress	dermis	homo sapiens	A-MEXP-2072	Processed differential expression results	93	PUB_AE_E_MTAB_5385			TRUE		93
+COH_AE_HS_E_MTAB_5621	SRC004	E-MTAB-5621	ArrayExpress E-MTAB-5621 cohort	arrayexpress_mtab	normal	ArrayExpress	blood	homo sapiens	A-MEXP-930	Processed differential expression results	68	PUB_AE_E_MTAB_5621			TRUE		68
+COH_AE_HS_E_MTAB_5783	SRC004	E-MTAB-5783	ArrayExpress E-MTAB-5783 cohort	arrayexpress_mtab	Crohn's disease	ArrayExpress	small intestine	homo sapiens	RNA-seq	Processed differential expression results	68	PUBMED_29782846	29782846	10.1053/j.gastro.2018.05.028	TRUE		68
+COH_AE_HS_E_MTAB_5846	SRC004	E-MTAB-5846	ArrayExpress E-MTAB-5846 cohort	arrayexpress_mtab	Duchenne muscular dystrophy	ArrayExpress	immortalised human myoblasts|myoblast	homo sapiens	RNA-seq	Processed differential expression results	12	PUBMED_28735850	28735850	10.1016/j.stemcr.2017.06.009	TRUE		12
+COH_AE_HS_E_MTAB_5852	SRC004	E-MTAB-5852	ArrayExpress E-MTAB-5852 cohort	arrayexpress_mtab	head and neck squamous cell carcinoma	ArrayExpress	floor of mouth|glottis|larynx|palatine tonsil|root of tongue|soft palate|tongue	homo sapiens	A-MEXP-1173	Processed differential expression results	44	PUB_AE_E_MTAB_5852			TRUE		44
+COH_AE_HS_E_MTAB_6040	SRC004	E-MTAB-6040	ArrayExpress E-MTAB-6040 cohort	arrayexpress_mtab	Aspergillus fumigatus|chronic lung allograft dysfunction	ArrayExpress	alveolus of lung	homo sapiens	A-AFFY-44	Processed differential expression results	22	PUB_AE_E_MTAB_6040			TRUE		22
+COH_AE_HS_E_MTAB_6067	SRC004	E-MTAB-6067	ArrayExpress E-MTAB-6067 cohort	arrayexpress_mtab	Ewing sarcoma	ArrayExpress	bone|bone marrow|foreskin	homo sapiens	RNA-seq	Processed differential expression results	22	PUB_AE_E_MTAB_6067			TRUE		22
+COH_AE_HS_E_MTAB_6083	SRC004	E-MTAB-6083	ArrayExpress E-MTAB-6083 cohort	arrayexpress_mtab	Mycobacterium tuberculosis	ArrayExpress	blood	homo sapiens	A-MEXP-2289	Processed differential expression results	20	PUBMED_29300789	29300789	10.1371/journal.ppat.1006790	TRUE		20
+COH_AE_HS_E_MTAB_6119	SRC004	E-MTAB-6119	ArrayExpress E-MTAB-6119 cohort	arrayexpress_mtab	normal	ArrayExpress	human bronchial epithelial cells	homo sapiens	A-MTAB-537	Processed differential expression results	80	PUBMED_29524472	29524472	10.1016/j.tiv.2018.02.019	TRUE		80
+COH_AE_HS_E_MTAB_6321	SRC004	E-MTAB-6321	ArrayExpress E-MTAB-6321 cohort	arrayexpress_mtab	normal	ArrayExpress	bronchus	homo sapiens	RNA-seq	Processed differential expression results	6	PUB_AE_E_MTAB_6321			TRUE		6
+COH_AE_HS_E_MTAB_6690	SRC004	E-MTAB-6690	ArrayExpress E-MTAB-6690 cohort	arrayexpress_mtab	tumor	ArrayExpress	/	homo sapiens	A-AFFY-44	Processed differential expression results	178	PUB_AE_E_MTAB_6690			TRUE		178
+COH_AE_HS_E_MTAB_6692	SRC004	E-MTAB-6692	ArrayExpress E-MTAB-6692 cohort	arrayexpress_mtab	mouse_tumorgraft|tumor	ArrayExpress	/	homo sapiens	A-AFFY-44	Processed differential expression results	347	PUB_AE_E_MTAB_6692			TRUE		347
+COH_AE_HS_E_MTAB_6694	SRC004	E-MTAB-6694	ArrayExpress E-MTAB-6694 cohort	arrayexpress_mtab	Metastatic, prostate cancer|Primary, localized, prostate cancer|Stroma associated to prostate invasive tumor|cell type: CD26+ MACS sorted cells|cell type: CD49a+ MACS sorted cells|malignant tissue_TMPRSS2:ERG fusion positive|sample type (t/tumor; biopsy; ctrl/autopsy sample): Biopsy,percentage of tumor: 0|sample type (t/tumor; biopsy; ctrl/autopsy sample): Ctrl,percentage of tumor: 0|sample type (t/tumor; biopsy; ctrl/autopsy sample): T,percentage of tumor: 80|tissue: prostate cancer cells|tumor	ArrayExpress	/	homo sapiens	A-AFFY-44	Processed differential expression results	237	PUB_AE_E_MTAB_6694			TRUE		237
+COH_AE_HS_E_MTAB_6696	SRC004	E-MTAB-6696	ArrayExpress E-MTAB-6696 cohort	arrayexpress_mtab	tumor	ArrayExpress	/	homo sapiens	A-AFFY-44	Processed differential expression results	212	PUB_AE_E_MTAB_6696			TRUE		212
+COH_AE_HS_E_MTAB_6697	SRC004	E-MTAB-6697	ArrayExpress E-MTAB-6697 cohort	arrayexpress_mtab	Basal cell carcinoma|Metastatic Melanoma|Primary Melanoma|Squamous cell carcinoma|tumor	ArrayExpress	/	homo sapiens	A-AFFY-44	Processed differential expression results	214	PUB_AE_E_MTAB_6697			TRUE		214
+COH_AE_HS_E_MTAB_6863	SRC004	E-MTAB-6863	ArrayExpress E-MTAB-6863 cohort	arrayexpress_mtab	Hepacivirus C|Hepatitis C virus genotype 1|Hepatitis C virus genotype 3	ArrayExpress	liver	homo sapiens	RNA-seq	Processed differential expression results	69	PUBMED_30046009	30046009	10.1172/jci.insight.120274	TRUE		69
+COH_AE_HS_E_MTAB_6975	SRC004	E-MTAB-6975	ArrayExpress E-MTAB-6975 cohort	arrayexpress_mtab	normal	ArrayExpress	H9|embryonic stem cell|neuron	homo sapiens	RNA-seq	Processed differential expression results	48	PUB_AE_E_MTAB_6975			TRUE		48
+COH_AE_HS_E_MTAB_7454	SRC004	E-MTAB-7454	ArrayExpress E-MTAB-7454 cohort	arrayexpress_mtab	heart failure	ArrayExpress	heart left ventricle	homo sapiens	RNA-seq	Processed differential expression results	16	PUB_AE_E_MTAB_7454			TRUE		16
+COH_AE_HS_E_MTAB_7572	SRC004	E-MTAB-7572	ArrayExpress E-MTAB-7572 cohort	arrayexpress_mtab	normal	ArrayExpress	blood	homo sapiens	RNA-seq	Processed differential expression results	24	PUBMED_31921150	31921150	10.3389/fimmu.2019.02887	TRUE		24
+COH_AE_HS_E_MTAB_7623	SRC004	E-MTAB-7623	ArrayExpress E-MTAB-7623 cohort	arrayexpress_mtab	invasive|t1 tumor stage|t2 tumor stage|t3a tumor stage|t3b tumor stage|t4 tumor stage|t4a tumor stage|ta stage|urothelial carcinoma	ArrayExpress	cancerous urothelium|urothelium	homo sapiens	A-MEXP-2072	Processed differential expression results	141	PUB_AE_E_MTAB_7623			TRUE		141
+COH_AE_MM_E_MTAB_8040	SRC004	E-MTAB-8040	ArrayExpress E-MTAB-8040 cohort	arrayexpress_mtab	normal	ArrayExpress	hindlimb	mus musculus	RNA-seq	Processed differential expression results	12	PUBMED_31239312	31239312	10.26508/lsa.201900437	TRUE		12
+COH_AE_HS_E_MTAB_8588	SRC004	E-MTAB-8588	ArrayExpress E-MTAB-8588 cohort	arrayexpress_mtab	exitus of the disease|recidive	ArrayExpress	base of tongue|hypopharynx|larynx|oral cavity|oropharynx part|tonsils	homo sapiens	A-MEXP-1173	Processed differential expression results	215	PUB_AE_E_MTAB_8588			TRUE		215
+COH_AE_MM_E_MTAB_9344	SRC004	E-MTAB-9344	ArrayExpress E-MTAB-9344 cohort	arrayexpress_mtab	normal	ArrayExpress	ovary	mus musculus	A-GEOD-16570	Processed differential expression results	8	PUB_AE_E_MTAB_9344			TRUE		8
+COH_AE_HS_E_MTAB_9375	SRC004	E-MTAB-9375	ArrayExpress E-MTAB-9375 cohort	arrayexpress_mtab	severe congenital neutropenia	ArrayExpress	bone marrow	homo sapiens	RNA-seq	Processed differential expression results	8	PUBMED_33205068	33205068	10.1016/j.xcrm.2020.100074	TRUE		8
+COH_AE_MM_E_MTAB_9429	SRC004	E-MTAB-9429	ArrayExpress E-MTAB-9429 cohort	arrayexpress_mtab	Influenza A virus|influenza	ArrayExpress	lung	mus musculus	RNA-seq	Processed differential expression results	9	PUBMED_32888431	32888431	10.1016/j.cell.2020.08.020	TRUE		9
+COH_AE_HS_E_MTAB_9484	SRC004	E-MTAB-9484	ArrayExpress E-MTAB-9484 cohort	arrayexpress_mtab	prostate carcinoma	ArrayExpress	prostate	homo sapiens	RNA-seq	Processed differential expression results	16	PUB_AE_E_MTAB_9484			TRUE		16
+COH_AE_MM_E_MTAB_961	SRC004	E-MTAB-961	ArrayExpress E-MTAB-961 cohort	arrayexpress_mtab	normal	ArrayExpress	/	mus musculus	A-MEXP-2182	Processed differential expression results	28	PUBMED_22406755	22406755	10.1101/gr.131037.111	TRUE		28
+COH_AE_MM_E_MTAB_9820	SRC004	E-MTAB-9820	ArrayExpress E-MTAB-9820 cohort	arrayexpress_mtab	normal	ArrayExpress	colon	mus musculus	RNA-seq	Processed differential expression results	6	PUB_AE_E_MTAB_9820			TRUE		6
+COH_TCGA_OV	SRC001	TCGA-OV	TCGA OV life-stratified cohort	tcga_project_life_only	Ovarian serous cystadenocarcinoma	TCGA		Homo sapiens	RNA-seq	Life-stratified differential expression results	630				TRUE		630
+COH_TCGA_SARC	SRC001	TCGA-SARC	TCGA SARC life-stratified cohort	tcga_project_life_only	Sarcoma	TCGA		Homo sapiens	RNA-seq	Life-stratified differential expression results	265				TRUE		271

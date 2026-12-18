@@ -1,0 +1,68 @@
+file	field	description
+01_source_meta.tsv	source_id	Identifier of the catalog source in 01.
+01_source_meta.tsv	source_name	Display name of the source.
+01_source_meta.tsv	source_type	Source code used by the processing pipeline.
+01_source_meta.tsv	source_url	Public access point for the data provider.
+01_source_meta.tsv	description	Resource scope recorded in the source registry.
+02_publication_meta.tsv	publication_id	Local publication registry key in 02. A key may identify a partial record.
+02_publication_meta.tsv	title	Publication title where recorded.
+02_publication_meta.tsv	first_author	First author where recorded.
+02_publication_meta.tsv	publication_year	Publication year where recorded.
+02_publication_meta.tsv	journal	Publication venue where recorded.
+02_publication_meta.tsv	doi	Recorded digital object identifier.
+02_publication_meta.tsv	pubmed_id	Recorded PubMed identifier.
+03_cohort_meta.tsv	cohort_id	Stable cohort key in 03. Use this for joins across processing branches.
+03_cohort_meta.tsv	source_id	Identifier of the catalog source in 01.
+03_cohort_meta.tsv	accession	Public source accession or TCGA project label. May span multiple cohorts.
+03_cohort_meta.tsv	cohort_name	Catalog display name of the cohort.
+03_cohort_meta.tsv	cohort_type	Source-specific category for the cohort.
+03_cohort_meta.tsv	disease_name	Disease or context label supplied to the signature workflow.
+03_cohort_meta.tsv	disease_category	Source grouping inherited from the original catalog.
+03_cohort_meta.tsv	tissue_type	Cohort-level tissue description where available.
+03_cohort_meta.tsv	organism	Organism annotation from cohort metadata. May contain multiple species.
+03_cohort_meta.tsv	platform	Recorded assay platform or technology.
+03_cohort_meta.tsv	data_type	Expression data or processed contrast type.
+03_cohort_meta.tsv	sample_size_total	Original cohort-level size field. See cohort_size_differences.tsv for differences from 04.
+03_cohort_meta.tsv	publication_id	Local publication registry key in 02. A key may identify a partial record.
+03_cohort_meta.tsv	pubmed_id	Recorded PubMed identifier.
+03_cohort_meta.tsv	doi	Recorded digital object identifier.
+03_cohort_meta.tsv	included_in_analysis	Flag indicating inclusion in the source catalog. Primary benchmark inclusion is given in S5.
+03_cohort_meta.tsv	cohort_note	Empty compatibility column required by the metadata readers. Original notes omitted.
+03_cohort_meta.tsv	n_sample_records	Number of sample records in 04 for this cohort. Use this field to reproduce the sample total in Table 1.
+04_sample_meta.tsv	sample_id	Random release-specific sample record key shared by 04, 05 and 07. It does not identify a unique participant.
+04_sample_meta.tsv	cohort_id	Stable cohort key in 03. Use this for joins across processing branches.
+04_sample_meta.tsv	geo_sample_accession	Public GEO sample accession for GEO records only. Accessions can recur across cohorts.
+05_sample_attribute.tsv	attribute_id	Unique row key for this reduced attribute extract.
+05_sample_attribute.tsv	sample_id	Random release-specific sample record key shared by 04, 05 and 07. It does not identify a unique participant.
+05_sample_attribute.tsv	attribute_name	Source field name retained under the documented selection rules.
+05_sample_attribute.tsv	attribute_value	Recorded categorical or assay value.
+05_sample_attribute.tsv	attribute_type	Attribute classification in the source schema.
+05_sample_attribute.tsv	attribute_source	Source of the attribute annotation.
+06_comparison_meta.tsv	comparison_id	Original contrast key linking 06 and 07 to the signature files.
+06_comparison_meta.tsv	cohort_id	Stable cohort key in 03. Use this for joins across processing branches.
+06_comparison_meta.tsv	comparison_name	Description of the contrast.
+06_comparison_meta.tsv	comparison_type	Type of analysis represented by the comparison.
+06_comparison_meta.tsv	analysis_level	Context or stratum defining the comparison.
+06_comparison_meta.tsv	group_a_label	Group A label matched literally to group_label in 07.
+06_comparison_meta.tsv	group_b_label	Group B label matched literally to group_label in 07.
+06_comparison_meta.tsv	group_a_definition	Source rule identifying members of group A.
+06_comparison_meta.tsv	group_b_definition	Source rule identifying members of group B.
+06_comparison_meta.tsv	n_group_a	Number of included sample records in group A.
+06_comparison_meta.tsv	n_group_b	Number of included sample records in group B.
+06_comparison_meta.tsv	analysis_method	Method label recorded for this contrast. See S1 for documentation limits.
+06_comparison_meta.tsv	normalization_method	Normalization or transformation label from the source workflow.
+06_comparison_meta.tsv	logfc_cutoff	Recorded log fold-change threshold where supplied.
+06_comparison_meta.tsv	fdr_cutoff	Recorded false discovery rate threshold where supplied.
+06_comparison_meta.tsv	paired_design	Pairing indicator as stored in the source metadata.
+06_comparison_meta.tsv	batch_adjusted	Batch adjustment indicator as stored in the source metadata.
+06_comparison_meta.tsv	comparison_status	Processing status of the differential analysis.
+06_comparison_meta.tsv	comparison_note	Empty compatibility column required by the metadata readers. Original notes omitted.
+06_comparison_meta.tsv	unit_id	Exact manuscript unit identifier in Supplementary Table S7.
+07_comparison_sample_map.tsv	comparison_id	Original contrast key linking 06 and 07 to the signature files.
+07_comparison_sample_map.tsv	sample_id	Random release-specific sample record key shared by 04, 05 and 07. It does not identify a unique participant.
+07_comparison_sample_map.tsv	group_label	Membership label matching either group_a_label or group_b_label in 06.
+07_comparison_sample_map.tsv	included_flag	Inclusion in the specified comparison.
+cohort_size_differences.tsv	cohort_id	Stable cohort key in 03. Use this for joins across processing branches.
+cohort_size_differences.tsv	accession	Public source accession or TCGA project label. May span multiple cohorts.
+cohort_size_differences.tsv	sample_size_total	Original cohort-level size field. See cohort_size_differences.tsv for differences from 04.
+cohort_size_differences.tsv	n_sample_records	Number of sample records in 04 for this cohort. Use this field to reproduce the sample total in Table 1.

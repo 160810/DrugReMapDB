@@ -1,0 +1,25 @@
+source	endpoint	predictor	n_units	n_positive	n_negative	auroc	interpretation
+all	all_four_outputs	input_evidence_score	1919	1580	339	0.6678774130913707	technical endpoint; not independent expert quality truth
+all	all_four_outputs	min_group_size	1919	1580	339	0.5437642358388409	technical endpoint; not independent expert quality truth
+all	all_four_outputs	n_compact_expression_overlap	1919	1580	339	0.8544714536425078	technical endpoint; not independent expert quality truth
+all	no_default_fallback	input_evidence_score	1896	1234	662	0.97385690922356	technical endpoint; not independent expert quality truth
+all	no_default_fallback	min_group_size	1896	1234	662	0.6474835599602403	technical endpoint; not independent expert quality truth
+all	no_default_fallback	n_compact_expression_overlap	1896	1234	662	0.5812612925812943	technical endpoint; not independent expert quality truth
+arrayexpress	all_four_outputs	input_evidence_score	97	13	84	0.31684981684981683	technical endpoint; not independent expert quality truth
+arrayexpress	all_four_outputs	min_group_size	97	13	84	0.3489010989010989	technical endpoint; not independent expert quality truth
+arrayexpress	all_four_outputs	n_compact_expression_overlap	97	13	84	1.0	technical endpoint; not independent expert quality truth
+arrayexpress	no_default_fallback	input_evidence_score	83	51	32	0.9454656862745098	technical endpoint; not independent expert quality truth
+arrayexpress	no_default_fallback	min_group_size	83	51	32	0.5202205882352942	technical endpoint; not independent expert quality truth
+arrayexpress	no_default_fallback	n_compact_expression_overlap	83	51	32	0.4491421568627451	technical endpoint; not independent expert quality truth
+geo	all_four_outputs	input_evidence_score	1376	1138	238	0.6392831297721198	technical endpoint; not independent expert quality truth
+geo	all_four_outputs	min_group_size	1376	1138	238	0.4991581870006351	technical endpoint; not independent expert quality truth
+geo	all_four_outputs	n_compact_expression_overlap	1376	1138	238	0.7860908862666331	technical endpoint; not independent expert quality truth
+geo	no_default_fallback	input_evidence_score	1374	757	617	0.9673110396964902	technical endpoint; not independent expert quality truth
+geo	no_default_fallback	min_group_size	1374	757	617	0.5363779227480308	technical endpoint; not independent expert quality truth
+geo	no_default_fallback	n_compact_expression_overlap	1374	757	617	0.5482359137515014	technical endpoint; not independent expert quality truth
+tcga	all_four_outputs	input_evidence_score	446	429	17	0.9709995886466475	technical endpoint; not independent expert quality truth
+tcga	all_four_outputs	min_group_size	446	429	17	0.7740984505690388	technical endpoint; not independent expert quality truth
+tcga	all_four_outputs	n_compact_expression_overlap	446	429	17	0.9206773618538324	technical endpoint; not independent expert quality truth
+tcga	no_default_fallback	input_evidence_score	439	426	13	0.9985554351751534	technical endpoint; not independent expert quality truth
+tcga	no_default_fallback	min_group_size	439	426	13	0.8615926327193932	technical endpoint; not independent expert quality truth
+tcga	no_default_fallback	n_compact_expression_overlap	439	426	13	0.9023113037197544	technical endpoint; not independent expert quality truth

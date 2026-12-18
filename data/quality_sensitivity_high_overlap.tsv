@@ -1,0 +1,4 @@
+setting_a	setting_b	n_high_a	n_high_b	n_intersection	n_union	jaccard_high_units
+lenient	default	508	403	403	508	0.7933
+lenient	strict	508	354	354	508	0.6969
+default	strict	403	354	354	403	0.8784

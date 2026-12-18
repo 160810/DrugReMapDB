@@ -1,0 +1,8 @@
+algorithm	case_id	core_value	independent_value	absolute_error	tolerance	passed	independent_reference
+A1_reverse_correlation	inverse	1.0	1.0	0.0	1e-10	True	scipy.stats.spearmanr
+A1_reverse_correlation	same	-1.0	-1.0	0.0	1e-10	True	scipy.stats.spearmanr
+A2_KS_GSEA_reversal	good_reversal	2.0	2.0	0.0	1e-10	True	independent rank-position running-sum implementation
+A2_KS_GSEA_reversal	bad_reversal	-2.0	-2.0	0.0	1e-10	True	independent rank-position running-sum implementation
+A3_weighted_RGES_like	inverse	1.0	1.0	0.0	1e-10	True	scipy.spatial.distance.cosine
+A4_network_propagation	near	0.5833333333333286	0.5833333333333334	4.773959005888173e-15	1e-10	True	networkx.pagerank with matched restart/personalization
+A4_network_propagation	far	0.0833333333333286	0.0833333333333333	4.7323256424647305e-15	1e-10	True	networkx.pagerank with matched restart/personalization

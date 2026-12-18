@@ -1,0 +1,14 @@
+source	category	units
+ArrayExpress	D-D(+)	10
+ArrayExpress	N-D	56
+ArrayExpress	N-D(+)	2
+ArrayExpress	N-N(+)	29
+GEO	D-D(+)	316
+GEO	N(+)-D(+)	31
+GEO	N-D	670
+GEO	N-D(+)	43
+GEO	N-N(+)	316
+TCGA-Xena	stage vs normal	167
+TCGA-Xena	subtype/clinical vs normal	13
+TCGA-Xena	survival group vs normal	199
+TCGA-Xena	tumor vs normal	67

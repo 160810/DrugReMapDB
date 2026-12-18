@@ -1,0 +1,4 @@
+source	datasets	samples	comparison_units	deg_records
+ArrayExpress	51	3089	97	4298933
+GEO	629	14988	1376	49901579
+TCGA-Xena	26	11213	446	9180177

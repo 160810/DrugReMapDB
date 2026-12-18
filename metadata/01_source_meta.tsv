@@ -1,0 +1,4 @@
+source_id	source_name	source_type	source_url	description
+SRC001	TCGA-Xena	tcga	https://xenabrowser.net	Processed TCGA cohorts, phenotype summaries, and differential expression results
+SRC002	GEO	geo	https://www.ncbi.nlm.nih.gov/geo/	GEO series cohorts, matrices, grouping files, and differential expression results
+SRC004	ArrayExpress	arrayexpress	https://www.ebi.ac.uk/biostudies/ArrayExpress	ArrayExpress E-MTAB cohorts, SDRF metadata, processed matrices, and differential expression results

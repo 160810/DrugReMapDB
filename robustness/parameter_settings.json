@@ -1,0 +1,30 @@
+[
+  {
+    "setting": "default",
+    "fdr_cutoff": 0.05,
+    "lfc_cutoff": 0.25,
+    "top_n_genes": 250,
+    "description": "Default parameter set used for representative realtime trials."
+  },
+  {
+    "setting": "strict",
+    "fdr_cutoff": 0.01,
+    "lfc_cutoff": 0.5,
+    "top_n_genes": 250,
+    "description": "Stricter DEG selection using lower FDR and higher absolute logFC."
+  },
+  {
+    "setting": "lenient",
+    "fdr_cutoff": 0.1,
+    "lfc_cutoff": 0.0,
+    "top_n_genes": 250,
+    "description": "Lenient DEG inclusion to test subthreshold gene sensitivity."
+  },
+  {
+    "setting": "topgenes_small",
+    "fdr_cutoff": 0.05,
+    "lfc_cutoff": 0.25,
+    "top_n_genes": 100,
+    "description": "Smaller disease signature to test Top-K sensitivity to signature size."
+  }
+]
